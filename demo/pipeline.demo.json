@@ -1,0 +1,1187 @@
+{
+  "format": "traderhot.demo-pipeline.v1",
+  "dataset": "demo",
+  "note": "DEMO：以下“模型输出”（分类、七轴、评分、翻译、推荐理由）由交付方按 industry/prompts 的规则手工给出，用来在没有模型 key 的情况下展示链路；接上模型后由 worker 实时生成，不读这个文件。score 两次相同是因为手工给分，真实运行时是两次独立调用的平均值。",
+  "items": [
+    {
+      "tweetId": "1990000000000007919",
+      "handle": "DEMO_PAtrader",
+      "sourceId": "demo-x-demo_patrader",
+      "prefilter": "PASS",
+      "category": "price-action",
+      "tags": [
+        "交易观点",
+        "价格行为",
+        "BTC"
+      ],
+      "itemType": "trade_idea",
+      "horizon": "intraday",
+      "discoveredAt": "2026-12-08T13:07:00.000Z",
+      "lateMinutes": 12,
+      "axes": {
+        "sig": 5,
+        "nov": 6,
+        "cred": 6,
+        "reson": 8,
+        "act": 8,
+        "trd": 10,
+        "time": 9
+      },
+      "weights": {
+        "sig": 1,
+        "nov": 1,
+        "cred": 2,
+        "reson": 1,
+        "act": 1,
+        "trd": 3,
+        "time": 1
+      },
+      "scores": [
+        78,
+        78
+      ],
+      "score": 78,
+      "tier": "T2",
+      "selectionClass": null,
+      "threshold": 72,
+      "selected": true,
+      "status": "selected",
+      "titleZh": "BTC 守住 96,800 支撑，作者 97,050 做多",
+      "translationZh": "$BTC 在 4H 突破后的回踩中守住了 96,800 的支撑。\n97,050 做多，止损 95,900，止盈 99,400 / 101,200。\n要是丢了 95,900 就算跌破，我直接走人。就这么简单。",
+      "reasonZh": "作者给出入场、止损和两个止盈位，日内做多 BTC 的交易者可以直接对照自己的计划。"
+    },
+    {
+      "tweetId": "1990000000000015838",
+      "handle": "DEMO_WyckoffLab",
+      "sourceId": "demo-x-demo_wyckofflab",
+      "prefilter": "PASS",
+      "category": "wyckoff",
+      "tags": [
+        "技术分析",
+        "威科夫",
+        "ETH"
+      ],
+      "itemType": "market_analysis",
+      "horizon": "swing",
+      "discoveredAt": "2026-12-08T12:43:00.000Z",
+      "lateMinutes": 25,
+      "axes": {
+        "sig": 6,
+        "nov": 7,
+        "cred": 6,
+        "reson": 7,
+        "act": 6,
+        "trd": 7,
+        "time": 9
+      },
+      "weights": {
+        "sig": 2,
+        "nov": 2,
+        "cred": 2,
+        "reson": 1,
+        "act": 0,
+        "trd": 2,
+        "time": 1
+      },
+      "scores": [
+        68,
+        68
+      ],
+      "score": 68,
+      "tier": "T2",
+      "selectionClass": null,
+      "threshold": 72,
+      "selected": false,
+      "status": "pool",
+      "titleZh": "ETH 日线出现威科夫吸筹结构",
+      "translationZh": "$ETH 日线上的教科书级威科夫结构：\n• 卖出高潮出现在 2,880\n• 缩量弹簧效应探至 2,815\n• SOS 突破 3,240\n这是吸筹，不是派发。我会在 3,150 附近看 LPS 回踩。",
+      "reasonZh": null
+    },
+    {
+      "tweetId": "1990000000000023757",
+      "handle": "DEMO_ICTnotes",
+      "sourceId": "demo-x-demo_ictnotes",
+      "prefilter": "PASS",
+      "category": "ict-smc",
+      "tags": [
+        "交易观点",
+        "ICT/SMC",
+        "NQ"
+      ],
+      "itemType": "trade_idea",
+      "horizon": "intraday",
+      "discoveredAt": "2026-12-08T11:49:00.000Z",
+      "lateMinutes": 8,
+      "axes": {
+        "sig": 5,
+        "nov": 7,
+        "cred": 6,
+        "reson": 7,
+        "act": 8,
+        "trd": 10,
+        "time": 10
+      },
+      "weights": {
+        "sig": 1,
+        "nov": 1,
+        "cred": 2,
+        "reson": 1,
+        "act": 1,
+        "trd": 3,
+        "time": 1
+      },
+      "scores": [
+        79,
+        79
+      ],
+      "score": 79,
+      "tier": "T2",
+      "selectionClass": null,
+      "threshold": 72,
+      "selected": true,
+      "status": "selected",
+      "titleZh": "NQ 扫流动性后等 FVG 回踩做多",
+      "translationZh": "NQ 15m：先扫掉亚盘低点的 SSL（卖方流动性），随后出现 CHoCH（结构转变），并留下 21,412–21,428 的干净 FVG（公允价值缺口）。\n等价格在纽约盘 Kill Zone（关键交易时段）内回到这个 FVG。目标 21,560 高点。跌破 21,380 则观点失效。",
+      "reasonZh": "把流动性扫荡、结构转变和缺口串成一笔完整计划，并写明失效价位，适合练 ICT 入场。"
+    },
+    {
+      "tweetId": "1990000000000031676",
+      "handle": "DEMO_FlowDesk",
+      "sourceId": "demo-x-demo_flowdesk",
+      "prefilter": "PASS",
+      "category": "order-flow",
+      "tags": [
+        "技术分析",
+        "订单流",
+        "股指期货"
+      ],
+      "itemType": "market_analysis",
+      "horizon": "intraday",
+      "discoveredAt": "2026-12-08T11:19:00.000Z",
+      "lateMinutes": 15,
+      "axes": {
+        "sig": 5,
+        "nov": 7,
+        "cred": 6,
+        "reson": 7,
+        "act": 5,
+        "trd": 7,
+        "time": 9
+      },
+      "weights": {
+        "sig": 2,
+        "nov": 2,
+        "cred": 2,
+        "reson": 1,
+        "act": 0,
+        "trd": 2,
+        "time": 1
+      },
+      "scores": [
+        66,
+        66
+      ],
+      "score": 66,
+      "tier": "T2",
+      "selectionClass": null,
+      "threshold": 72,
+      "selected": false,
+      "status": "pool",
+      "titleZh": "ES 在 6,092 POC 遇吸收，冲高逆做",
+      "translationZh": "ES 尾盘 Footprint：6,085 出现 +4,200 的 delta，但价格始终过不了 6,092 的 POC。\n这是吸收。卖方就挂在那儿。订单流的意思是：6,092 没被突破之前，冲高就逆着做。",
+      "reasonZh": null
+    },
+    {
+      "tweetId": "1990000000000039595",
+      "handle": "DEMO_Scalper",
+      "sourceId": "demo-x-demo_scalper",
+      "prefilter": "PASS",
+      "category": "scalping",
+      "tags": [
+        "复盘/心态",
+        "剥头皮"
+      ],
+      "itemType": "opinion",
+      "horizon": "intraday",
+      "discoveredAt": "2026-12-08T10:47:00.000Z",
+      "lateMinutes": 20,
+      "axes": {
+        "sig": 2,
+        "nov": 4,
+        "cred": 6,
+        "reson": 5,
+        "act": 0,
+        "trd": 3,
+        "time": 9
+      },
+      "weights": {
+        "sig": 1,
+        "nov": 3,
+        "cred": 1,
+        "reson": 3,
+        "act": 0,
+        "trd": 1,
+        "time": 1
+      },
+      "scores": [
+        47,
+        47
+      ],
+      "score": 47,
+      "tier": "T2",
+      "selectionClass": null,
+      "threshold": 72,
+      "selected": false,
+      "status": "pool",
+      "titleZh": "SPY 开盘剥头皮三笔净赚 0.75",
+      "translationZh": "今天开盘剥头皮（超短线）。$SPY 做了 3 笔：\n1) 做多 601.20 → 601.85 ✅\n2) 做空 602.10 → 601.70 ✅\n3) 做多 601.40 止损 -0.30 ❌\n净 +0.75。今天收工，哈哈",
+      "reasonZh": null
+    },
+    {
+      "tweetId": "1990000000000047514",
+      "handle": "DEMO_MacroWire",
+      "sourceId": "demo-x-demo_macrowire",
+      "prefilter": "PASS",
+      "category": "macro",
+      "tags": [
+        "宏观数据",
+        "美联储",
+        "CME"
+      ],
+      "itemType": "macro_event",
+      "horizon": "event",
+      "discoveredAt": "2026-12-08T09:53:00.000Z",
+      "lateMinutes": 3,
+      "axes": {
+        "sig": 9,
+        "nov": 8,
+        "cred": 8,
+        "reson": 9,
+        "act": 0,
+        "trd": 0,
+        "time": 10
+      },
+      "weights": {
+        "sig": 3,
+        "nov": 2,
+        "cred": 2,
+        "reson": 2,
+        "act": 0,
+        "trd": 0,
+        "time": 1
+      },
+      "scores": [
+        87,
+        87
+      ],
+      "score": 87,
+      "tier": "T2",
+      "selectionClass": "aggregator",
+      "threshold": 75,
+      "selected": true,
+      "status": "selected",
+      "titleZh": "美国 CPI 低于预期，一月降息概率升至 68%",
+      "translationZh": "突发：美国 CPI 同比 2.9%，预期 3.0%。核心 CPI 3.1%，预期 3.2%。\nCME FedWatch 目前定价一月降息的概率为 68%，昨天是 41%。\n$DXY -0.6%，10Y 收益率 4.18%。",
+      "reasonZh": "通胀低于预期后降息定价一天内从 41% 升到 68%，美元和美债收益率随之回落。"
+    },
+    {
+      "tweetId": "1990000000000055433",
+      "handle": "DEMO_ChainData",
+      "sourceId": "demo-x-demo_chaindata",
+      "prefilter": "PASS",
+      "category": "crypto",
+      "tags": [
+        "资金流/链上",
+        "BTC",
+        "贝莱德"
+      ],
+      "itemType": "market_news",
+      "horizon": "event",
+      "discoveredAt": "2026-12-08T09:53:00.000Z",
+      "lateMinutes": 40,
+      "axes": {
+        "sig": 7,
+        "nov": 7,
+        "cred": 8,
+        "reson": 8,
+        "act": 0,
+        "trd": 2,
+        "time": 9
+      },
+      "weights": {
+        "sig": 3,
+        "nov": 1,
+        "cred": 2,
+        "reson": 2,
+        "act": 0,
+        "trd": 1,
+        "time": 1
+      },
+      "scores": [
+        71,
+        71
+      ],
+      "score": 71,
+      "tier": "T2",
+      "selectionClass": "aggregator",
+      "threshold": 75,
+      "selected": false,
+      "status": "pool",
+      "titleZh": "现货 BTC ETF 连续第 6 天净流入",
+      "translationZh": "现货 BTC ETF 昨日净流入 +$612.4M。\n其中 @BlackRock 的 IBIT 单只就有 +$398.1M。\n这是连续第 6 天净流入。数据：https://demo.traderhot.invalid/etf-flows",
+      "reasonZh": null
+    },
+    {
+      "tweetId": "1990000000000063352",
+      "handle": "DEMO_TapeReader",
+      "sourceId": "demo-x-demo_tapereader",
+      "prefilter": "PASS",
+      "category": "us-stocks",
+      "tags": [
+        "交易观点",
+        "期权",
+        "财报"
+      ],
+      "itemType": "trade_idea",
+      "horizon": "swing",
+      "discoveredAt": "2026-12-08T09:06:00.000Z",
+      "lateMinutes": 30,
+      "axes": {
+        "sig": 6,
+        "nov": 6,
+        "cred": 6,
+        "reson": 8,
+        "act": 6,
+        "trd": 9,
+        "time": 8
+      },
+      "weights": {
+        "sig": 1,
+        "nov": 1,
+        "cred": 2,
+        "reson": 1,
+        "act": 1,
+        "trd": 3,
+        "time": 1
+      },
+      "scores": [
+        73,
+        73
+      ],
+      "score": 73,
+      "tier": "T2",
+      "selectionClass": null,
+      "threshold": 72,
+      "selected": true,
+      "status": "selected",
+      "titleZh": "NVDA 财报前做多看涨价差",
+      "translationZh": "$NVDA 周三盘后发财报。隐含波动幅度 ±7.8%。\n我做多了 150/160 看涨价差，成本 3.20。最大亏损就是权利金，这就是我的风险管理。\n财报公布前不加仓。",
+      "reasonZh": "财报前用价差把最大亏损限定在权利金以内，给出了隐含波动幅度作为参照。"
+    },
+    {
+      "tweetId": "1990000000000071271",
+      "handle": "DEMO_FuturesPit",
+      "sourceId": "demo-x-demo_futurespit",
+      "prefilter": "PASS",
+      "category": "futures",
+      "tags": [
+        "技术分析",
+        "原油"
+      ],
+      "itemType": "market_analysis",
+      "horizon": "swing",
+      "discoveredAt": "2026-12-08T08:34:00.000Z",
+      "lateMinutes": 35,
+      "axes": {
+        "sig": 5,
+        "nov": 6,
+        "cred": 6,
+        "reson": 7,
+        "act": 4,
+        "trd": 5,
+        "time": 9
+      },
+      "weights": {
+        "sig": 2,
+        "nov": 2,
+        "cred": 2,
+        "reson": 1,
+        "act": 0,
+        "trd": 2,
+        "time": 1
+      },
+      "scores": [
+        60,
+        60
+      ],
+      "score": 60,
+      "tier": "T2",
+      "selectionClass": null,
+      "threshold": 72,
+      "selected": false,
+      "status": "pool",
+      "titleZh": "原油 68.40–71.90 盘整九日待方向",
+      "translationZh": "原油（$CL）已在 68.40–71.90 盘整了 9 个交易日。\n波动率在收缩，ATR 下降 35%。\n谁赢下这个区间，谁就拿走接下来的 $5。周三盯 EIA 数据。",
+      "reasonZh": null
+    },
+    {
+      "tweetId": "1990000000000079190",
+      "handle": "DEMO_HKmarkets",
+      "sourceId": "demo-x-demo_hkmarkets",
+      "prefilter": "PASS",
+      "category": "cn-hk",
+      "tags": [
+        "市场快讯"
+      ],
+      "itemType": "market_news",
+      "horizon": "event",
+      "discoveredAt": "2026-12-08T07:40:00.000Z",
+      "lateMinutes": 18,
+      "axes": {
+        "sig": 7,
+        "nov": 6,
+        "cred": 7,
+        "reson": 6,
+        "act": 0,
+        "trd": 1,
+        "time": 9
+      },
+      "weights": {
+        "sig": 3,
+        "nov": 1,
+        "cred": 2,
+        "reson": 2,
+        "act": 0,
+        "trd": 1,
+        "time": 1
+      },
+      "scores": [
+        63,
+        63
+      ],
+      "score": 63,
+      "tier": "T2",
+      "selectionClass": "aggregator",
+      "threshold": 75,
+      "selected": false,
+      "status": "pool",
+      "titleZh": "恒指涨 2.4%，南向资金单日 HK$18.6B",
+      "translationZh": "恒生指数 +2.4% 至 20,318，南向资金流入 HK$18.6B，为十月以来单日最多。\n科技股领涨：$9988.HK +5.1%，$0700.HK +3.3%。",
+      "reasonZh": null
+    },
+    {
+      "tweetId": "1990000000000087109",
+      "handle": "DEMO_SwingCraft",
+      "sourceId": "demo-x-demo_swingcraft",
+      "prefilter": "PASS",
+      "category": "price-action",
+      "tags": [
+        "交易观点",
+        "波段交易",
+        "风险管理"
+      ],
+      "itemType": "trade_idea",
+      "horizon": "swing",
+      "discoveredAt": "2026-12-08T07:35:00.000Z",
+      "lateMinutes": 50,
+      "axes": {
+        "sig": 5,
+        "nov": 6,
+        "cred": 7,
+        "reson": 7,
+        "act": 8,
+        "trd": 10,
+        "time": 9
+      },
+      "weights": {
+        "sig": 1,
+        "nov": 1,
+        "cred": 2,
+        "reson": 1,
+        "act": 1,
+        "trd": 3,
+        "time": 1
+      },
+      "scores": [
+        79,
+        79
+      ],
+      "score": 79,
+      "tier": "T2",
+      "selectionClass": null,
+      "threshold": 72,
+      "selected": true,
+      "status": "selected",
+      "titleZh": "AMD 周线牛旗，168.50 突破做多",
+      "translationZh": "波段交易思路：$AMD 周线牛旗。\n突破触发位 168.50，止损 158，目标 192。\n冒 10.5 的风险去赚 23.5，R:R 约 2.2。仓位按最大 1% 回撤来定。",
+      "reasonZh": "突破触发位、止损、目标和仓位规则都写清了，风险收益比约 2.2，适合波段交易者参考。"
+    },
+    {
+      "tweetId": "1990000000000095028",
+      "handle": "DEMO_OptionsGEX",
+      "sourceId": "demo-x-demo_optionsgex",
+      "prefilter": "PASS",
+      "category": "order-flow",
+      "tags": [
+        "资金流/链上",
+        "期权",
+        "SPX"
+      ],
+      "itemType": "market_analysis",
+      "horizon": "intraday",
+      "discoveredAt": "2026-12-08T06:30:00.000Z",
+      "lateMinutes": 22,
+      "axes": {
+        "sig": 6,
+        "nov": 7,
+        "cred": 6,
+        "reson": 8,
+        "act": 5,
+        "trd": 6,
+        "time": 9
+      },
+      "weights": {
+        "sig": 2,
+        "nov": 2,
+        "cred": 2,
+        "reson": 1,
+        "act": 0,
+        "trd": 2,
+        "time": 1
+      },
+      "scores": [
+        67,
+        67
+      ],
+      "score": 67,
+      "tier": "T2",
+      "selectionClass": null,
+      "threshold": 72,
+      "selected": false,
+      "status": "pool",
+      "titleZh": "SPX gamma 翻转点在 6,040",
+      "translationZh": "SPX 的 gamma 翻转点在 6,040。在它上方，做市商做多 gamma → 价格被钉住，波动率低。\n跌到 6,040 下方，他们就是做空 gamma，波动会放大。\n今天 0DTE 成交量占总量的 61%。尊重这些价位。",
+      "reasonZh": null
+    },
+    {
+      "tweetId": "1990000000000102947",
+      "handle": "DEMO_PAtrader",
+      "sourceId": "demo-x-demo_patrader",
+      "prefilter": "PASS",
+      "category": "price-action",
+      "tags": [
+        "交易观点",
+        "价格行为",
+        "股指期货"
+      ],
+      "itemType": "trade_idea",
+      "horizon": "intraday",
+      "discoveredAt": "2026-12-08T14:31:00.000Z",
+      "lateMinutes": 540,
+      "axes": {
+        "sig": 4,
+        "nov": 5,
+        "cred": 5,
+        "reson": 7,
+        "act": 7,
+        "trd": 10,
+        "time": 0
+      },
+      "weights": {
+        "sig": 1,
+        "nov": 1,
+        "cred": 2,
+        "reson": 1,
+        "act": 1,
+        "trd": 3,
+        "time": 1
+      },
+      "scores": [
+        35,
+        35
+      ],
+      "score": 35,
+      "tier": "T2",
+      "selectionClass": null,
+      "threshold": 72,
+      "selected": false,
+      "status": "below-browse-floor",
+      "titleZh": "ES 6,100 阻力三次受阻后做空",
+      "translationZh": "ES 5m：今早三次在 6,100 阻力处被打回。6,098 做空，止损 6,106，目标 6,072。",
+      "reasonZh": null
+    },
+    {
+      "tweetId": "1990000000000110866",
+      "handle": "DEMO_MacroWire",
+      "sourceId": "demo-x-demo_macrowire",
+      "prefilter": "PASS",
+      "category": "macro",
+      "tags": [
+        "央行/政策",
+        "美联储"
+      ],
+      "itemType": "macro_event",
+      "horizon": "event",
+      "discoveredAt": "2026-12-08T05:00:00.000Z",
+      "lateMinutes": 6,
+      "axes": {
+        "sig": 7,
+        "nov": 6,
+        "cred": 7,
+        "reson": 8,
+        "act": 0,
+        "trd": 0,
+        "time": 10
+      },
+      "weights": {
+        "sig": 3,
+        "nov": 2,
+        "cred": 2,
+        "reson": 2,
+        "act": 0,
+        "trd": 0,
+        "time": 1
+      },
+      "scores": [
+        73,
+        73
+      ],
+      "score": 73,
+      "tier": "T2",
+      "selectionClass": "aggregator",
+      "threshold": 75,
+      "selected": false,
+      "status": "pool",
+      "titleZh": "沃勒称通胀续降可接受再降息",
+      "translationZh": "美联储理事沃勒：“如果通胀继续降温，我可以接受再次降息。”他说劳动力市场“在走软，但没有崩”。\n市场：2Y 收益率 -7bps，至 3.91%。",
+      "reasonZh": null
+    },
+    {
+      "tweetId": "1990000000000118785",
+      "handle": "DEMO_WyckoffLab",
+      "sourceId": "demo-x-demo_wyckofflab",
+      "prefilter": "PASS",
+      "category": "wyckoff",
+      "tags": [
+        "教学/方法",
+        "威科夫"
+      ],
+      "itemType": "education",
+      "horizon": "evergreen",
+      "discoveredAt": "2026-12-08T05:47:00.000Z",
+      "lateMinutes": 90,
+      "axes": {
+        "sig": 4,
+        "nov": 6,
+        "cred": 6,
+        "reson": 7,
+        "act": 9,
+        "trd": 0,
+        "time": 6
+      },
+      "weights": {
+        "sig": 1,
+        "nov": 2,
+        "cred": 1,
+        "reson": 2,
+        "act": 4,
+        "trd": 0,
+        "time": 0
+      },
+      "scores": [
+        72,
+        72
+      ],
+      "score": 72,
+      "tier": "T2",
+      "selectionClass": null,
+      "threshold": 72,
+      "selected": true,
+      "status": "selected",
+      "titleZh": "威科夫弹簧效应的三个条件",
+      "translationZh": "威科夫速成课：弹簧效应不只是一次假跌破。\n你需要 (1) 一个明确的交易区间，(2) 跌到支撑下方，(3) 迅速收复，成交量最好低于卖出高潮时。\n没有区间，就没有弹簧效应。",
+      "reasonZh": "用三个条件把弹簧效应和普通假跌破区分开，可以直接拿去检查自己的图。"
+    },
+    {
+      "tweetId": "1990000000000126704",
+      "handle": "DEMO_ICTnotes",
+      "sourceId": "demo-x-demo_ictnotes",
+      "prefilter": "PASS",
+      "category": "ict-smc",
+      "tags": [
+        "教学/方法",
+        "ICT/SMC"
+      ],
+      "itemType": "education",
+      "horizon": "evergreen",
+      "discoveredAt": "2026-12-08T05:40:00.000Z",
+      "lateMinutes": 120,
+      "axes": {
+        "sig": 4,
+        "nov": 6,
+        "cred": 5,
+        "reson": 7,
+        "act": 9,
+        "trd": 0,
+        "time": 6
+      },
+      "weights": {
+        "sig": 1,
+        "nov": 2,
+        "cred": 1,
+        "reson": 2,
+        "act": 4,
+        "trd": 0,
+        "time": 0
+      },
+      "scores": [
+        71,
+        71
+      ],
+      "score": 71,
+      "tier": "T2",
+      "selectionClass": null,
+      "threshold": 72,
+      "selected": false,
+      "status": "pool",
+      "titleZh": "SMC 入门：怎么画有效的订单块",
+      "translationZh": "SMC（聪明钱概念）101：订单块是引发 BOS（结构突破）的那段强势位移之前，最后一根反向 K 线。\n如果 OB（订单块）被完全回补，它就失效了，别再画了。\n大多数人一张图标 10 个 OB。标 2 个就够。",
+      "reasonZh": null
+    },
+    {
+      "tweetId": "1990000000000134623",
+      "handle": "DEMO_FlowDesk",
+      "sourceId": "demo-x-demo_flowdesk",
+      "prefilter": "PASS",
+      "category": "crypto",
+      "tags": [
+        "资金流/链上",
+        "BTC"
+      ],
+      "itemType": "market_analysis",
+      "horizon": "intraday",
+      "discoveredAt": "2026-12-08T03:17:00.000Z",
+      "lateMinutes": 14,
+      "axes": {
+        "sig": 6,
+        "nov": 7,
+        "cred": 7,
+        "reson": 8,
+        "act": 4,
+        "trd": 5,
+        "time": 9
+      },
+      "weights": {
+        "sig": 2,
+        "nov": 2,
+        "cred": 2,
+        "reson": 1,
+        "act": 0,
+        "trd": 2,
+        "time": 1
+      },
+      "scores": [
+        67,
+        67
+      ],
+      "score": 67,
+      "tier": "T2",
+      "selectionClass": null,
+      "threshold": 72,
+      "selected": false,
+      "status": "pool",
+      "titleZh": "BTC 资金费率与 OI 显示多头拥挤",
+      "translationZh": "BTC 永续合约资金费率每 8h +0.041%，24h 内 OI 增加 $1.9B，价格却横着走。\n这是做多仓位太拥挤了。来一次扫到 95k 下方的流动性扫荡，我不会意外。",
+      "reasonZh": null
+    },
+    {
+      "tweetId": "1990000000000142542",
+      "handle": "DEMO_Scalper",
+      "sourceId": "demo-x-demo_scalper",
+      "prefilter": "PASS",
+      "category": "other",
+      "tags": [
+        "复盘/心态",
+        "交易心理"
+      ],
+      "itemType": "opinion",
+      "horizon": "evergreen",
+      "discoveredAt": "2026-12-08T03:11:00.000Z",
+      "lateMinutes": 45,
+      "axes": {
+        "sig": 2,
+        "nov": 3,
+        "cred": 3,
+        "reson": 7,
+        "act": 4,
+        "trd": 0,
+        "time": 8
+      },
+      "weights": {
+        "sig": 1,
+        "nov": 3,
+        "cred": 1,
+        "reson": 3,
+        "act": 0,
+        "trd": 1,
+        "time": 1
+      },
+      "scores": [
+        43,
+        43
+      ],
+      "score": 43,
+      "tier": "T2",
+      "selectionClass": null,
+      "threshold": 72,
+      "selected": false,
+      "status": "pool",
+      "titleZh": "止损后报复性交易会放大亏损",
+      "translationZh": "止损之后就报复性交易，是你能干出来的最蠢的破事。它会把 -$200 的一天变成 -$2,000 的一天。别问我怎么知道的 🤡\n走开。市场明天还在，你的账户可不一定。",
+      "reasonZh": null
+    },
+    {
+      "tweetId": "1990000000000150461",
+      "handle": "DEMO_ChainData",
+      "sourceId": "demo-x-demo_chaindata",
+      "prefilter": "PASS",
+      "category": "crypto",
+      "tags": [
+        "资金流/链上",
+        "ETH"
+      ],
+      "itemType": "market_news",
+      "horizon": "event",
+      "discoveredAt": "2026-12-08T02:05:00.000Z",
+      "lateMinutes": 16,
+      "axes": {
+        "sig": 5,
+        "nov": 6,
+        "cred": 6,
+        "reson": 7,
+        "act": 0,
+        "trd": 2,
+        "time": 9
+      },
+      "weights": {
+        "sig": 3,
+        "nov": 1,
+        "cred": 2,
+        "reson": 2,
+        "act": 0,
+        "trd": 1,
+        "time": 1
+      },
+      "scores": [
+        58,
+        58
+      ],
+      "score": 58,
+      "tier": "T2",
+      "selectionClass": "aggregator",
+      "threshold": 75,
+      "selected": false,
+      "status": "pool",
+      "titleZh": "12,000 枚 ETH 从老钱包转入交易所",
+      "translationZh": "巨鲸预警：14 分钟前，12,000 枚 $ETH（约 $38.2M）从一个 2019 年 ICO 钱包转入交易所充值地址。\n我没说这是要卖。我是说盯着点。",
+      "reasonZh": null
+    },
+    {
+      "tweetId": "1990000000000158380",
+      "handle": "DEMO_SwingCraft",
+      "sourceId": "demo-x-demo_swingcraft",
+      "prefilter": "PASS",
+      "category": "us-stocks",
+      "tags": [
+        "交易观点"
+      ],
+      "itemType": "opinion",
+      "horizon": "swing",
+      "discoveredAt": "2026-12-08T02:22:00.000Z",
+      "lateMinutes": 70,
+      "axes": {
+        "sig": 4,
+        "nov": 5,
+        "cred": 5,
+        "reson": 8,
+        "act": 2,
+        "trd": 4,
+        "time": 8
+      },
+      "weights": {
+        "sig": 1,
+        "nov": 3,
+        "cred": 1,
+        "reson": 3,
+        "act": 0,
+        "trd": 1,
+        "time": 1
+      },
+      "scores": [
+        60,
+        60
+      ],
+      "score": 60,
+      "tier": "T2",
+      "selectionClass": null,
+      "threshold": 72,
+      "selected": false,
+      "status": "pool",
+      "titleZh": "TSLA 回撤 22% 仍在 200 日线上方",
+      "translationZh": "$TSLA 从高点回撤 -22%，大家就都在喊熊市了。\n它还在 200 日线上方。熊市是从多头不再抄底开始的，而他们现在还在买。",
+      "reasonZh": null
+    },
+    {
+      "tweetId": "1990000000000166299",
+      "handle": "DEMO_FuturesPit",
+      "sourceId": "demo-x-demo_futurespit",
+      "prefilter": "PASS",
+      "category": "futures",
+      "tags": [
+        "交易观点",
+        "黄金/商品"
+      ],
+      "itemType": "trade_idea",
+      "horizon": "swing",
+      "discoveredAt": "2026-12-08T01:03:00.000Z",
+      "lateMinutes": 28,
+      "axes": {
+        "sig": 6,
+        "nov": 6,
+        "cred": 6,
+        "reson": 8,
+        "act": 6,
+        "trd": 9,
+        "time": 9
+      },
+      "weights": {
+        "sig": 1,
+        "nov": 1,
+        "cred": 2,
+        "reson": 1,
+        "act": 1,
+        "trd": 3,
+        "time": 1
+      },
+      "scores": [
+        74,
+        74
+      ],
+      "score": 74,
+      "tier": "T2",
+      "selectionClass": null,
+      "threshold": 72,
+      "selected": true,
+      "status": "selected",
+      "titleZh": "黄金创 2,987.4 新高，作者上移止损",
+      "translationZh": "黄金（$GC）隔夜创下 2,987.4 的新 ATH。硬资产的牛市还没结束。\n第一支撑 2,940，其次 2,905。我从 2,861 做多，止损上移到 2,935。",
+      "reasonZh": "给出两档支撑和上移后的止损位，持有黄金多单的交易者可以对照管理仓位。"
+    },
+    {
+      "tweetId": "1990000000000174218",
+      "handle": "DEMO_Exchange",
+      "sourceId": "demo-x-demo_exchange",
+      "prefilter": "PASS",
+      "category": "futures",
+      "tags": [
+        "市场快讯",
+        "股指期货"
+      ],
+      "itemType": "market_news",
+      "horizon": "event",
+      "discoveredAt": "2026-12-08T00:08:00.000Z",
+      "lateMinutes": 10,
+      "axes": {
+        "sig": 7,
+        "nov": 7,
+        "cred": 9,
+        "reson": 7,
+        "act": 5,
+        "trd": 1,
+        "time": 9
+      },
+      "weights": {
+        "sig": 3,
+        "nov": 1,
+        "cred": 2,
+        "reson": 2,
+        "act": 0,
+        "trd": 1,
+        "time": 1
+      },
+      "scores": [
+        70,
+        70
+      ],
+      "score": 70,
+      "tier": "T1_5",
+      "selectionClass": null,
+      "threshold": 64,
+      "selected": true,
+      "status": "selected",
+      "titleZh": "MNQ 初始保证金 12 月 14 日上调至 $2,350",
+      "translationZh": "公告：自 2026-12-14 起，Micro E-mini Nasdaq-100（MNQ）期货的初始保证金将上调至每手 $2,350。\n详情：https://demo.traderhot.invalid/notices/4471",
+      "reasonZh": "微型纳指期货保证金上调直接影响小资金账户的可开仓数量，生效日期已经确定。"
+    },
+    {
+      "tweetId": "1990000000000182137",
+      "handle": "DEMO_TapeReader",
+      "sourceId": "demo-x-demo_tapereader",
+      "prefilter": "PASS",
+      "category": "us-stocks",
+      "tags": [
+        "交易观点",
+        "价格行为"
+      ],
+      "itemType": "trade_idea",
+      "horizon": "swing",
+      "discoveredAt": "2026-12-07T23:45:00.000Z",
+      "lateMinutes": 24,
+      "axes": {
+        "sig": 5,
+        "nov": 6,
+        "cred": 6,
+        "reson": 7,
+        "act": 7,
+        "trd": 10,
+        "time": 9
+      },
+      "weights": {
+        "sig": 1,
+        "nov": 1,
+        "cred": 2,
+        "reson": 1,
+        "act": 1,
+        "trd": 3,
+        "time": 1
+      },
+      "scores": [
+        76,
+        76
+      ],
+      "score": 76,
+      "tier": "T2",
+      "selectionClass": null,
+      "threshold": 72,
+      "selected": true,
+      "status": "selected",
+      "titleZh": "COIN 突破失败后 312.40 做空",
+      "translationZh": "突破失败后，我在 312.40 做空了 $COIN。止损 321。第一目标 289。\n320 上方的流动性被拿走之后就砸下来了。经典。",
+      "reasonZh": "写明了突破失败后的做空价、止损和第一目标，以及 320 上方流动性被拿走的依据。"
+    },
+    {
+      "tweetId": "1990000000000190056",
+      "handle": "DEMO_HKmarkets",
+      "sourceId": "demo-x-demo_hkmarkets",
+      "prefilter": "PASS",
+      "category": "cn-hk",
+      "tags": [
+        "市场快讯"
+      ],
+      "itemType": "market_news",
+      "horizon": "event",
+      "discoveredAt": "2026-12-07T22:56:00.000Z",
+      "lateMinutes": 12,
+      "axes": {
+        "sig": 6,
+        "nov": 5,
+        "cred": 6,
+        "reson": 6,
+        "act": 0,
+        "trd": 1,
+        "time": 9
+      },
+      "weights": {
+        "sig": 3,
+        "nov": 1,
+        "cred": 2,
+        "reson": 2,
+        "act": 0,
+        "trd": 1,
+        "time": 1
+      },
+      "scores": [
+        57,
+        57
+      ],
+      "score": 57,
+      "tier": "T2",
+      "selectionClass": "aggregator",
+      "threshold": 75,
+      "selected": false,
+      "status": "pool",
+      "titleZh": "上证收复 3,400 点，成交连续破万亿",
+      "translationZh": "上证指数收复 3,400 点，两市成交额 1.42 万亿元，连续 3 个交易日破万亿。券商板块领涨，$600030.SH +6.8%。",
+      "reasonZh": null
+    },
+    {
+      "tweetId": "1990000000000197975",
+      "handle": "DEMO_Signals",
+      "sourceId": "demo-x-demo_signals",
+      "prefilter": "PASS",
+      "category": "crypto",
+      "tags": [
+        "其他"
+      ],
+      "itemType": "opinion",
+      "horizon": "event",
+      "discoveredAt": "2026-12-07T22:37:00.000Z",
+      "lateMinutes": 30,
+      "axes": {
+        "sig": 1,
+        "nov": 1,
+        "cred": 1,
+        "reson": 3,
+        "act": 1,
+        "trd": 1,
+        "time": 8
+      },
+      "weights": {
+        "sig": 1,
+        "nov": 3,
+        "cred": 1,
+        "reson": 3,
+        "act": 0,
+        "trd": 1,
+        "time": 1
+      },
+      "scores": [
+        23,
+        23
+      ],
+      "score": 23,
+      "tier": "T2",
+      "selectionClass": null,
+      "threshold": 72,
+      "selected": false,
+      "status": "below-browse-floor",
+      "titleZh": "喊单群推广（噪声样例）",
+      "translationZh": "🚀🚀 100x 宝藏币要来了！！加入我的 VIP 群，抢下一波拉盘，只剩 20 个名额 👉 https://demo.traderhot.invalid/vip",
+      "reasonZh": null
+    },
+    {
+      "tweetId": "1990000000000205894",
+      "handle": "DEMO_Scalper",
+      "sourceId": "demo-x-demo_scalper",
+      "prefilter": "BLOCK",
+      "category": null,
+      "tags": [],
+      "itemType": null,
+      "horizon": "event",
+      "discoveredAt": "2026-12-07T21:45:00.000Z",
+      "lateMinutes": 15,
+      "axes": null,
+      "weights": null,
+      "scores": null,
+      "score": null,
+      "tier": "T2",
+      "selectionClass": null,
+      "threshold": 72,
+      "selected": false,
+      "status": "block",
+      "titleZh": null,
+      "translationZh": null,
+      "reasonZh": null
+    }
+  ]
+}

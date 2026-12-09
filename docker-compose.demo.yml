@@ -1,0 +1,31 @@
+# TraderHot DEMO 预览（不需要数据库、模型 key 和外网）：真实的网页前端 + 只读 DEMO 数据的预览接口。
+#   docker compose -f docker-compose.demo.yml up -d --build   → http://localhost:3000
+# 页面上的帖子全部来自 demo/posts.demo.json（虚构 DEMO_ 账号），与真实信源物理分开。完整站点用 docker-compose.yml。
+name: traderhot-demo
+
+services:
+  api:
+    build: .
+    image: traderhot-app
+    restart: unless-stopped
+    command: ["node", "demo/preview-api.ts"]
+    environment:
+      NODE_ENV: production
+      API_HOST: 0.0.0.0
+      API_PORT: "3001"
+
+  web:
+    image: traderhot-app
+    restart: unless-stopped
+    command: ["node", "apps/web/server.ts"]
+    environment:
+      NODE_ENV: production
+      API_BASE_URL: http://api:3001
+      SITE_URL: ${SITE_URL:-http://localhost:3000}
+      TRUST_PROXY: "false"
+      WEB_HOST: 0.0.0.0
+      WEB_PORT: "3000"
+    ports:
+      - "${PORT:-3000}:3000"
+    depends_on:
+      - api

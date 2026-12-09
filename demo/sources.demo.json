@@ -1,0 +1,274 @@
+{
+  "$comment": "DEMO 信源：虚构的 DEMO_ 账号，enabled=false（不抓取），只接 demo/posts.demo.json。与 industry/sources.json 物理分开，只在 SEED_SOURCES_FILE=demo/sources.demo.json 时导入。",
+  "sources": [
+    {
+      "id": "demo-x-demo_patrader",
+      "name": "DEMO：@DEMO_PAtrader",
+      "kind": "x_search",
+      "config": {
+        "query": "from:DEMO_PAtrader -filter:replies",
+        "searchType": "Latest"
+      },
+      "tier": "T2",
+      "participation_mode": "editorial",
+      "interval_minutes": 1440,
+      "tags": [
+        "DEMO",
+        "X"
+      ],
+      "site_fulltext": false,
+      "syndicate_fulltext": false,
+      "enabled": false
+    },
+    {
+      "id": "demo-x-demo_wyckofflab",
+      "name": "DEMO：@DEMO_WyckoffLab",
+      "kind": "x_search",
+      "config": {
+        "query": "from:DEMO_WyckoffLab -filter:replies",
+        "searchType": "Latest"
+      },
+      "tier": "T2",
+      "participation_mode": "editorial",
+      "interval_minutes": 1440,
+      "tags": [
+        "DEMO",
+        "X"
+      ],
+      "site_fulltext": false,
+      "syndicate_fulltext": false,
+      "enabled": false
+    },
+    {
+      "id": "demo-x-demo_ictnotes",
+      "name": "DEMO：@DEMO_ICTnotes",
+      "kind": "x_search",
+      "config": {
+        "query": "from:DEMO_ICTnotes -filter:replies",
+        "searchType": "Latest"
+      },
+      "tier": "T2",
+      "participation_mode": "editorial",
+      "interval_minutes": 1440,
+      "tags": [
+        "DEMO",
+        "X"
+      ],
+      "site_fulltext": false,
+      "syndicate_fulltext": false,
+      "enabled": false
+    },
+    {
+      "id": "demo-x-demo_flowdesk",
+      "name": "DEMO：@DEMO_FlowDesk",
+      "kind": "x_search",
+      "config": {
+        "query": "from:DEMO_FlowDesk -filter:replies",
+        "searchType": "Latest"
+      },
+      "tier": "T2",
+      "participation_mode": "editorial",
+      "interval_minutes": 1440,
+      "tags": [
+        "DEMO",
+        "X"
+      ],
+      "site_fulltext": false,
+      "syndicate_fulltext": false,
+      "enabled": false
+    },
+    {
+      "id": "demo-x-demo_scalper",
+      "name": "DEMO：@DEMO_Scalper",
+      "kind": "x_search",
+      "config": {
+        "query": "from:DEMO_Scalper -filter:replies",
+        "searchType": "Latest"
+      },
+      "tier": "T2",
+      "participation_mode": "editorial",
+      "interval_minutes": 1440,
+      "tags": [
+        "DEMO",
+        "X"
+      ],
+      "site_fulltext": false,
+      "syndicate_fulltext": false,
+      "enabled": false
+    },
+    {
+      "id": "demo-x-demo_macrowire",
+      "name": "DEMO：@DEMO_MacroWire",
+      "kind": "x_search",
+      "config": {
+        "query": "from:DEMO_MacroWire -filter:replies",
+        "searchType": "Latest"
+      },
+      "tier": "T2",
+      "participation_mode": "editorial",
+      "interval_minutes": 1440,
+      "tags": [
+        "DEMO",
+        "X"
+      ],
+      "site_fulltext": false,
+      "syndicate_fulltext": false,
+      "enabled": false,
+      "selection_class": "aggregator"
+    },
+    {
+      "id": "demo-x-demo_chaindata",
+      "name": "DEMO：@DEMO_ChainData",
+      "kind": "x_search",
+      "config": {
+        "query": "from:DEMO_ChainData -filter:replies",
+        "searchType": "Latest"
+      },
+      "tier": "T2",
+      "participation_mode": "editorial",
+      "interval_minutes": 1440,
+      "tags": [
+        "DEMO",
+        "X"
+      ],
+      "site_fulltext": false,
+      "syndicate_fulltext": false,
+      "enabled": false,
+      "selection_class": "aggregator"
+    },
+    {
+      "id": "demo-x-demo_tapereader",
+      "name": "DEMO：@DEMO_TapeReader",
+      "kind": "x_search",
+      "config": {
+        "query": "from:DEMO_TapeReader -filter:replies",
+        "searchType": "Latest"
+      },
+      "tier": "T2",
+      "participation_mode": "editorial",
+      "interval_minutes": 1440,
+      "tags": [
+        "DEMO",
+        "X"
+      ],
+      "site_fulltext": false,
+      "syndicate_fulltext": false,
+      "enabled": false
+    },
+    {
+      "id": "demo-x-demo_futurespit",
+      "name": "DEMO：@DEMO_FuturesPit",
+      "kind": "x_search",
+      "config": {
+        "query": "from:DEMO_FuturesPit -filter:replies",
+        "searchType": "Latest"
+      },
+      "tier": "T2",
+      "participation_mode": "editorial",
+      "interval_minutes": 1440,
+      "tags": [
+        "DEMO",
+        "X"
+      ],
+      "site_fulltext": false,
+      "syndicate_fulltext": false,
+      "enabled": false
+    },
+    {
+      "id": "demo-x-demo_hkmarkets",
+      "name": "DEMO：@DEMO_HKmarkets",
+      "kind": "x_search",
+      "config": {
+        "query": "from:DEMO_HKmarkets -filter:replies",
+        "searchType": "Latest"
+      },
+      "tier": "T2",
+      "participation_mode": "editorial",
+      "interval_minutes": 1440,
+      "tags": [
+        "DEMO",
+        "X"
+      ],
+      "site_fulltext": false,
+      "syndicate_fulltext": false,
+      "enabled": false,
+      "selection_class": "aggregator"
+    },
+    {
+      "id": "demo-x-demo_swingcraft",
+      "name": "DEMO：@DEMO_SwingCraft",
+      "kind": "x_search",
+      "config": {
+        "query": "from:DEMO_SwingCraft -filter:replies",
+        "searchType": "Latest"
+      },
+      "tier": "T2",
+      "participation_mode": "editorial",
+      "interval_minutes": 1440,
+      "tags": [
+        "DEMO",
+        "X"
+      ],
+      "site_fulltext": false,
+      "syndicate_fulltext": false,
+      "enabled": false
+    },
+    {
+      "id": "demo-x-demo_optionsgex",
+      "name": "DEMO：@DEMO_OptionsGEX",
+      "kind": "x_search",
+      "config": {
+        "query": "from:DEMO_OptionsGEX -filter:replies",
+        "searchType": "Latest"
+      },
+      "tier": "T2",
+      "participation_mode": "editorial",
+      "interval_minutes": 1440,
+      "tags": [
+        "DEMO",
+        "X"
+      ],
+      "site_fulltext": false,
+      "syndicate_fulltext": false,
+      "enabled": false
+    },
+    {
+      "id": "demo-x-demo_exchange",
+      "name": "DEMO：@DEMO_Exchange",
+      "kind": "x_search",
+      "config": {
+        "query": "from:DEMO_Exchange -filter:replies",
+        "searchType": "Latest"
+      },
+      "tier": "T1_5",
+      "participation_mode": "editorial",
+      "interval_minutes": 1440,
+      "tags": [
+        "DEMO",
+        "X"
+      ],
+      "site_fulltext": false,
+      "syndicate_fulltext": false,
+      "enabled": false
+    },
+    {
+      "id": "demo-x-demo_signals",
+      "name": "DEMO：@DEMO_Signals",
+      "kind": "x_search",
+      "config": {
+        "query": "from:DEMO_Signals -filter:replies",
+        "searchType": "Latest"
+      },
+      "tier": "T2",
+      "participation_mode": "editorial",
+      "interval_minutes": 1440,
+      "tags": [
+        "DEMO",
+        "X"
+      ],
+      "site_fulltext": false,
+      "syndicate_fulltext": false,
+      "enabled": false
+    }
+  ]
+}

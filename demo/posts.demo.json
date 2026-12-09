@@ -1,0 +1,607 @@
+{
+  "format": "traderhot.posts.v1",
+  "dataset": "demo",
+  "collectedAt": "2026-12-08T13:00:00.000Z",
+  "collector": {
+    "name": "handwritten-demo",
+    "note": "DEMO：示例帖子，由 TraderHot 交付方手写，账号全部为虚构的 DEMO_ 账号，不是任何真实交易者的言论，链接指向保留域名 .invalid。仅用于验收界面、翻译流程和评分展示。"
+  },
+  "accounts": [
+    {
+      "index": 1,
+      "handle": "DEMO_PAtrader",
+      "status": "ok",
+      "postCount": 2,
+      "fetchedAt": null,
+      "httpStatus": null,
+      "error": null
+    },
+    {
+      "index": 2,
+      "handle": "DEMO_WyckoffLab",
+      "status": "ok",
+      "postCount": 2,
+      "fetchedAt": null,
+      "httpStatus": null,
+      "error": null
+    },
+    {
+      "index": 3,
+      "handle": "DEMO_ICTnotes",
+      "status": "ok",
+      "postCount": 2,
+      "fetchedAt": null,
+      "httpStatus": null,
+      "error": null
+    },
+    {
+      "index": 4,
+      "handle": "DEMO_FlowDesk",
+      "status": "ok",
+      "postCount": 2,
+      "fetchedAt": null,
+      "httpStatus": null,
+      "error": null
+    },
+    {
+      "index": 5,
+      "handle": "DEMO_Scalper",
+      "status": "ok",
+      "postCount": 3,
+      "fetchedAt": null,
+      "httpStatus": null,
+      "error": null
+    },
+    {
+      "index": 6,
+      "handle": "DEMO_MacroWire",
+      "status": "ok",
+      "postCount": 2,
+      "fetchedAt": null,
+      "httpStatus": null,
+      "error": null
+    },
+    {
+      "index": 7,
+      "handle": "DEMO_ChainData",
+      "status": "ok",
+      "postCount": 2,
+      "fetchedAt": null,
+      "httpStatus": null,
+      "error": null
+    },
+    {
+      "index": 8,
+      "handle": "DEMO_TapeReader",
+      "status": "ok",
+      "postCount": 2,
+      "fetchedAt": null,
+      "httpStatus": null,
+      "error": null
+    },
+    {
+      "index": 9,
+      "handle": "DEMO_FuturesPit",
+      "status": "ok",
+      "postCount": 2,
+      "fetchedAt": null,
+      "httpStatus": null,
+      "error": null
+    },
+    {
+      "index": 10,
+      "handle": "DEMO_HKmarkets",
+      "status": "ok",
+      "postCount": 2,
+      "fetchedAt": null,
+      "httpStatus": null,
+      "error": null
+    },
+    {
+      "index": 11,
+      "handle": "DEMO_SwingCraft",
+      "status": "ok",
+      "postCount": 2,
+      "fetchedAt": null,
+      "httpStatus": null,
+      "error": null
+    },
+    {
+      "index": 12,
+      "handle": "DEMO_OptionsGEX",
+      "status": "ok",
+      "postCount": 1,
+      "fetchedAt": null,
+      "httpStatus": null,
+      "error": null
+    },
+    {
+      "index": 13,
+      "handle": "DEMO_Exchange",
+      "status": "ok",
+      "postCount": 1,
+      "fetchedAt": null,
+      "httpStatus": null,
+      "error": null
+    },
+    {
+      "index": 14,
+      "handle": "DEMO_Signals",
+      "status": "ok",
+      "postCount": 1,
+      "fetchedAt": null,
+      "httpStatus": null,
+      "error": null
+    }
+  ],
+  "posts": [
+    {
+      "tweetId": "1990000000000007919",
+      "handle": "DEMO_PAtrader",
+      "authorName": "DEMO 价格行为",
+      "text": "$BTC holding support at 96,800 after the 4H breakout retest.\nLong 97,050, stop loss 95,900, take profit 99,400 / 101,200.\nIf we lose 95,900 it's a breakdown and I'm out. Simple.",
+      "createdAt": "2026-12-08T12:55:00.000Z",
+      "lang": "en",
+      "url": "https://demo.traderhot.invalid/DEMO_PAtrader/status/1990000000000007919",
+      "replyTo": null,
+      "quoted": null,
+      "media": [],
+      "metrics": {
+        "likes": null,
+        "retweets": null,
+        "replies": null,
+        "views": null
+      }
+    },
+    {
+      "tweetId": "1990000000000015838",
+      "handle": "DEMO_WyckoffLab",
+      "authorName": "DEMO 威科夫实验室",
+      "text": "Textbook Wyckoff on $ETH daily:\n• Selling climax at 2,880\n• Spring to 2,815 on low volume\n• SOS through 3,240\nThis is accumulation, not distribution. LPS retest around 3,150 is where I'd look.",
+      "createdAt": "2026-12-08T12:18:00.000Z",
+      "lang": "en",
+      "url": "https://demo.traderhot.invalid/DEMO_WyckoffLab/status/1990000000000015838",
+      "replyTo": null,
+      "quoted": null,
+      "media": [],
+      "metrics": {
+        "likes": null,
+        "retweets": null,
+        "replies": null,
+        "views": null
+      }
+    },
+    {
+      "tweetId": "1990000000000023757",
+      "handle": "DEMO_ICTnotes",
+      "authorName": "DEMO ICT 笔记",
+      "text": "NQ 15m: sweep of the Asia lows (SSL), then a CHoCH and a clean FVG at 21,412–21,428.\nWaiting for price to return to the FVG inside the NY Kill Zone. Target the 21,560 highs. Invalidation below 21,380.",
+      "createdAt": "2026-12-08T11:41:00.000Z",
+      "lang": "en",
+      "url": "https://demo.traderhot.invalid/DEMO_ICTnotes/status/1990000000000023757",
+      "replyTo": null,
+      "quoted": null,
+      "media": [],
+      "metrics": {
+        "likes": null,
+        "retweets": null,
+        "replies": null,
+        "views": null
+      }
+    },
+    {
+      "tweetId": "1990000000000031676",
+      "handle": "DEMO_FlowDesk",
+      "authorName": "DEMO 订单流",
+      "text": "ES footprint into the close: +4,200 delta at 6,085 but price couldn't get through the POC at 6,092.\nAbsorption. Sellers are sitting there. Order flow says fade the pop until 6,092 breaks.",
+      "createdAt": "2026-12-08T11:04:00.000Z",
+      "lang": "en",
+      "url": "https://demo.traderhot.invalid/DEMO_FlowDesk/status/1990000000000031676",
+      "replyTo": null,
+      "quoted": null,
+      "media": [],
+      "metrics": {
+        "likes": null,
+        "retweets": null,
+        "replies": null,
+        "views": null
+      }
+    },
+    {
+      "tweetId": "1990000000000039595",
+      "handle": "DEMO_Scalper",
+      "authorName": "DEMO 剥头皮",
+      "text": "Scalping the open today. 3 trades on $SPY:\n1) long 601.20 → 601.85 ✅\n2) short 602.10 → 601.70 ✅\n3) long 601.40 stopped -0.30 ❌\nNet +0.75. Done for the day lol",
+      "createdAt": "2026-12-08T10:27:00.000Z",
+      "lang": "en",
+      "url": "https://demo.traderhot.invalid/DEMO_Scalper/status/1990000000000039595",
+      "replyTo": null,
+      "quoted": null,
+      "media": [],
+      "metrics": {
+        "likes": null,
+        "retweets": null,
+        "replies": null,
+        "views": null
+      }
+    },
+    {
+      "tweetId": "1990000000000047514",
+      "handle": "DEMO_MacroWire",
+      "authorName": "DEMO 宏观快讯",
+      "text": "BREAKING: US CPI 2.9% y/y vs 3.0% expected. Core 3.1% vs 3.2% exp.\nCME FedWatch now prices a 68% chance of a cut in January, up from 41% yesterday.\n$DXY -0.6%, 10Y yield 4.18%.",
+      "createdAt": "2026-12-08T09:50:00.000Z",
+      "lang": "en",
+      "url": "https://demo.traderhot.invalid/DEMO_MacroWire/status/1990000000000047514",
+      "replyTo": null,
+      "quoted": null,
+      "media": [],
+      "metrics": {
+        "likes": null,
+        "retweets": null,
+        "replies": null,
+        "views": null
+      }
+    },
+    {
+      "tweetId": "1990000000000055433",
+      "handle": "DEMO_ChainData",
+      "authorName": "DEMO 链上数据",
+      "text": "Spot BTC ETFs saw +$612.4M net inflows yesterday.\n@BlackRock's IBIT alone: +$398.1M.\nThat's the 6th straight day of inflows. Data: https://demo.traderhot.invalid/etf-flows",
+      "createdAt": "2026-12-08T09:13:00.000Z",
+      "lang": "en",
+      "url": "https://demo.traderhot.invalid/DEMO_ChainData/status/1990000000000055433",
+      "replyTo": null,
+      "quoted": null,
+      "media": [],
+      "metrics": {
+        "likes": null,
+        "retweets": null,
+        "replies": null,
+        "views": null
+      }
+    },
+    {
+      "tweetId": "1990000000000063352",
+      "handle": "DEMO_TapeReader",
+      "authorName": "DEMO 读盘手",
+      "text": "$NVDA earnings Wed AMC. Implied move ±7.8%.\nI'm long the 150/160 call spread for 3.20. Max loss is the premium, that's my risk management.\nNot adding before the print.",
+      "createdAt": "2026-12-08T08:36:00.000Z",
+      "lang": "en",
+      "url": "https://demo.traderhot.invalid/DEMO_TapeReader/status/1990000000000063352",
+      "replyTo": null,
+      "quoted": null,
+      "media": [],
+      "metrics": {
+        "likes": null,
+        "retweets": null,
+        "replies": null,
+        "views": null
+      }
+    },
+    {
+      "tweetId": "1990000000000071271",
+      "handle": "DEMO_FuturesPit",
+      "authorName": "DEMO 期货坑",
+      "text": "Crude ($CL) stuck in consolidation 68.40–71.90 for 9 sessions.\nVolatility compressing, ATR down 35%.\nWhoever wins the range wins the next $5. Watching the EIA number Wednesday.",
+      "createdAt": "2026-12-08T07:59:00.000Z",
+      "lang": "en",
+      "url": "https://demo.traderhot.invalid/DEMO_FuturesPit/status/1990000000000071271",
+      "replyTo": null,
+      "quoted": null,
+      "media": [],
+      "metrics": {
+        "likes": null,
+        "retweets": null,
+        "replies": null,
+        "views": null
+      }
+    },
+    {
+      "tweetId": "1990000000000079190",
+      "handle": "DEMO_HKmarkets",
+      "authorName": "DEMO 港股观察",
+      "text": "Hang Seng +2.4% to 20,318 as southbound flows hit HK$18.6B, the biggest day since October.\nTech leads: $9988.HK +5.1%, $0700.HK +3.3%.",
+      "createdAt": "2026-12-08T07:22:00.000Z",
+      "lang": "en",
+      "url": "https://demo.traderhot.invalid/DEMO_HKmarkets/status/1990000000000079190",
+      "replyTo": null,
+      "quoted": null,
+      "media": [],
+      "metrics": {
+        "likes": null,
+        "retweets": null,
+        "replies": null,
+        "views": null
+      }
+    },
+    {
+      "tweetId": "1990000000000087109",
+      "handle": "DEMO_SwingCraft",
+      "authorName": "DEMO 波段工坊",
+      "text": "Swing trading idea: $AMD weekly bull flag.\nBreakout trigger 168.50, stop 158, target 192.\nRisk 10.5 to make 23.5, R:R ~2.2. Position sized for a 1% drawdown max.",
+      "createdAt": "2026-12-08T06:45:00.000Z",
+      "lang": "en",
+      "url": "https://demo.traderhot.invalid/DEMO_SwingCraft/status/1990000000000087109",
+      "replyTo": null,
+      "quoted": null,
+      "media": [],
+      "metrics": {
+        "likes": null,
+        "retweets": null,
+        "replies": null,
+        "views": null
+      }
+    },
+    {
+      "tweetId": "1990000000000095028",
+      "handle": "DEMO_OptionsGEX",
+      "authorName": "DEMO 期权 Gamma",
+      "text": "SPX gamma flip sits at 6,040. Above it dealers are long gamma → pinned, low volatility.\nBelow 6,040 they're short gamma and moves get bigger.\n0DTE volume is 61% of total today. Respect the levels.",
+      "createdAt": "2026-12-08T06:08:00.000Z",
+      "lang": "en",
+      "url": "https://demo.traderhot.invalid/DEMO_OptionsGEX/status/1990000000000095028",
+      "replyTo": null,
+      "quoted": null,
+      "media": [],
+      "metrics": {
+        "likes": null,
+        "retweets": null,
+        "replies": null,
+        "views": null
+      }
+    },
+    {
+      "tweetId": "1990000000000102947",
+      "handle": "DEMO_PAtrader",
+      "authorName": "DEMO 价格行为",
+      "text": "ES 5m: rejected 6,100 resistance three times this morning. Short 6,098, stop 6,106, target 6,072.",
+      "createdAt": "2026-12-08T05:31:00.000Z",
+      "lang": "en",
+      "url": "https://demo.traderhot.invalid/DEMO_PAtrader/status/1990000000000102947",
+      "replyTo": null,
+      "quoted": null,
+      "media": [],
+      "metrics": {
+        "likes": null,
+        "retweets": null,
+        "replies": null,
+        "views": null
+      }
+    },
+    {
+      "tweetId": "1990000000000110866",
+      "handle": "DEMO_MacroWire",
+      "authorName": "DEMO 宏观快讯",
+      "text": "Fed's Waller: \"I'm comfortable cutting again if inflation keeps cooling.\" Says the labor market is \"softening but not breaking.\"\nMarkets: 2Y yield -7bps to 3.91%.",
+      "createdAt": "2026-12-08T04:54:00.000Z",
+      "lang": "en",
+      "url": "https://demo.traderhot.invalid/DEMO_MacroWire/status/1990000000000110866",
+      "replyTo": null,
+      "quoted": null,
+      "media": [],
+      "metrics": {
+        "likes": null,
+        "retweets": null,
+        "replies": null,
+        "views": null
+      }
+    },
+    {
+      "tweetId": "1990000000000118785",
+      "handle": "DEMO_WyckoffLab",
+      "authorName": "DEMO 威科夫实验室",
+      "text": "Quick Wyckoff lesson: a spring is NOT just a fake breakdown.\nYou need (1) a defined trading range, (2) a dip below support, (3) a fast reclaim, ideally on lower volume than the selling climax.\nNo range = no spring.",
+      "createdAt": "2026-12-08T04:17:00.000Z",
+      "lang": "en",
+      "url": "https://demo.traderhot.invalid/DEMO_WyckoffLab/status/1990000000000118785",
+      "replyTo": null,
+      "quoted": null,
+      "media": [],
+      "metrics": {
+        "likes": null,
+        "retweets": null,
+        "replies": null,
+        "views": null
+      }
+    },
+    {
+      "tweetId": "1990000000000126704",
+      "handle": "DEMO_ICTnotes",
+      "authorName": "DEMO ICT 笔记",
+      "text": "SMC 101: an order block is the last opposite candle before a displacement that causes a BOS.\nIf the OB gets fully mitigated it's dead, stop drawing it.\nMost people mark 10 OBs per chart. Mark 2.",
+      "createdAt": "2026-12-08T03:40:00.000Z",
+      "lang": "en",
+      "url": "https://demo.traderhot.invalid/DEMO_ICTnotes/status/1990000000000126704",
+      "replyTo": null,
+      "quoted": null,
+      "media": [],
+      "metrics": {
+        "likes": null,
+        "retweets": null,
+        "replies": null,
+        "views": null
+      }
+    },
+    {
+      "tweetId": "1990000000000134623",
+      "handle": "DEMO_FlowDesk",
+      "authorName": "DEMO 订单流",
+      "text": "BTC perp funding at +0.041% every 8h and OI up $1.9B in 24h while price is flat.\nThat's crowded longs. A liquidity sweep below 95k wouldn't surprise me.",
+      "createdAt": "2026-12-08T03:03:00.000Z",
+      "lang": "en",
+      "url": "https://demo.traderhot.invalid/DEMO_FlowDesk/status/1990000000000134623",
+      "replyTo": null,
+      "quoted": null,
+      "media": [],
+      "metrics": {
+        "likes": null,
+        "retweets": null,
+        "replies": null,
+        "views": null
+      }
+    },
+    {
+      "tweetId": "1990000000000142542",
+      "handle": "DEMO_Scalper",
+      "authorName": "DEMO 剥头皮",
+      "text": "Revenge trading after a stop loss is the dumbest shit you can do. It turns a -$200 day into a -$2,000 day. Ask me how I know 🤡\nWalk away. The market will be there tomorrow, your account might not.",
+      "createdAt": "2026-12-08T02:26:00.000Z",
+      "lang": "en",
+      "url": "https://demo.traderhot.invalid/DEMO_Scalper/status/1990000000000142542",
+      "replyTo": null,
+      "quoted": null,
+      "media": [],
+      "metrics": {
+        "likes": null,
+        "retweets": null,
+        "replies": null,
+        "views": null
+      }
+    },
+    {
+      "tweetId": "1990000000000150461",
+      "handle": "DEMO_ChainData",
+      "authorName": "DEMO 链上数据",
+      "text": "Whale alert: 12,000 $ETH (~$38.2M) moved from a 2019 ICO wallet to an exchange deposit address 14 minutes ago.\nNot saying it's a sell. Saying watch it.",
+      "createdAt": "2026-12-08T01:49:00.000Z",
+      "lang": "en",
+      "url": "https://demo.traderhot.invalid/DEMO_ChainData/status/1990000000000150461",
+      "replyTo": null,
+      "quoted": null,
+      "media": [],
+      "metrics": {
+        "likes": null,
+        "retweets": null,
+        "replies": null,
+        "views": null
+      }
+    },
+    {
+      "tweetId": "1990000000000158380",
+      "handle": "DEMO_SwingCraft",
+      "authorName": "DEMO 波段工坊",
+      "text": "Everyone calling a bear market on $TSLA after a -22% drawdown from the high.\nIt's still above the 200-day. A bear market starts when the bulls stop buying dips, and they haven't yet.",
+      "createdAt": "2026-12-08T01:12:00.000Z",
+      "lang": "en",
+      "url": "https://demo.traderhot.invalid/DEMO_SwingCraft/status/1990000000000158380",
+      "replyTo": null,
+      "quoted": null,
+      "media": [],
+      "metrics": {
+        "likes": null,
+        "retweets": null,
+        "replies": null,
+        "views": null
+      }
+    },
+    {
+      "tweetId": "1990000000000166299",
+      "handle": "DEMO_FuturesPit",
+      "authorName": "DEMO 期货坑",
+      "text": "Gold ($GC) printed a new ATH at 2,987.4 overnight. Bull market in hard assets is not over.\nFirst support 2,940, then 2,905. I'm long from 2,861, trailing my stop to 2,935.",
+      "createdAt": "2026-12-08T00:35:00.000Z",
+      "lang": "en",
+      "url": "https://demo.traderhot.invalid/DEMO_FuturesPit/status/1990000000000166299",
+      "replyTo": null,
+      "quoted": null,
+      "media": [],
+      "metrics": {
+        "likes": null,
+        "retweets": null,
+        "replies": null,
+        "views": null
+      }
+    },
+    {
+      "tweetId": "1990000000000174218",
+      "handle": "DEMO_Exchange",
+      "authorName": "DEMO 交易所公告",
+      "text": "Notice: Starting 2026-12-14, initial margin for Micro E-mini Nasdaq-100 (MNQ) futures will increase to $2,350 per contract.\nDetails: https://demo.traderhot.invalid/notices/4471",
+      "createdAt": "2026-12-07T23:58:00.000Z",
+      "lang": "en",
+      "url": "https://demo.traderhot.invalid/DEMO_Exchange/status/1990000000000174218",
+      "replyTo": null,
+      "quoted": null,
+      "media": [],
+      "metrics": {
+        "likes": null,
+        "retweets": null,
+        "replies": null,
+        "views": null
+      }
+    },
+    {
+      "tweetId": "1990000000000182137",
+      "handle": "DEMO_TapeReader",
+      "authorName": "DEMO 读盘手",
+      "text": "Took a short on $COIN at 312.40 after the failed breakout. Stop 321. First target 289.\nLiquidity above 320 got grabbed and it dumped. Classic.",
+      "createdAt": "2026-12-07T23:21:00.000Z",
+      "lang": "en",
+      "url": "https://demo.traderhot.invalid/DEMO_TapeReader/status/1990000000000182137",
+      "replyTo": null,
+      "quoted": null,
+      "media": [],
+      "metrics": {
+        "likes": null,
+        "retweets": null,
+        "replies": null,
+        "views": null
+      }
+    },
+    {
+      "tweetId": "1990000000000190056",
+      "handle": "DEMO_HKmarkets",
+      "authorName": "DEMO 港股观察",
+      "text": "上证指数收复 3,400 点，两市成交额 1.42 万亿元，连续 3 个交易日破万亿。券商板块领涨，$600030.SH +6.8%。",
+      "createdAt": "2026-12-07T22:44:00.000Z",
+      "lang": "zh",
+      "url": "https://demo.traderhot.invalid/DEMO_HKmarkets/status/1990000000000190056",
+      "replyTo": null,
+      "quoted": null,
+      "media": [],
+      "metrics": {
+        "likes": null,
+        "retweets": null,
+        "replies": null,
+        "views": null
+      }
+    },
+    {
+      "tweetId": "1990000000000197975",
+      "handle": "DEMO_Signals",
+      "authorName": "DEMO 喊单群（噪声样例）",
+      "text": "🚀🚀 100x gem incoming!! Join my VIP group for the next pump, only 20 spots left 👉 https://demo.traderhot.invalid/vip",
+      "createdAt": "2026-12-07T22:07:00.000Z",
+      "lang": "en",
+      "url": "https://demo.traderhot.invalid/DEMO_Signals/status/1990000000000197975",
+      "replyTo": null,
+      "quoted": null,
+      "media": [],
+      "metrics": {
+        "likes": null,
+        "retweets": null,
+        "replies": null,
+        "views": null
+      }
+    },
+    {
+      "tweetId": "1990000000000205894",
+      "handle": "DEMO_Scalper",
+      "authorName": "DEMO 剥头皮",
+      "text": "Best ramen in Tokyo is in Ebisu, fight me 🍜",
+      "createdAt": "2026-12-07T21:30:00.000Z",
+      "lang": "en",
+      "url": "https://demo.traderhot.invalid/DEMO_Scalper/status/1990000000000205894",
+      "replyTo": null,
+      "quoted": null,
+      "media": [],
+      "metrics": {
+        "likes": null,
+        "retweets": null,
+        "replies": null,
+        "views": null
+      }
+    }
+  ]
+}
