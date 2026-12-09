@@ -1,0 +1,43 @@
+// Seeds a fresh site from the industry pack: the demo sources (industry/sources.json, only the ones not
+// there yet, so admin edits are never undone). Topics need no seeding: they are read from industry/topics.json.
+// Re-runnable:  node --env-file=.env scripts/seed.ts
+import { readFileSync } from "node:fs";
+import path from "node:path";
+import { REPO_ROOT } from "@aihot/backend/config";
+import { closeDb, sql } from "@aihot/backend/db";
+import { assertSupportedConfig } from "@aihot/backend/sources/config-keys";
+
+interface SeedSource {
+  id: string;
+  name: string;
+  kind: "rss" | "web_list" | "json_list" | "x_search" | "mp_account" | "external";
+  config: Record<string, unknown>;
+  tier?: string;
+  owner_entity_id?: string | null;
+  participation_mode?: string;
+  interval_minutes?: number;
+  tags?: string[];
+  site_fulltext?: boolean;
+  syndicate_fulltext?: boolean;
+  enabled?: boolean;
+  /** TraderHot: the source's class (industry/selection.ts SELECTION.classes), raising its threshold. */
+  selection_class?: string | null;
+}
+
+// TraderHot: SEED_SOURCES_FILE adds another file of the same shape (demo/sources.demo.json for the DEMO profile).
+const files = ["industry/sources.json", ...(process.env.SEED_SOURCES_FILE ? [process.env.SEED_SOURCES_FILE] : [])];
+const sources = files.flatMap((f) => (JSON.parse(readFileSync(path.join(REPO_ROOT, f), "utf8")) as { sources: SeedSource[] }).sources);
+let added = 0;
+for (const s of sources) {
+  assertSupportedConfig(s.kind, s.config);
+  const tier = s.tier ?? "T2";
+  const inserted = await sql`
+    INSERT INTO sources (id, name, kind, config, tier, owner_entity_id, participation_mode, interval_minutes, tags, site_fulltext, syndicate_fulltext, enabled, selection_class, next_fetch_at)
+    VALUES (${s.id}, ${s.name}, ${s.kind}, ${sql.json(s.config as never)}, ${tier}, ${s.owner_entity_id ?? null},
+            ${s.participation_mode ?? "editorial"}, ${s.interval_minutes ?? 60}, ${s.tags ?? []}, ${s.site_fulltext ?? false}, ${s.syndicate_fulltext ?? false},
+            ${s.enabled ?? true}, ${s.selection_class ?? null}, now())
+    ON CONFLICT (id) DO NOTHING RETURNING id`;
+  added += inserted.length;
+}
+console.log(`sources: ${added} added, ${sources.length - added} already there`);
+await closeDb();
