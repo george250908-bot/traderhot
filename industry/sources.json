@@ -1,0 +1,5443 @@
+{
+  "$comment": "TraderHot 正式信源：委托方核定的 300 个 X 账号（粉丝 ≥1 万，逐字核对版；已硬性排除 @WyckoffAnalysis、@stageanalysis、@Trader_XO、@ByzGeneral）。首次启动时由 scripts/seed.ts 导入，已存在的不覆盖。kind 为 x_search：既可接 SocialData 自动抓取，也可由 scripts/traderhot/import-posts.ts 把外部抓到的帖子导入同一信源。id 规则 x-<handle 小写>。selection_class 为 TraderHot 扩展字段（seed.ts 已支持）。顺序即抓取顺序（第 1–300 个）。",
+  "sources": [
+    {
+      "id": "x-cz_binance",
+      "name": "X：@cz_binance",
+      "kind": "x_search",
+      "config": {
+        "query": "from:cz_binance -filter:replies",
+        "searchType": "Latest"
+      },
+      "tier": "T2",
+      "participation_mode": "editorial",
+      "interval_minutes": 120,
+      "tags": [
+        "X",
+        "个人"
+      ],
+      "site_fulltext": false,
+      "syndicate_fulltext": false
+    },
+    {
+      "id": "x-unusual_whales",
+      "name": "X：@unusual_whales",
+      "kind": "x_search",
+      "config": {
+        "query": "from:unusual_whales -filter:replies",
+        "searchType": "Latest"
+      },
+      "tier": "T2",
+      "participation_mode": "editorial",
+      "interval_minutes": 120,
+      "tags": [
+        "X",
+        "快讯"
+      ],
+      "site_fulltext": false,
+      "syndicate_fulltext": false,
+      "selection_class": "aggregator"
+    },
+    {
+      "id": "x-justinsuntron",
+      "name": "X：@justinsuntron",
+      "kind": "x_search",
+      "config": {
+        "query": "from:justinsuntron -filter:replies",
+        "searchType": "Latest"
+      },
+      "tier": "T2",
+      "participation_mode": "editorial",
+      "interval_minutes": 120,
+      "tags": [
+        "X",
+        "个人"
+      ],
+      "site_fulltext": false,
+      "syndicate_fulltext": false
+    },
+    {
+      "id": "x-zerohedge",
+      "name": "X：@ZeroHedge",
+      "kind": "x_search",
+      "config": {
+        "query": "from:ZeroHedge -filter:replies",
+        "searchType": "Latest"
+      },
+      "tier": "T2",
+      "participation_mode": "editorial",
+      "interval_minutes": 120,
+      "tags": [
+        "X",
+        "快讯"
+      ],
+      "site_fulltext": false,
+      "syndicate_fulltext": false,
+      "selection_class": "aggregator"
+    },
+    {
+      "id": "x-cathiedwood",
+      "name": "X：@CathieDWood",
+      "kind": "x_search",
+      "config": {
+        "query": "from:CathieDWood -filter:replies",
+        "searchType": "Latest"
+      },
+      "tier": "T2",
+      "participation_mode": "editorial",
+      "interval_minutes": 120,
+      "tags": [
+        "X",
+        "个人"
+      ],
+      "site_fulltext": false,
+      "syndicate_fulltext": false
+    },
+    {
+      "id": "x-kobeissiletter",
+      "name": "X：@kobeissiletter",
+      "kind": "x_search",
+      "config": {
+        "query": "from:kobeissiletter -filter:replies",
+        "searchType": "Latest"
+      },
+      "tier": "T2",
+      "participation_mode": "editorial",
+      "interval_minutes": 120,
+      "tags": [
+        "X",
+        "快讯"
+      ],
+      "site_fulltext": false,
+      "syndicate_fulltext": false,
+      "selection_class": "aggregator"
+    },
+    {
+      "id": "x-jimcramer",
+      "name": "X：@jimcramer",
+      "kind": "x_search",
+      "config": {
+        "query": "from:jimcramer -filter:replies",
+        "searchType": "Latest"
+      },
+      "tier": "T2",
+      "participation_mode": "editorial",
+      "interval_minutes": 120,
+      "tags": [
+        "X",
+        "个人"
+      ],
+      "site_fulltext": false,
+      "syndicate_fulltext": false
+    },
+    {
+      "id": "x-100trillionusd",
+      "name": "X：@100trillionUSD",
+      "kind": "x_search",
+      "config": {
+        "query": "from:100trillionUSD -filter:replies",
+        "searchType": "Latest"
+      },
+      "tier": "T2",
+      "participation_mode": "editorial",
+      "interval_minutes": 120,
+      "tags": [
+        "X",
+        "个人"
+      ],
+      "site_fulltext": false,
+      "syndicate_fulltext": false
+    },
+    {
+      "id": "x-ashcrypto",
+      "name": "X：@AshCrypto",
+      "kind": "x_search",
+      "config": {
+        "query": "from:AshCrypto -filter:replies",
+        "searchType": "Latest"
+      },
+      "tier": "T2",
+      "participation_mode": "editorial",
+      "interval_minutes": 120,
+      "tags": [
+        "X",
+        "个人"
+      ],
+      "site_fulltext": false,
+      "syndicate_fulltext": false
+    },
+    {
+      "id": "x-peterschiff",
+      "name": "X：@PeterSchiff",
+      "kind": "x_search",
+      "config": {
+        "query": "from:PeterSchiff -filter:replies",
+        "searchType": "Latest"
+      },
+      "tier": "T2",
+      "participation_mode": "editorial",
+      "interval_minutes": 120,
+      "tags": [
+        "X",
+        "个人"
+      ],
+      "site_fulltext": false,
+      "syndicate_fulltext": false
+    },
+    {
+      "id": "x-mmcrypto",
+      "name": "X：@MMCrypto",
+      "kind": "x_search",
+      "config": {
+        "query": "from:MMCrypto -filter:replies",
+        "searchType": "Latest"
+      },
+      "tier": "T2",
+      "participation_mode": "editorial",
+      "interval_minutes": 120,
+      "tags": [
+        "X",
+        "个人"
+      ],
+      "site_fulltext": false,
+      "syndicate_fulltext": false
+    },
+    {
+      "id": "x-nyse",
+      "name": "X：@NYSE",
+      "kind": "x_search",
+      "config": {
+        "query": "from:NYSE -filter:replies",
+        "searchType": "Latest",
+        "publisherRole": "organization"
+      },
+      "tier": "T1_5",
+      "participation_mode": "editorial",
+      "interval_minutes": 120,
+      "tags": [
+        "X",
+        "官方"
+      ],
+      "site_fulltext": false,
+      "syndicate_fulltext": false,
+      "owner_entity_id": "nyse"
+    },
+    {
+      "id": "x-cryptorover",
+      "name": "X：@CryptoRover",
+      "kind": "x_search",
+      "config": {
+        "query": "from:CryptoRover -filter:replies",
+        "searchType": "Latest"
+      },
+      "tier": "T2",
+      "participation_mode": "editorial",
+      "interval_minutes": 120,
+      "tags": [
+        "X",
+        "个人"
+      ],
+      "site_fulltext": false,
+      "syndicate_fulltext": false
+    },
+    {
+      "id": "x-federalreserve",
+      "name": "X：@federalreserve",
+      "kind": "x_search",
+      "config": {
+        "query": "from:federalreserve -filter:replies",
+        "searchType": "Latest",
+        "publisherRole": "organization"
+      },
+      "tier": "T1_5",
+      "participation_mode": "editorial",
+      "interval_minutes": 120,
+      "tags": [
+        "X",
+        "官方"
+      ],
+      "site_fulltext": false,
+      "syndicate_fulltext": false,
+      "owner_entity_id": "federal-reserve"
+    },
+    {
+      "id": "x-lidangzzz",
+      "name": "X：@lidangzzz",
+      "kind": "x_search",
+      "config": {
+        "query": "from:lidangzzz -filter:replies",
+        "searchType": "Latest"
+      },
+      "tier": "T2",
+      "participation_mode": "editorial",
+      "interval_minutes": 120,
+      "tags": [
+        "X",
+        "个人"
+      ],
+      "site_fulltext": false,
+      "syndicate_fulltext": false
+    },
+    {
+      "id": "x-raoulgmi",
+      "name": "X：@RaoulGMI",
+      "kind": "x_search",
+      "config": {
+        "query": "from:RaoulGMI -filter:replies",
+        "searchType": "Latest"
+      },
+      "tier": "T2",
+      "participation_mode": "editorial",
+      "interval_minutes": 120,
+      "tags": [
+        "X",
+        "个人"
+      ],
+      "site_fulltext": false,
+      "syndicate_fulltext": false
+    },
+    {
+      "id": "x-blknoiz06",
+      "name": "X：@blknoiz06",
+      "kind": "x_search",
+      "config": {
+        "query": "from:blknoiz06 -filter:replies",
+        "searchType": "Latest"
+      },
+      "tier": "T2",
+      "participation_mode": "editorial",
+      "interval_minutes": 120,
+      "tags": [
+        "X",
+        "个人"
+      ],
+      "site_fulltext": false,
+      "syndicate_fulltext": false
+    },
+    {
+      "id": "x-peterlbrandt",
+      "name": "X：@PeterLBrandt",
+      "kind": "x_search",
+      "config": {
+        "query": "from:PeterLBrandt -filter:replies",
+        "searchType": "Latest"
+      },
+      "tier": "T2",
+      "participation_mode": "editorial",
+      "interval_minutes": 120,
+      "tags": [
+        "X",
+        "个人"
+      ],
+      "site_fulltext": false,
+      "syndicate_fulltext": false
+    },
+    {
+      "id": "x-benjamincowen",
+      "name": "X：@BenjaminCowen",
+      "kind": "x_search",
+      "config": {
+        "query": "from:BenjaminCowen -filter:replies",
+        "searchType": "Latest"
+      },
+      "tier": "T2",
+      "participation_mode": "editorial",
+      "interval_minutes": 120,
+      "tags": [
+        "X",
+        "个人"
+      ],
+      "site_fulltext": false,
+      "syndicate_fulltext": false
+    },
+    {
+      "id": "x-goldmansachs",
+      "name": "X：@GoldmanSachs",
+      "kind": "x_search",
+      "config": {
+        "query": "from:GoldmanSachs -filter:replies",
+        "searchType": "Latest",
+        "publisherRole": "organization"
+      },
+      "tier": "T1_5",
+      "participation_mode": "editorial",
+      "interval_minutes": 120,
+      "tags": [
+        "X",
+        "官方"
+      ],
+      "site_fulltext": false,
+      "syndicate_fulltext": false,
+      "owner_entity_id": "goldman-sachs"
+    },
+    {
+      "id": "x-documentingbtc",
+      "name": "X：@DocumentingBTC",
+      "kind": "x_search",
+      "config": {
+        "query": "from:DocumentingBTC -filter:replies",
+        "searchType": "Latest"
+      },
+      "tier": "T2",
+      "participation_mode": "editorial",
+      "interval_minutes": 120,
+      "tags": [
+        "X",
+        "快讯"
+      ],
+      "site_fulltext": false,
+      "syndicate_fulltext": false,
+      "selection_class": "aggregator"
+    },
+    {
+      "id": "x-elerianm",
+      "name": "X：@elerianm",
+      "kind": "x_search",
+      "config": {
+        "query": "from:elerianm -filter:replies",
+        "searchType": "Latest"
+      },
+      "tier": "T2",
+      "participation_mode": "editorial",
+      "interval_minutes": 120,
+      "tags": [
+        "X",
+        "个人"
+      ],
+      "site_fulltext": false,
+      "syndicate_fulltext": false
+    },
+    {
+      "id": "x-zachxbt",
+      "name": "X：@ZachXBT",
+      "kind": "x_search",
+      "config": {
+        "query": "from:ZachXBT -filter:replies",
+        "searchType": "Latest"
+      },
+      "tier": "T2",
+      "participation_mode": "editorial",
+      "interval_minutes": 120,
+      "tags": [
+        "X",
+        "个人"
+      ],
+      "site_fulltext": false,
+      "syndicate_fulltext": false
+    },
+    {
+      "id": "x-blackrock",
+      "name": "X：@BlackRock",
+      "kind": "x_search",
+      "config": {
+        "query": "from:BlackRock -filter:replies",
+        "searchType": "Latest",
+        "publisherRole": "organization"
+      },
+      "tier": "T1_5",
+      "participation_mode": "editorial",
+      "interval_minutes": 120,
+      "tags": [
+        "X",
+        "官方"
+      ],
+      "site_fulltext": false,
+      "syndicate_fulltext": false,
+      "owner_entity_id": "blackrock"
+    },
+    {
+      "id": "x-scottmelker",
+      "name": "X：@scottmelker",
+      "kind": "x_search",
+      "config": {
+        "query": "from:scottmelker -filter:replies",
+        "searchType": "Latest"
+      },
+      "tier": "T2",
+      "participation_mode": "editorial",
+      "interval_minutes": 120,
+      "tags": [
+        "X",
+        "个人"
+      ],
+      "site_fulltext": false,
+      "syndicate_fulltext": false
+    },
+    {
+      "id": "x-pentosh1",
+      "name": "X：@Pentosh1",
+      "kind": "x_search",
+      "config": {
+        "query": "from:Pentosh1 -filter:replies",
+        "searchType": "Latest"
+      },
+      "tier": "T2",
+      "participation_mode": "editorial",
+      "interval_minutes": 120,
+      "tags": [
+        "X",
+        "个人"
+      ],
+      "site_fulltext": false,
+      "syndicate_fulltext": false
+    },
+    {
+      "id": "x-steve_hanke",
+      "name": "X：@Steve_Hanke",
+      "kind": "x_search",
+      "config": {
+        "query": "from:Steve_Hanke -filter:replies",
+        "searchType": "Latest"
+      },
+      "tier": "T2",
+      "participation_mode": "editorial",
+      "interval_minutes": 120,
+      "tags": [
+        "X",
+        "个人"
+      ],
+      "site_fulltext": false,
+      "syndicate_fulltext": false
+    },
+    {
+      "id": "x-jpmorgan",
+      "name": "X：@jpmorgan",
+      "kind": "x_search",
+      "config": {
+        "query": "from:jpmorgan -filter:replies",
+        "searchType": "Latest",
+        "publisherRole": "organization"
+      },
+      "tier": "T1_5",
+      "participation_mode": "editorial",
+      "interval_minutes": 120,
+      "tags": [
+        "X",
+        "官方"
+      ],
+      "site_fulltext": false,
+      "syndicate_fulltext": false,
+      "owner_entity_id": "jpmorgan"
+    },
+    {
+      "id": "x-i_am_the_ict",
+      "name": "X：@I_Am_The_ICT",
+      "kind": "x_search",
+      "config": {
+        "query": "from:I_Am_The_ICT -filter:replies",
+        "searchType": "Latest"
+      },
+      "tier": "T2",
+      "participation_mode": "editorial",
+      "interval_minutes": 120,
+      "tags": [
+        "X",
+        "个人"
+      ],
+      "site_fulltext": false,
+      "syndicate_fulltext": false
+    },
+    {
+      "id": "x-thecryptodog",
+      "name": "X：@TheCryptoDog",
+      "kind": "x_search",
+      "config": {
+        "query": "from:TheCryptoDog -filter:replies",
+        "searchType": "Latest"
+      },
+      "tier": "T2",
+      "participation_mode": "editorial",
+      "interval_minutes": 120,
+      "tags": [
+        "X",
+        "个人"
+      ],
+      "site_fulltext": false,
+      "syndicate_fulltext": false
+    },
+    {
+      "id": "x-cryptocred",
+      "name": "X：@CryptoCred",
+      "kind": "x_search",
+      "config": {
+        "query": "from:CryptoCred -filter:replies",
+        "searchType": "Latest"
+      },
+      "tier": "T2",
+      "participation_mode": "editorial",
+      "interval_minutes": 120,
+      "tags": [
+        "X",
+        "个人"
+      ],
+      "site_fulltext": false,
+      "syndicate_fulltext": false
+    },
+    {
+      "id": "x-arkinvest",
+      "name": "X：@ARKInvest",
+      "kind": "x_search",
+      "config": {
+        "query": "from:ARKInvest -filter:replies",
+        "searchType": "Latest",
+        "publisherRole": "organization"
+      },
+      "tier": "T1_5",
+      "participation_mode": "editorial",
+      "interval_minutes": 120,
+      "tags": [
+        "X",
+        "官方"
+      ],
+      "site_fulltext": false,
+      "syndicate_fulltext": false,
+      "owner_entity_id": "ark-invest"
+    },
+    {
+      "id": "x-cryptomichnl",
+      "name": "X：@CryptoMichNL",
+      "kind": "x_search",
+      "config": {
+        "query": "from:CryptoMichNL -filter:replies",
+        "searchType": "Latest"
+      },
+      "tier": "T2",
+      "participation_mode": "editorial",
+      "interval_minutes": 120,
+      "tags": [
+        "X",
+        "个人"
+      ],
+      "site_fulltext": false,
+      "syndicate_fulltext": false
+    },
+    {
+      "id": "x-markminervini",
+      "name": "X：@markminervini",
+      "kind": "x_search",
+      "config": {
+        "query": "from:markminervini -filter:replies",
+        "searchType": "Latest"
+      },
+      "tier": "T2",
+      "participation_mode": "editorial",
+      "interval_minutes": 120,
+      "tags": [
+        "X",
+        "个人"
+      ],
+      "site_fulltext": false,
+      "syndicate_fulltext": false
+    },
+    {
+      "id": "x-aantonop",
+      "name": "X：@aantonop",
+      "kind": "x_search",
+      "config": {
+        "query": "from:aantonop -filter:replies",
+        "searchType": "Latest"
+      },
+      "tier": "T2",
+      "participation_mode": "editorial",
+      "interval_minutes": 120,
+      "tags": [
+        "X",
+        "个人"
+      ],
+      "site_fulltext": false,
+      "syndicate_fulltext": false
+    },
+    {
+      "id": "x-donalt",
+      "name": "X：@DonAlt",
+      "kind": "x_search",
+      "config": {
+        "query": "from:DonAlt -filter:replies",
+        "searchType": "Latest"
+      },
+      "tier": "T2",
+      "participation_mode": "editorial",
+      "interval_minutes": 120,
+      "tags": [
+        "X",
+        "个人"
+      ],
+      "site_fulltext": false,
+      "syndicate_fulltext": false
+    },
+    {
+      "id": "x-biancoresearch",
+      "name": "X：@biancoresearch",
+      "kind": "x_search",
+      "config": {
+        "query": "from:biancoresearch -filter:replies",
+        "searchType": "Latest"
+      },
+      "tier": "T2",
+      "participation_mode": "editorial",
+      "interval_minutes": 120,
+      "tags": [
+        "X",
+        "个人"
+      ],
+      "site_fulltext": false,
+      "syndicate_fulltext": false
+    },
+    {
+      "id": "x-morganhousel",
+      "name": "X：@morganhousel",
+      "kind": "x_search",
+      "config": {
+        "query": "from:morganhousel -filter:replies",
+        "searchType": "Latest"
+      },
+      "tier": "T2",
+      "participation_mode": "editorial",
+      "interval_minutes": 120,
+      "tags": [
+        "X",
+        "个人"
+      ],
+      "site_fulltext": false,
+      "syndicate_fulltext": false
+    },
+    {
+      "id": "x-incomesharks",
+      "name": "X：@incomesharks",
+      "kind": "x_search",
+      "config": {
+        "query": "from:incomesharks -filter:replies",
+        "searchType": "Latest"
+      },
+      "tier": "T2",
+      "participation_mode": "editorial",
+      "interval_minutes": 120,
+      "tags": [
+        "X",
+        "个人"
+      ],
+      "site_fulltext": false,
+      "syndicate_fulltext": false
+    },
+    {
+      "id": "x-nouriel",
+      "name": "X：@Nouriel",
+      "kind": "x_search",
+      "config": {
+        "query": "from:Nouriel -filter:replies",
+        "searchType": "Latest"
+      },
+      "tier": "T2",
+      "participation_mode": "editorial",
+      "interval_minutes": 120,
+      "tags": [
+        "X",
+        "个人"
+      ],
+      "site_fulltext": false,
+      "syndicate_fulltext": false
+    },
+    {
+      "id": "x-cmegroup",
+      "name": "X：@CMEGroup",
+      "kind": "x_search",
+      "config": {
+        "query": "from:CMEGroup -filter:replies",
+        "searchType": "Latest",
+        "publisherRole": "organization"
+      },
+      "tier": "T1_5",
+      "participation_mode": "editorial",
+      "interval_minutes": 120,
+      "tags": [
+        "X",
+        "官方"
+      ],
+      "site_fulltext": false,
+      "syndicate_fulltext": false,
+      "owner_entity_id": "cme-group"
+    },
+    {
+      "id": "x-trader_dante",
+      "name": "X：@Trader_Dante",
+      "kind": "x_search",
+      "config": {
+        "query": "from:Trader_Dante -filter:replies",
+        "searchType": "Latest"
+      },
+      "tier": "T2",
+      "participation_mode": "editorial",
+      "interval_minutes": 120,
+      "tags": [
+        "X",
+        "个人"
+      ],
+      "site_fulltext": false,
+      "syndicate_fulltext": false
+    },
+    {
+      "id": "x-mr_derivatives",
+      "name": "X：@Mr_Derivatives",
+      "kind": "x_search",
+      "config": {
+        "query": "from:Mr_Derivatives -filter:replies",
+        "searchType": "Latest"
+      },
+      "tier": "T2",
+      "participation_mode": "editorial",
+      "interval_minutes": 120,
+      "tags": [
+        "X",
+        "个人"
+      ],
+      "site_fulltext": false,
+      "syndicate_fulltext": false
+    },
+    {
+      "id": "x-glassnode",
+      "name": "X：@glassnode",
+      "kind": "x_search",
+      "config": {
+        "query": "from:glassnode -filter:replies",
+        "searchType": "Latest",
+        "publisherRole": "organization"
+      },
+      "tier": "T1_5",
+      "participation_mode": "editorial",
+      "interval_minutes": 120,
+      "tags": [
+        "X",
+        "官方"
+      ],
+      "site_fulltext": false,
+      "syndicate_fulltext": false
+    },
+    {
+      "id": "x-barchart",
+      "name": "X：@Barchart",
+      "kind": "x_search",
+      "config": {
+        "query": "from:Barchart -filter:replies",
+        "searchType": "Latest"
+      },
+      "tier": "T2",
+      "participation_mode": "editorial",
+      "interval_minutes": 120,
+      "tags": [
+        "X",
+        "快讯"
+      ],
+      "site_fulltext": false,
+      "syndicate_fulltext": false,
+      "selection_class": "aggregator"
+    },
+    {
+      "id": "x-tradermayne",
+      "name": "X：@Tradermayne",
+      "kind": "x_search",
+      "config": {
+        "query": "from:Tradermayne -filter:replies",
+        "searchType": "Latest"
+      },
+      "tier": "T2",
+      "participation_mode": "editorial",
+      "interval_minutes": 120,
+      "tags": [
+        "X",
+        "个人"
+      ],
+      "site_fulltext": false,
+      "syndicate_fulltext": false
+    },
+    {
+      "id": "x-cryptotony__",
+      "name": "X：@CryptoTony__",
+      "kind": "x_search",
+      "config": {
+        "query": "from:CryptoTony__ -filter:replies",
+        "searchType": "Latest"
+      },
+      "tier": "T2",
+      "participation_mode": "editorial",
+      "interval_minutes": 120,
+      "tags": [
+        "X",
+        "个人"
+      ],
+      "site_fulltext": false,
+      "syndicate_fulltext": false
+    },
+    {
+      "id": "x-rektcapital",
+      "name": "X：@rektcapital",
+      "kind": "x_search",
+      "config": {
+        "query": "from:rektcapital -filter:replies",
+        "searchType": "Latest"
+      },
+      "tier": "T2",
+      "participation_mode": "editorial",
+      "interval_minutes": 120,
+      "tags": [
+        "X",
+        "个人"
+      ],
+      "site_fulltext": false,
+      "syndicate_fulltext": false
+    },
+    {
+      "id": "x-cryptojack",
+      "name": "X：@cryptojack",
+      "kind": "x_search",
+      "config": {
+        "query": "from:cryptojack -filter:replies",
+        "searchType": "Latest"
+      },
+      "tier": "T2",
+      "participation_mode": "editorial",
+      "interval_minutes": 120,
+      "tags": [
+        "X",
+        "个人"
+      ],
+      "site_fulltext": false,
+      "syndicate_fulltext": false
+    },
+    {
+      "id": "x-fxhedgers",
+      "name": "X：@Fxhedgers",
+      "kind": "x_search",
+      "config": {
+        "query": "from:Fxhedgers -filter:replies",
+        "searchType": "Latest"
+      },
+      "tier": "T2",
+      "participation_mode": "editorial",
+      "interval_minutes": 120,
+      "tags": [
+        "X",
+        "快讯"
+      ],
+      "site_fulltext": false,
+      "syndicate_fulltext": false,
+      "selection_class": "aggregator"
+    },
+    {
+      "id": "x-gurgavin",
+      "name": "X：@gurgavin",
+      "kind": "x_search",
+      "config": {
+        "query": "from:gurgavin -filter:replies",
+        "searchType": "Latest"
+      },
+      "tier": "T2",
+      "participation_mode": "editorial",
+      "interval_minutes": 120,
+      "tags": [
+        "X",
+        "个人"
+      ],
+      "site_fulltext": false,
+      "syndicate_fulltext": false
+    },
+    {
+      "id": "x-traderstewie",
+      "name": "X：@traderstewie",
+      "kind": "x_search",
+      "config": {
+        "query": "from:traderstewie -filter:replies",
+        "searchType": "Latest"
+      },
+      "tier": "T2",
+      "participation_mode": "editorial",
+      "interval_minutes": 120,
+      "tags": [
+        "X",
+        "个人"
+      ],
+      "site_fulltext": false,
+      "syndicate_fulltext": false
+    },
+    {
+      "id": "x-cnbcfastmoney",
+      "name": "X：@cnbcfastmoney",
+      "kind": "x_search",
+      "config": {
+        "query": "from:cnbcfastmoney -filter:replies",
+        "searchType": "Latest"
+      },
+      "tier": "T2",
+      "participation_mode": "editorial",
+      "interval_minutes": 120,
+      "tags": [
+        "X",
+        "快讯"
+      ],
+      "site_fulltext": false,
+      "syndicate_fulltext": false,
+      "selection_class": "aggregator"
+    },
+    {
+      "id": "x-quiverquant",
+      "name": "X：@QuiverQuant",
+      "kind": "x_search",
+      "config": {
+        "query": "from:QuiverQuant -filter:replies",
+        "searchType": "Latest"
+      },
+      "tier": "T2",
+      "participation_mode": "editorial",
+      "interval_minutes": 120,
+      "tags": [
+        "X",
+        "快讯"
+      ],
+      "site_fulltext": false,
+      "syndicate_fulltext": false,
+      "selection_class": "aggregator"
+    },
+    {
+      "id": "x-gerberkawasaki",
+      "name": "X：@gerberkawasaki",
+      "kind": "x_search",
+      "config": {
+        "query": "from:gerberkawasaki -filter:replies",
+        "searchType": "Latest"
+      },
+      "tier": "T2",
+      "participation_mode": "editorial",
+      "interval_minutes": 120,
+      "tags": [
+        "X",
+        "个人"
+      ],
+      "site_fulltext": false,
+      "syndicate_fulltext": false
+    },
+    {
+      "id": "x-alphatrends",
+      "name": "X：@alphatrends",
+      "kind": "x_search",
+      "config": {
+        "query": "from:alphatrends -filter:replies",
+        "searchType": "Latest"
+      },
+      "tier": "T2",
+      "participation_mode": "editorial",
+      "interval_minutes": 120,
+      "tags": [
+        "X",
+        "个人"
+      ],
+      "site_fulltext": false,
+      "syndicate_fulltext": false
+    },
+    {
+      "id": "x-hebi555",
+      "name": "X：@hebi555",
+      "kind": "x_search",
+      "config": {
+        "query": "from:hebi555 -filter:replies",
+        "searchType": "Latest"
+      },
+      "tier": "T2",
+      "participation_mode": "editorial",
+      "interval_minutes": 120,
+      "tags": [
+        "X",
+        "个人"
+      ],
+      "site_fulltext": false,
+      "syndicate_fulltext": false
+    },
+    {
+      "id": "x-fxtrader",
+      "name": "X：@fxtrader",
+      "kind": "x_search",
+      "config": {
+        "query": "from:fxtrader -filter:replies",
+        "searchType": "Latest"
+      },
+      "tier": "T2",
+      "participation_mode": "editorial",
+      "interval_minutes": 120,
+      "tags": [
+        "X",
+        "个人"
+      ],
+      "site_fulltext": false,
+      "syndicate_fulltext": false
+    },
+    {
+      "id": "x-nebraskangooner",
+      "name": "X：@nebraskangooner",
+      "kind": "x_search",
+      "config": {
+        "query": "from:nebraskangooner -filter:replies",
+        "searchType": "Latest"
+      },
+      "tier": "T2",
+      "participation_mode": "editorial",
+      "interval_minutes": 120,
+      "tags": [
+        "X",
+        "个人"
+      ],
+      "site_fulltext": false,
+      "syndicate_fulltext": false
+    },
+    {
+      "id": "x-caolei1",
+      "name": "X：@caolei1",
+      "kind": "x_search",
+      "config": {
+        "query": "from:caolei1 -filter:replies",
+        "searchType": "Latest"
+      },
+      "tier": "T2",
+      "participation_mode": "editorial",
+      "interval_minutes": 120,
+      "tags": [
+        "X",
+        "个人"
+      ],
+      "site_fulltext": false,
+      "syndicate_fulltext": false
+    },
+    {
+      "id": "x-bitwux",
+      "name": "X：@Bitwux",
+      "kind": "x_search",
+      "config": {
+        "query": "from:Bitwux -filter:replies",
+        "searchType": "Latest"
+      },
+      "tier": "T2",
+      "participation_mode": "editorial",
+      "interval_minutes": 120,
+      "tags": [
+        "X",
+        "个人"
+      ],
+      "site_fulltext": false,
+      "syndicate_fulltext": false
+    },
+    {
+      "id": "x-globalmacrozen",
+      "name": "X：@GlobalMacroZen",
+      "kind": "x_search",
+      "config": {
+        "query": "from:GlobalMacroZen -filter:replies",
+        "searchType": "Latest"
+      },
+      "tier": "T2",
+      "participation_mode": "editorial",
+      "interval_minutes": 120,
+      "tags": [
+        "X",
+        "个人"
+      ],
+      "site_fulltext": false,
+      "syndicate_fulltext": false
+    },
+    {
+      "id": "x-gavinsbaker",
+      "name": "X：@GavinSBaker",
+      "kind": "x_search",
+      "config": {
+        "query": "from:GavinSBaker -filter:replies",
+        "searchType": "Latest"
+      },
+      "tier": "T2",
+      "participation_mode": "editorial",
+      "interval_minutes": 120,
+      "tags": [
+        "X",
+        "个人"
+      ],
+      "site_fulltext": false,
+      "syndicate_fulltext": false
+    },
+    {
+      "id": "x-koroushak",
+      "name": "X：@KoroushAK",
+      "kind": "x_search",
+      "config": {
+        "query": "from:KoroushAK -filter:replies",
+        "searchType": "Latest"
+      },
+      "tier": "T2",
+      "participation_mode": "editorial",
+      "interval_minutes": 120,
+      "tags": [
+        "X",
+        "个人"
+      ],
+      "site_fulltext": false,
+      "syndicate_fulltext": false
+    },
+    {
+      "id": "x-haohong_cfa",
+      "name": "X：@haohong_cfa",
+      "kind": "x_search",
+      "config": {
+        "query": "from:haohong_cfa -filter:replies",
+        "searchType": "Latest"
+      },
+      "tier": "T2",
+      "participation_mode": "editorial",
+      "interval_minutes": 120,
+      "tags": [
+        "X",
+        "个人"
+      ],
+      "site_fulltext": false,
+      "syndicate_fulltext": false
+    },
+    {
+      "id": "x-jasonfurman",
+      "name": "X：@JasonFurman",
+      "kind": "x_search",
+      "config": {
+        "query": "from:JasonFurman -filter:replies",
+        "searchType": "Latest"
+      },
+      "tier": "T2",
+      "participation_mode": "editorial",
+      "interval_minutes": 120,
+      "tags": [
+        "X",
+        "个人"
+      ],
+      "site_fulltext": false,
+      "syndicate_fulltext": false
+    },
+    {
+      "id": "x-citrini",
+      "name": "X：@citrini",
+      "kind": "x_search",
+      "config": {
+        "query": "from:citrini -filter:replies",
+        "searchType": "Latest"
+      },
+      "tier": "T2",
+      "participation_mode": "editorial",
+      "interval_minutes": 120,
+      "tags": [
+        "X",
+        "个人"
+      ],
+      "site_fulltext": false,
+      "syndicate_fulltext": false
+    },
+    {
+      "id": "x-fxstreetnews",
+      "name": "X：@FXstreetNews",
+      "kind": "x_search",
+      "config": {
+        "query": "from:FXstreetNews -filter:replies",
+        "searchType": "Latest"
+      },
+      "tier": "T2",
+      "participation_mode": "editorial",
+      "interval_minutes": 120,
+      "tags": [
+        "X",
+        "快讯"
+      ],
+      "site_fulltext": false,
+      "syndicate_fulltext": false,
+      "selection_class": "aggregator"
+    },
+    {
+      "id": "x-anbessa100",
+      "name": "X：@Anbessa100",
+      "kind": "x_search",
+      "config": {
+        "query": "from:Anbessa100 -filter:replies",
+        "searchType": "Latest"
+      },
+      "tier": "T2",
+      "participation_mode": "editorial",
+      "interval_minutes": 120,
+      "tags": [
+        "X",
+        "个人"
+      ],
+      "site_fulltext": false,
+      "syndicate_fulltext": false
+    },
+    {
+      "id": "x-adammancini4",
+      "name": "X：@AdamMancini4",
+      "kind": "x_search",
+      "config": {
+        "query": "from:AdamMancini4 -filter:replies",
+        "searchType": "Latest"
+      },
+      "tier": "T2",
+      "participation_mode": "editorial",
+      "interval_minutes": 120,
+      "tags": [
+        "X",
+        "个人"
+      ],
+      "site_fulltext": false,
+      "syndicate_fulltext": false
+    },
+    {
+      "id": "x-xiaomustock",
+      "name": "X：@xiaomustock",
+      "kind": "x_search",
+      "config": {
+        "query": "from:xiaomustock -filter:replies",
+        "searchType": "Latest"
+      },
+      "tier": "T2",
+      "participation_mode": "editorial",
+      "interval_minutes": 120,
+      "tags": [
+        "X",
+        "个人"
+      ],
+      "site_fulltext": false,
+      "syndicate_fulltext": false
+    },
+    {
+      "id": "x-theflowhorse",
+      "name": "X：@TheFlowHorse",
+      "kind": "x_search",
+      "config": {
+        "query": "from:TheFlowHorse -filter:replies",
+        "searchType": "Latest"
+      },
+      "tier": "T2",
+      "participation_mode": "editorial",
+      "interval_minutes": 120,
+      "tags": [
+        "X",
+        "个人"
+      ],
+      "site_fulltext": false,
+      "syndicate_fulltext": false
+    },
+    {
+      "id": "x-jam_croissant",
+      "name": "X：@jam_croissant",
+      "kind": "x_search",
+      "config": {
+        "query": "from:jam_croissant -filter:replies",
+        "searchType": "Latest"
+      },
+      "tier": "T2",
+      "participation_mode": "editorial",
+      "interval_minutes": 120,
+      "tags": [
+        "X",
+        "个人"
+      ],
+      "site_fulltext": false,
+      "syndicate_fulltext": false
+    },
+    {
+      "id": "x-reddogt3",
+      "name": "X：@RedDogT3",
+      "kind": "x_search",
+      "config": {
+        "query": "from:RedDogT3 -filter:replies",
+        "searchType": "Latest"
+      },
+      "tier": "T2",
+      "participation_mode": "editorial",
+      "interval_minutes": 120,
+      "tags": [
+        "X",
+        "个人"
+      ],
+      "site_fulltext": false,
+      "syndicate_fulltext": false
+    },
+    {
+      "id": "x-degenspartan",
+      "name": "X：@DegenSpartan",
+      "kind": "x_search",
+      "config": {
+        "query": "from:DegenSpartan -filter:replies",
+        "searchType": "Latest"
+      },
+      "tier": "T2",
+      "participation_mode": "editorial",
+      "interval_minutes": 120,
+      "tags": [
+        "X",
+        "个人"
+      ],
+      "site_fulltext": false,
+      "syndicate_fulltext": false
+    },
+    {
+      "id": "x-sanyi_eth_",
+      "name": "X：@sanyi_eth_",
+      "kind": "x_search",
+      "config": {
+        "query": "from:sanyi_eth_ -filter:replies",
+        "searchType": "Latest"
+      },
+      "tier": "T2",
+      "participation_mode": "editorial",
+      "interval_minutes": 120,
+      "tags": [
+        "X",
+        "个人"
+      ],
+      "site_fulltext": false,
+      "syndicate_fulltext": false
+    },
+    {
+      "id": "x-thankucrypto",
+      "name": "X：@thankUcrypto",
+      "kind": "x_search",
+      "config": {
+        "query": "from:thankUcrypto -filter:replies",
+        "searchType": "Latest"
+      },
+      "tier": "T2",
+      "participation_mode": "editorial",
+      "interval_minutes": 120,
+      "tags": [
+        "X",
+        "个人"
+      ],
+      "site_fulltext": false,
+      "syndicate_fulltext": false
+    },
+    {
+      "id": "x-nasdaq",
+      "name": "X：@NASDAQ",
+      "kind": "x_search",
+      "config": {
+        "query": "from:NASDAQ -filter:replies",
+        "searchType": "Latest",
+        "publisherRole": "organization"
+      },
+      "tier": "T1_5",
+      "participation_mode": "editorial",
+      "interval_minutes": 120,
+      "tags": [
+        "X",
+        "官方"
+      ],
+      "site_fulltext": false,
+      "syndicate_fulltext": false,
+      "owner_entity_id": "nasdaq"
+    },
+    {
+      "id": "x-mingchikuo",
+      "name": "X：@mingchikuo",
+      "kind": "x_search",
+      "config": {
+        "query": "from:mingchikuo -filter:replies",
+        "searchType": "Latest"
+      },
+      "tier": "T2",
+      "participation_mode": "editorial",
+      "interval_minutes": 120,
+      "tags": [
+        "X",
+        "个人"
+      ],
+      "site_fulltext": false,
+      "syndicate_fulltext": false
+    },
+    {
+      "id": "x-ritholtz",
+      "name": "X：@ritholtz",
+      "kind": "x_search",
+      "config": {
+        "query": "from:ritholtz -filter:replies",
+        "searchType": "Latest"
+      },
+      "tier": "T2",
+      "participation_mode": "editorial",
+      "interval_minutes": 120,
+      "tags": [
+        "X",
+        "个人"
+      ],
+      "site_fulltext": false,
+      "syndicate_fulltext": false
+    },
+    {
+      "id": "x-ninjascalp",
+      "name": "X：@NinjaScalp",
+      "kind": "x_search",
+      "config": {
+        "query": "from:NinjaScalp -filter:replies",
+        "searchType": "Latest"
+      },
+      "tier": "T2",
+      "participation_mode": "editorial",
+      "interval_minutes": 120,
+      "tags": [
+        "X",
+        "个人"
+      ],
+      "site_fulltext": false,
+      "syndicate_fulltext": false
+    },
+    {
+      "id": "x-altcap",
+      "name": "X：@altcap",
+      "kind": "x_search",
+      "config": {
+        "query": "from:altcap -filter:replies",
+        "searchType": "Latest"
+      },
+      "tier": "T2",
+      "participation_mode": "editorial",
+      "interval_minutes": 120,
+      "tags": [
+        "X",
+        "个人"
+      ],
+      "site_fulltext": false,
+      "syndicate_fulltext": false
+    },
+    {
+      "id": "x-itscblast",
+      "name": "X：@itsCblast",
+      "kind": "x_search",
+      "config": {
+        "query": "from:itsCblast -filter:replies",
+        "searchType": "Latest"
+      },
+      "tier": "T2",
+      "participation_mode": "editorial",
+      "interval_minutes": 120,
+      "tags": [
+        "X",
+        "个人"
+      ],
+      "site_fulltext": false,
+      "syndicate_fulltext": false
+    },
+    {
+      "id": "x-investorslive",
+      "name": "X：@investorslive",
+      "kind": "x_search",
+      "config": {
+        "query": "from:investorslive -filter:replies",
+        "searchType": "Latest"
+      },
+      "tier": "T2",
+      "participation_mode": "editorial",
+      "interval_minutes": 120,
+      "tags": [
+        "X",
+        "个人"
+      ],
+      "site_fulltext": false,
+      "syndicate_fulltext": false
+    },
+    {
+      "id": "x-cryptoyoda1338",
+      "name": "X：@CryptoYoda1338",
+      "kind": "x_search",
+      "config": {
+        "query": "from:CryptoYoda1338 -filter:replies",
+        "searchType": "Latest"
+      },
+      "tier": "T2",
+      "participation_mode": "editorial",
+      "interval_minutes": 120,
+      "tags": [
+        "X",
+        "个人"
+      ],
+      "site_fulltext": false,
+      "syndicate_fulltext": false
+    },
+    {
+      "id": "x-bboczeng",
+      "name": "X：@bboczeng",
+      "kind": "x_search",
+      "config": {
+        "query": "from:bboczeng -filter:replies",
+        "searchType": "Latest"
+      },
+      "tier": "T2",
+      "participation_mode": "editorial",
+      "interval_minutes": 120,
+      "tags": [
+        "X",
+        "个人"
+      ],
+      "site_fulltext": false,
+      "syndicate_fulltext": false
+    },
+    {
+      "id": "x-tracyalloway",
+      "name": "X：@TracyAlloway",
+      "kind": "x_search",
+      "config": {
+        "query": "from:TracyAlloway -filter:replies",
+        "searchType": "Latest"
+      },
+      "tier": "T2",
+      "participation_mode": "editorial",
+      "interval_minutes": 120,
+      "tags": [
+        "X",
+        "个人"
+      ],
+      "site_fulltext": false,
+      "syndicate_fulltext": false
+    },
+    {
+      "id": "x-ttrades_edu",
+      "name": "X：@TTrades_edu",
+      "kind": "x_search",
+      "config": {
+        "query": "from:TTrades_edu -filter:replies",
+        "searchType": "Latest"
+      },
+      "tier": "T2",
+      "participation_mode": "editorial",
+      "interval_minutes": 120,
+      "tags": [
+        "X",
+        "个人"
+      ],
+      "site_fulltext": false,
+      "syndicate_fulltext": false
+    },
+    {
+      "id": "x-thissdax",
+      "name": "X：@Thissdax",
+      "kind": "x_search",
+      "config": {
+        "query": "from:Thissdax -filter:replies",
+        "searchType": "Latest"
+      },
+      "tier": "T2",
+      "participation_mode": "editorial",
+      "interval_minutes": 120,
+      "tags": [
+        "X",
+        "个人"
+      ],
+      "site_fulltext": false,
+      "syndicate_fulltext": false
+    },
+    {
+      "id": "x-ict_concepts",
+      "name": "X：@ICT_Concepts",
+      "kind": "x_search",
+      "config": {
+        "query": "from:ICT_Concepts -filter:replies",
+        "searchType": "Latest"
+      },
+      "tier": "T2",
+      "participation_mode": "editorial",
+      "interval_minutes": 120,
+      "tags": [
+        "X",
+        "个人"
+      ],
+      "site_fulltext": false,
+      "syndicate_fulltext": false
+    },
+    {
+      "id": "x-macromargin",
+      "name": "X：@macromargin",
+      "kind": "x_search",
+      "config": {
+        "query": "from:macromargin -filter:replies",
+        "searchType": "Latest"
+      },
+      "tier": "T2",
+      "participation_mode": "editorial",
+      "interval_minutes": 120,
+      "tags": [
+        "X",
+        "个人"
+      ],
+      "site_fulltext": false,
+      "syndicate_fulltext": false
+    },
+    {
+      "id": "x-rager",
+      "name": "X：@Rager",
+      "kind": "x_search",
+      "config": {
+        "query": "from:Rager -filter:replies",
+        "searchType": "Latest"
+      },
+      "tier": "T2",
+      "participation_mode": "editorial",
+      "interval_minutes": 120,
+      "tags": [
+        "X",
+        "个人"
+      ],
+      "site_fulltext": false,
+      "syndicate_fulltext": false
+    },
+    {
+      "id": "x-omaragag6",
+      "name": "X：@OmarAgag6",
+      "kind": "x_search",
+      "config": {
+        "query": "from:OmarAgag6 -filter:replies",
+        "searchType": "Latest"
+      },
+      "tier": "T2",
+      "participation_mode": "editorial",
+      "interval_minutes": 120,
+      "tags": [
+        "X",
+        "个人"
+      ],
+      "site_fulltext": false,
+      "syndicate_fulltext": false
+    },
+    {
+      "id": "x-macrocrg",
+      "name": "X：@MacroCRG",
+      "kind": "x_search",
+      "config": {
+        "query": "from:MacroCRG -filter:replies",
+        "searchType": "Latest"
+      },
+      "tier": "T2",
+      "participation_mode": "editorial",
+      "interval_minutes": 120,
+      "tags": [
+        "X",
+        "个人"
+      ],
+      "site_fulltext": false,
+      "syndicate_fulltext": false
+    },
+    {
+      "id": "x-svwang1",
+      "name": "X：@Svwang1",
+      "kind": "x_search",
+      "config": {
+        "query": "from:Svwang1 -filter:replies",
+        "searchType": "Latest"
+      },
+      "tier": "T2",
+      "participation_mode": "editorial",
+      "interval_minutes": 120,
+      "tags": [
+        "X",
+        "个人"
+      ],
+      "site_fulltext": false,
+      "syndicate_fulltext": false
+    },
+    {
+      "id": "x-qullamaggie",
+      "name": "X：@Qullamaggie",
+      "kind": "x_search",
+      "config": {
+        "query": "from:Qullamaggie -filter:replies",
+        "searchType": "Latest"
+      },
+      "tier": "T2",
+      "participation_mode": "editorial",
+      "interval_minutes": 120,
+      "tags": [
+        "X",
+        "个人"
+      ],
+      "site_fulltext": false,
+      "syndicate_fulltext": false
+    },
+    {
+      "id": "x-catmangox",
+      "name": "X：@catmangox",
+      "kind": "x_search",
+      "config": {
+        "query": "from:catmangox -filter:replies",
+        "searchType": "Latest"
+      },
+      "tier": "T2",
+      "participation_mode": "editorial",
+      "interval_minutes": 120,
+      "tags": [
+        "X",
+        "个人"
+      ],
+      "site_fulltext": false,
+      "syndicate_fulltext": false
+    },
+    {
+      "id": "x-eiagov",
+      "name": "X：@EIAgov",
+      "kind": "x_search",
+      "config": {
+        "query": "from:EIAgov -filter:replies",
+        "searchType": "Latest",
+        "publisherRole": "organization"
+      },
+      "tier": "T1_5",
+      "participation_mode": "editorial",
+      "interval_minutes": 120,
+      "tags": [
+        "X",
+        "官方"
+      ],
+      "site_fulltext": false,
+      "syndicate_fulltext": false,
+      "owner_entity_id": "eia"
+    },
+    {
+      "id": "x-babypips",
+      "name": "X：@BabyPips",
+      "kind": "x_search",
+      "config": {
+        "query": "from:BabyPips -filter:replies",
+        "searchType": "Latest"
+      },
+      "tier": "T2",
+      "participation_mode": "editorial",
+      "interval_minutes": 120,
+      "tags": [
+        "X",
+        "快讯"
+      ],
+      "site_fulltext": false,
+      "syndicate_fulltext": false,
+      "selection_class": "aggregator"
+    },
+    {
+      "id": "x-dylan522p",
+      "name": "X：@dylan522p",
+      "kind": "x_search",
+      "config": {
+        "query": "from:dylan522p -filter:replies",
+        "searchType": "Latest"
+      },
+      "tier": "T2",
+      "participation_mode": "editorial",
+      "interval_minutes": 120,
+      "tags": [
+        "X",
+        "个人"
+      ],
+      "site_fulltext": false,
+      "syndicate_fulltext": false
+    },
+    {
+      "id": "x-waleswoosh",
+      "name": "X：@Waleswoosh",
+      "kind": "x_search",
+      "config": {
+        "query": "from:Waleswoosh -filter:replies",
+        "searchType": "Latest"
+      },
+      "tier": "T2",
+      "participation_mode": "editorial",
+      "interval_minutes": 120,
+      "tags": [
+        "X",
+        "个人"
+      ],
+      "site_fulltext": false,
+      "syndicate_fulltext": false
+    },
+    {
+      "id": "x-qinbafrank",
+      "name": "X：@qinbafrank",
+      "kind": "x_search",
+      "config": {
+        "query": "from:qinbafrank -filter:replies",
+        "searchType": "Latest"
+      },
+      "tier": "T2",
+      "participation_mode": "editorial",
+      "interval_minutes": 120,
+      "tags": [
+        "X",
+        "个人"
+      ],
+      "site_fulltext": false,
+      "syndicate_fulltext": false
+    },
+    {
+      "id": "x-kathylienfx",
+      "name": "X：@kathylienfx",
+      "kind": "x_search",
+      "config": {
+        "query": "from:kathylienfx -filter:replies",
+        "searchType": "Latest"
+      },
+      "tier": "T2",
+      "participation_mode": "editorial",
+      "interval_minutes": 120,
+      "tags": [
+        "X",
+        "个人"
+      ],
+      "site_fulltext": false,
+      "syndicate_fulltext": false
+    },
+    {
+      "id": "x-taoray",
+      "name": "X：@taoray",
+      "kind": "x_search",
+      "config": {
+        "query": "from:taoray -filter:replies",
+        "searchType": "Latest"
+      },
+      "tier": "T2",
+      "participation_mode": "editorial",
+      "interval_minutes": 120,
+      "tags": [
+        "X",
+        "个人"
+      ],
+      "site_fulltext": false,
+      "syndicate_fulltext": false
+    },
+    {
+      "id": "x-rajabanks",
+      "name": "X：@RajaBanks",
+      "kind": "x_search",
+      "config": {
+        "query": "from:RajaBanks -filter:replies",
+        "searchType": "Latest"
+      },
+      "tier": "T2",
+      "participation_mode": "editorial",
+      "interval_minutes": 120,
+      "tags": [
+        "X",
+        "个人"
+      ],
+      "site_fulltext": false,
+      "syndicate_fulltext": false
+    },
+    {
+      "id": "x-_forab",
+      "name": "X：@_FORAB",
+      "kind": "x_search",
+      "config": {
+        "query": "from:_FORAB -filter:replies",
+        "searchType": "Latest"
+      },
+      "tier": "T2",
+      "participation_mode": "editorial",
+      "interval_minutes": 120,
+      "tags": [
+        "X",
+        "个人"
+      ],
+      "site_fulltext": false,
+      "syndicate_fulltext": false
+    },
+    {
+      "id": "x-greta0086",
+      "name": "X：@Greta0086",
+      "kind": "x_search",
+      "config": {
+        "query": "from:Greta0086 -filter:replies",
+        "searchType": "Latest"
+      },
+      "tier": "T2",
+      "participation_mode": "editorial",
+      "interval_minutes": 120,
+      "tags": [
+        "X",
+        "个人"
+      ],
+      "site_fulltext": false,
+      "syndicate_fulltext": false
+    },
+    {
+      "id": "x-patrickwalker56",
+      "name": "X：@PatrickWalker56",
+      "kind": "x_search",
+      "config": {
+        "query": "from:PatrickWalker56 -filter:replies",
+        "searchType": "Latest"
+      },
+      "tier": "T2",
+      "participation_mode": "editorial",
+      "interval_minutes": 120,
+      "tags": [
+        "X",
+        "个人"
+      ],
+      "site_fulltext": false,
+      "syndicate_fulltext": false
+    },
+    {
+      "id": "x-spotgamma",
+      "name": "X：@SpotGamma",
+      "kind": "x_search",
+      "config": {
+        "query": "from:SpotGamma -filter:replies",
+        "searchType": "Latest"
+      },
+      "tier": "T2",
+      "participation_mode": "editorial",
+      "interval_minutes": 120,
+      "tags": [
+        "X",
+        "个人"
+      ],
+      "site_fulltext": false,
+      "syndicate_fulltext": false
+    },
+    {
+      "id": "x-techriztm",
+      "name": "X：@Techriztm",
+      "kind": "x_search",
+      "config": {
+        "query": "from:Techriztm -filter:replies",
+        "searchType": "Latest"
+      },
+      "tier": "T2",
+      "participation_mode": "editorial",
+      "interval_minutes": 120,
+      "tags": [
+        "X",
+        "个人"
+      ],
+      "site_fulltext": false,
+      "syndicate_fulltext": false
+    },
+    {
+      "id": "x-jduntrades",
+      "name": "X：@Jduntrades",
+      "kind": "x_search",
+      "config": {
+        "query": "from:Jduntrades -filter:replies",
+        "searchType": "Latest"
+      },
+      "tier": "T2",
+      "participation_mode": "editorial",
+      "interval_minutes": 120,
+      "tags": [
+        "X",
+        "个人"
+      ],
+      "site_fulltext": false,
+      "syndicate_fulltext": false
+    },
+    {
+      "id": "x-lindaraschke",
+      "name": "X：@LindaRaschke",
+      "kind": "x_search",
+      "config": {
+        "query": "from:LindaRaschke -filter:replies",
+        "searchType": "Latest"
+      },
+      "tier": "T2",
+      "participation_mode": "editorial",
+      "interval_minutes": 120,
+      "tags": [
+        "X",
+        "个人"
+      ],
+      "site_fulltext": false,
+      "syndicate_fulltext": false
+    },
+    {
+      "id": "x-convertbond",
+      "name": "X：@convertbond",
+      "kind": "x_search",
+      "config": {
+        "query": "from:convertbond -filter:replies",
+        "searchType": "Latest"
+      },
+      "tier": "T2",
+      "participation_mode": "editorial",
+      "interval_minutes": 120,
+      "tags": [
+        "X",
+        "个人"
+      ],
+      "site_fulltext": false,
+      "syndicate_fulltext": false
+    },
+    {
+      "id": "x-rocky_bitcoin",
+      "name": "X：@Rocky_Bitcoin",
+      "kind": "x_search",
+      "config": {
+        "query": "from:Rocky_Bitcoin -filter:replies",
+        "searchType": "Latest"
+      },
+      "tier": "T2",
+      "participation_mode": "editorial",
+      "interval_minutes": 120,
+      "tags": [
+        "X",
+        "个人"
+      ],
+      "site_fulltext": false,
+      "syndicate_fulltext": false
+    },
+    {
+      "id": "x-cnfinancewatch",
+      "name": "X：@cnfinancewatch",
+      "kind": "x_search",
+      "config": {
+        "query": "from:cnfinancewatch -filter:replies",
+        "searchType": "Latest"
+      },
+      "tier": "T2",
+      "participation_mode": "editorial",
+      "interval_minutes": 120,
+      "tags": [
+        "X",
+        "快讯"
+      ],
+      "site_fulltext": false,
+      "syndicate_fulltext": false,
+      "selection_class": "aggregator"
+    },
+    {
+      "id": "x-propfirmmatch",
+      "name": "X：@PropFirmMatch",
+      "kind": "x_search",
+      "config": {
+        "query": "from:PropFirmMatch -filter:replies",
+        "searchType": "Latest"
+      },
+      "tier": "T2",
+      "participation_mode": "editorial",
+      "interval_minutes": 120,
+      "tags": [
+        "X",
+        "平台"
+      ],
+      "site_fulltext": false,
+      "syndicate_fulltext": false,
+      "selection_class": "vendor"
+    },
+    {
+      "id": "x-wufantouzi",
+      "name": "X：@wufantouzi",
+      "kind": "x_search",
+      "config": {
+        "query": "from:wufantouzi -filter:replies",
+        "searchType": "Latest"
+      },
+      "tier": "T2",
+      "participation_mode": "editorial",
+      "interval_minutes": 120,
+      "tags": [
+        "X",
+        "个人"
+      ],
+      "site_fulltext": false,
+      "syndicate_fulltext": false
+    },
+    {
+      "id": "x-matt_kohrs",
+      "name": "X：@matt_kohrs",
+      "kind": "x_search",
+      "config": {
+        "query": "from:matt_kohrs -filter:replies",
+        "searchType": "Latest"
+      },
+      "tier": "T2",
+      "participation_mode": "editorial",
+      "interval_minutes": 120,
+      "tags": [
+        "X",
+        "个人"
+      ],
+      "site_fulltext": false,
+      "syndicate_fulltext": false
+    },
+    {
+      "id": "x-tommythornton",
+      "name": "X：@TommyThornton",
+      "kind": "x_search",
+      "config": {
+        "query": "from:TommyThornton -filter:replies",
+        "searchType": "Latest"
+      },
+      "tier": "T2",
+      "participation_mode": "editorial",
+      "interval_minutes": 120,
+      "tags": [
+        "X",
+        "个人"
+      ],
+      "site_fulltext": false,
+      "syndicate_fulltext": false
+    },
+    {
+      "id": "x-doveywan",
+      "name": "X：@DoveyWan",
+      "kind": "x_search",
+      "config": {
+        "query": "from:DoveyWan -filter:replies",
+        "searchType": "Latest"
+      },
+      "tier": "T2",
+      "participation_mode": "editorial",
+      "interval_minutes": 120,
+      "tags": [
+        "X",
+        "个人"
+      ],
+      "site_fulltext": false,
+      "syndicate_fulltext": false
+    },
+    {
+      "id": "x-tradermike1234",
+      "name": "X：@TraderMike1234",
+      "kind": "x_search",
+      "config": {
+        "query": "from:TraderMike1234 -filter:replies",
+        "searchType": "Latest"
+      },
+      "tier": "T2",
+      "participation_mode": "editorial",
+      "interval_minutes": 120,
+      "tags": [
+        "X",
+        "个人"
+      ],
+      "site_fulltext": false,
+      "syndicate_fulltext": false
+    },
+    {
+      "id": "x-bitfool1",
+      "name": "X：@bitfool1",
+      "kind": "x_search",
+      "config": {
+        "query": "from:bitfool1 -filter:replies",
+        "searchType": "Latest"
+      },
+      "tier": "T2",
+      "participation_mode": "editorial",
+      "interval_minutes": 120,
+      "tags": [
+        "X",
+        "个人"
+      ],
+      "site_fulltext": false,
+      "syndicate_fulltext": false
+    },
+    {
+      "id": "x-maplestax",
+      "name": "X：@MapleStax",
+      "kind": "x_search",
+      "config": {
+        "query": "from:MapleStax -filter:replies",
+        "searchType": "Latest"
+      },
+      "tier": "T2",
+      "participation_mode": "editorial",
+      "interval_minutes": 120,
+      "tags": [
+        "X",
+        "个人"
+      ],
+      "site_fulltext": false,
+      "syndicate_fulltext": false
+    },
+    {
+      "id": "x-sirpickle_",
+      "name": "X：@SirPickle_",
+      "kind": "x_search",
+      "config": {
+        "query": "from:SirPickle_ -filter:replies",
+        "searchType": "Latest"
+      },
+      "tier": "T2",
+      "participation_mode": "editorial",
+      "interval_minutes": 120,
+      "tags": [
+        "X",
+        "个人"
+      ],
+      "site_fulltext": false,
+      "syndicate_fulltext": false
+    },
+    {
+      "id": "x-optionshawk",
+      "name": "X：@OptionsHawk",
+      "kind": "x_search",
+      "config": {
+        "query": "from:OptionsHawk -filter:replies",
+        "searchType": "Latest"
+      },
+      "tier": "T2",
+      "participation_mode": "editorial",
+      "interval_minutes": 120,
+      "tags": [
+        "X",
+        "个人"
+      ],
+      "site_fulltext": false,
+      "syndicate_fulltext": false
+    },
+    {
+      "id": "x-enheng456",
+      "name": "X：@EnHeng456",
+      "kind": "x_search",
+      "config": {
+        "query": "from:EnHeng456 -filter:replies",
+        "searchType": "Latest"
+      },
+      "tier": "T2",
+      "participation_mode": "editorial",
+      "interval_minutes": 120,
+      "tags": [
+        "X",
+        "个人"
+      ],
+      "site_fulltext": false,
+      "syndicate_fulltext": false
+    },
+    {
+      "id": "x-marknewtoncmt",
+      "name": "X：@MarkNewtonCMT",
+      "kind": "x_search",
+      "config": {
+        "query": "from:MarkNewtonCMT -filter:replies",
+        "searchType": "Latest"
+      },
+      "tier": "T2",
+      "participation_mode": "editorial",
+      "interval_minutes": 120,
+      "tags": [
+        "X",
+        "个人"
+      ],
+      "site_fulltext": false,
+      "syndicate_fulltext": false
+    },
+    {
+      "id": "x-urbankaoboy",
+      "name": "X：@urbankaoboy",
+      "kind": "x_search",
+      "config": {
+        "query": "from:urbankaoboy -filter:replies",
+        "searchType": "Latest"
+      },
+      "tier": "T2",
+      "participation_mode": "editorial",
+      "interval_minutes": 120,
+      "tags": [
+        "X",
+        "个人"
+      ],
+      "site_fulltext": false,
+      "syndicate_fulltext": false
+    },
+    {
+      "id": "x-thetradingchamp",
+      "name": "X：@TheTradingChamp",
+      "kind": "x_search",
+      "config": {
+        "query": "from:TheTradingChamp -filter:replies",
+        "searchType": "Latest"
+      },
+      "tier": "T2",
+      "participation_mode": "editorial",
+      "interval_minutes": 120,
+      "tags": [
+        "X",
+        "个人"
+      ],
+      "site_fulltext": false,
+      "syndicate_fulltext": false
+    },
+    {
+      "id": "x-wenxue600",
+      "name": "X：@wenxue600",
+      "kind": "x_search",
+      "config": {
+        "query": "from:wenxue600 -filter:replies",
+        "searchType": "Latest"
+      },
+      "tier": "T2",
+      "participation_mode": "editorial",
+      "interval_minutes": 120,
+      "tags": [
+        "X",
+        "个人"
+      ],
+      "site_fulltext": false,
+      "syndicate_fulltext": false
+    },
+    {
+      "id": "x-firstadopter",
+      "name": "X：@firstadopter",
+      "kind": "x_search",
+      "config": {
+        "query": "from:firstadopter -filter:replies",
+        "searchType": "Latest"
+      },
+      "tier": "T2",
+      "participation_mode": "editorial",
+      "interval_minutes": 120,
+      "tags": [
+        "X",
+        "个人"
+      ],
+      "site_fulltext": false,
+      "syndicate_fulltext": false
+    },
+    {
+      "id": "x-dariusdale42",
+      "name": "X：@dariusdale42",
+      "kind": "x_search",
+      "config": {
+        "query": "from:dariusdale42 -filter:replies",
+        "searchType": "Latest"
+      },
+      "tier": "T2",
+      "participation_mode": "editorial",
+      "interval_minutes": 120,
+      "tags": [
+        "X",
+        "个人"
+      ],
+      "site_fulltext": false,
+      "syndicate_fulltext": false
+    },
+    {
+      "id": "x-baoshu88",
+      "name": "X：@baoshu88",
+      "kind": "x_search",
+      "config": {
+        "query": "from:baoshu88 -filter:replies",
+        "searchType": "Latest"
+      },
+      "tier": "T2",
+      "participation_mode": "editorial",
+      "interval_minutes": 120,
+      "tags": [
+        "X",
+        "个人"
+      ],
+      "site_fulltext": false,
+      "syndicate_fulltext": false
+    },
+    {
+      "id": "x-tj_research",
+      "name": "X：@TJ_Research",
+      "kind": "x_search",
+      "config": {
+        "query": "from:TJ_Research -filter:replies",
+        "searchType": "Latest"
+      },
+      "tier": "T2",
+      "participation_mode": "editorial",
+      "interval_minutes": 120,
+      "tags": [
+        "X",
+        "个人"
+      ],
+      "site_fulltext": false,
+      "syndicate_fulltext": false
+    },
+    {
+      "id": "x-dodgysdd",
+      "name": "X：@DodgysDD",
+      "kind": "x_search",
+      "config": {
+        "query": "from:DodgysDD -filter:replies",
+        "searchType": "Latest"
+      },
+      "tier": "T2",
+      "participation_mode": "editorial",
+      "interval_minutes": 120,
+      "tags": [
+        "X",
+        "个人"
+      ],
+      "site_fulltext": false,
+      "syndicate_fulltext": false
+    },
+    {
+      "id": "x-anthonycrudele",
+      "name": "X：@AnthonyCrudele",
+      "kind": "x_search",
+      "config": {
+        "query": "from:AnthonyCrudele -filter:replies",
+        "searchType": "Latest"
+      },
+      "tier": "T2",
+      "participation_mode": "editorial",
+      "interval_minutes": 120,
+      "tags": [
+        "X",
+        "个人"
+      ],
+      "site_fulltext": false,
+      "syndicate_fulltext": false
+    },
+    {
+      "id": "x-doctormbitcoin",
+      "name": "X：@DoctorMbitcoin",
+      "kind": "x_search",
+      "config": {
+        "query": "from:DoctorMbitcoin -filter:replies",
+        "searchType": "Latest"
+      },
+      "tier": "T2",
+      "participation_mode": "editorial",
+      "interval_minutes": 120,
+      "tags": [
+        "X",
+        "个人"
+      ],
+      "site_fulltext": false,
+      "syndicate_fulltext": false
+    },
+    {
+      "id": "x-cj900x",
+      "name": "X：@CJ900X",
+      "kind": "x_search",
+      "config": {
+        "query": "from:CJ900X -filter:replies",
+        "searchType": "Latest"
+      },
+      "tier": "T2",
+      "participation_mode": "editorial",
+      "interval_minutes": 120,
+      "tags": [
+        "X",
+        "个人"
+      ],
+      "site_fulltext": false,
+      "syndicate_fulltext": false
+    },
+    {
+      "id": "x-mikebellafiore",
+      "name": "X：@MikeBellafiore",
+      "kind": "x_search",
+      "config": {
+        "query": "from:MikeBellafiore -filter:replies",
+        "searchType": "Latest"
+      },
+      "tier": "T2",
+      "participation_mode": "editorial",
+      "interval_minutes": 120,
+      "tags": [
+        "X",
+        "个人"
+      ],
+      "site_fulltext": false,
+      "syndicate_fulltext": false
+    },
+    {
+      "id": "x-ohyishi",
+      "name": "X：@ohyishi",
+      "kind": "x_search",
+      "config": {
+        "query": "from:ohyishi -filter:replies",
+        "searchType": "Latest"
+      },
+      "tier": "T2",
+      "participation_mode": "editorial",
+      "interval_minutes": 120,
+      "tags": [
+        "X",
+        "个人"
+      ],
+      "site_fulltext": false,
+      "syndicate_fulltext": false
+    },
+    {
+      "id": "x-iamramenpanda",
+      "name": "X：@iamramenpanda",
+      "kind": "x_search",
+      "config": {
+        "query": "from:iamramenpanda -filter:replies",
+        "searchType": "Latest"
+      },
+      "tier": "T2",
+      "participation_mode": "editorial",
+      "interval_minutes": 120,
+      "tags": [
+        "X",
+        "个人"
+      ],
+      "site_fulltext": false,
+      "syndicate_fulltext": false
+    },
+    {
+      "id": "x-yiqifacai",
+      "name": "X：@yiqifacai",
+      "kind": "x_search",
+      "config": {
+        "query": "from:yiqifacai -filter:replies",
+        "searchType": "Latest"
+      },
+      "tier": "T2",
+      "participation_mode": "editorial",
+      "interval_minutes": 120,
+      "tags": [
+        "X",
+        "个人"
+      ],
+      "site_fulltext": false,
+      "syndicate_fulltext": false
+    },
+    {
+      "id": "x-jaminball",
+      "name": "X：@jaminball",
+      "kind": "x_search",
+      "config": {
+        "query": "from:jaminball -filter:replies",
+        "searchType": "Latest"
+      },
+      "tier": "T2",
+      "participation_mode": "editorial",
+      "interval_minutes": 120,
+      "tags": [
+        "X",
+        "个人"
+      ],
+      "site_fulltext": false,
+      "syndicate_fulltext": false
+    },
+    {
+      "id": "x-kiantrades",
+      "name": "X：@kiantrades",
+      "kind": "x_search",
+      "config": {
+        "query": "from:kiantrades -filter:replies",
+        "searchType": "Latest"
+      },
+      "tier": "T2",
+      "participation_mode": "editorial",
+      "interval_minutes": 120,
+      "tags": [
+        "X",
+        "个人"
+      ],
+      "site_fulltext": false,
+      "syndicate_fulltext": false
+    },
+    {
+      "id": "x-squeezemetrics",
+      "name": "X：@SqueezeMetrics",
+      "kind": "x_search",
+      "config": {
+        "query": "from:SqueezeMetrics -filter:replies",
+        "searchType": "Latest"
+      },
+      "tier": "T2",
+      "participation_mode": "editorial",
+      "interval_minutes": 120,
+      "tags": [
+        "X",
+        "个人"
+      ],
+      "site_fulltext": false,
+      "syndicate_fulltext": false
+    },
+    {
+      "id": "x-menthorqpro",
+      "name": "X：@MenthorQpro",
+      "kind": "x_search",
+      "config": {
+        "query": "from:MenthorQpro -filter:replies",
+        "searchType": "Latest"
+      },
+      "tier": "T2",
+      "participation_mode": "editorial",
+      "interval_minutes": 120,
+      "tags": [
+        "X",
+        "平台"
+      ],
+      "site_fulltext": false,
+      "syndicate_fulltext": false,
+      "selection_class": "vendor"
+    },
+    {
+      "id": "x-topstep",
+      "name": "X：@Topstep",
+      "kind": "x_search",
+      "config": {
+        "query": "from:Topstep -filter:replies",
+        "searchType": "Latest"
+      },
+      "tier": "T2",
+      "participation_mode": "editorial",
+      "interval_minutes": 120,
+      "tags": [
+        "X",
+        "平台"
+      ],
+      "site_fulltext": false,
+      "syndicate_fulltext": false,
+      "selection_class": "vendor"
+    },
+    {
+      "id": "x-david_szn",
+      "name": "X：@david_szn",
+      "kind": "x_search",
+      "config": {
+        "query": "from:david_szn -filter:replies",
+        "searchType": "Latest"
+      },
+      "tier": "T2",
+      "participation_mode": "editorial",
+      "interval_minutes": 120,
+      "tags": [
+        "X",
+        "个人"
+      ],
+      "site_fulltext": false,
+      "syndicate_fulltext": false
+    },
+    {
+      "id": "x-austinsilverfx",
+      "name": "X：@austinsilverfx",
+      "kind": "x_search",
+      "config": {
+        "query": "from:austinsilverfx -filter:replies",
+        "searchType": "Latest"
+      },
+      "tier": "T2",
+      "participation_mode": "editorial",
+      "interval_minutes": 120,
+      "tags": [
+        "X",
+        "个人"
+      ],
+      "site_fulltext": false,
+      "syndicate_fulltext": false
+    },
+    {
+      "id": "x-blockchainrese6",
+      "name": "X：@Blockchainrese6",
+      "kind": "x_search",
+      "config": {
+        "query": "from:Blockchainrese6 -filter:replies",
+        "searchType": "Latest"
+      },
+      "tier": "T2",
+      "participation_mode": "editorial",
+      "interval_minutes": 120,
+      "tags": [
+        "X",
+        "个人"
+      ],
+      "site_fulltext": false,
+      "syndicate_fulltext": false
+    },
+    {
+      "id": "x-paxtrader777",
+      "name": "X：@PaxTrader777",
+      "kind": "x_search",
+      "config": {
+        "query": "from:PaxTrader777 -filter:replies",
+        "searchType": "Latest"
+      },
+      "tier": "T2",
+      "participation_mode": "editorial",
+      "interval_minutes": 120,
+      "tags": [
+        "X",
+        "个人"
+      ],
+      "site_fulltext": false,
+      "syndicate_fulltext": false
+    },
+    {
+      "id": "x-momoforex",
+      "name": "X：@MomoForex",
+      "kind": "x_search",
+      "config": {
+        "query": "from:MomoForex -filter:replies",
+        "searchType": "Latest"
+      },
+      "tier": "T2",
+      "participation_mode": "editorial",
+      "interval_minutes": 120,
+      "tags": [
+        "X",
+        "个人"
+      ],
+      "site_fulltext": false,
+      "syndicate_fulltext": false
+    },
+    {
+      "id": "x-jfahmy",
+      "name": "X：@jfahmy",
+      "kind": "x_search",
+      "config": {
+        "query": "from:jfahmy -filter:replies",
+        "searchType": "Latest"
+      },
+      "tier": "T2",
+      "participation_mode": "editorial",
+      "interval_minutes": 120,
+      "tags": [
+        "X",
+        "个人"
+      ],
+      "site_fulltext": false,
+      "syndicate_fulltext": false
+    },
+    {
+      "id": "x-mattleech",
+      "name": "X：@MattLeech",
+      "kind": "x_search",
+      "config": {
+        "query": "from:MattLeech -filter:replies",
+        "searchType": "Latest"
+      },
+      "tier": "T2",
+      "participation_mode": "editorial",
+      "interval_minutes": 120,
+      "tags": [
+        "X",
+        "个人"
+      ],
+      "site_fulltext": false,
+      "syndicate_fulltext": false
+    },
+    {
+      "id": "x-arjoio",
+      "name": "X：@arjoio",
+      "kind": "x_search",
+      "config": {
+        "query": "from:arjoio -filter:replies",
+        "searchType": "Latest"
+      },
+      "tier": "T2",
+      "participation_mode": "editorial",
+      "interval_minutes": 120,
+      "tags": [
+        "X",
+        "个人"
+      ],
+      "site_fulltext": false,
+      "syndicate_fulltext": false
+    },
+    {
+      "id": "x-openmarket_xyz",
+      "name": "X：@openmarket_xyz",
+      "kind": "x_search",
+      "config": {
+        "query": "from:openmarket_xyz -filter:replies",
+        "searchType": "Latest"
+      },
+      "tier": "T2",
+      "participation_mode": "editorial",
+      "interval_minutes": 120,
+      "tags": [
+        "X",
+        "个人"
+      ],
+      "site_fulltext": false,
+      "syndicate_fulltext": false
+    },
+    {
+      "id": "x-tig88411109",
+      "name": "X：@tig88411109",
+      "kind": "x_search",
+      "config": {
+        "query": "from:tig88411109 -filter:replies",
+        "searchType": "Latest"
+      },
+      "tier": "T2",
+      "participation_mode": "editorial",
+      "interval_minutes": 120,
+      "tags": [
+        "X",
+        "个人"
+      ],
+      "site_fulltext": false,
+      "syndicate_fulltext": false
+    },
+    {
+      "id": "x-fupenglondon",
+      "name": "X：@fupenglondon",
+      "kind": "x_search",
+      "config": {
+        "query": "from:fupenglondon -filter:replies",
+        "searchType": "Latest"
+      },
+      "tier": "T2",
+      "participation_mode": "editorial",
+      "interval_minutes": 120,
+      "tags": [
+        "X",
+        "个人"
+      ],
+      "site_fulltext": false,
+      "syndicate_fulltext": false
+    },
+    {
+      "id": "x-maitian99",
+      "name": "X：@maitian99",
+      "kind": "x_search",
+      "config": {
+        "query": "from:maitian99 -filter:replies",
+        "searchType": "Latest"
+      },
+      "tier": "T2",
+      "participation_mode": "editorial",
+      "interval_minutes": 120,
+      "tags": [
+        "X",
+        "个人"
+      ],
+      "site_fulltext": false,
+      "syndicate_fulltext": false
+    },
+    {
+      "id": "x-huanusa",
+      "name": "X：@Huanusa",
+      "kind": "x_search",
+      "config": {
+        "query": "from:Huanusa -filter:replies",
+        "searchType": "Latest"
+      },
+      "tier": "T2",
+      "participation_mode": "editorial",
+      "interval_minutes": 120,
+      "tags": [
+        "X",
+        "个人"
+      ],
+      "site_fulltext": false,
+      "syndicate_fulltext": false
+    },
+    {
+      "id": "x-champwfx",
+      "name": "X：@champwfx",
+      "kind": "x_search",
+      "config": {
+        "query": "from:champwfx -filter:replies",
+        "searchType": "Latest"
+      },
+      "tier": "T2",
+      "participation_mode": "editorial",
+      "interval_minutes": 120,
+      "tags": [
+        "X",
+        "个人"
+      ],
+      "site_fulltext": false,
+      "syndicate_fulltext": false
+    },
+    {
+      "id": "x-greenbackd",
+      "name": "X：@Greenbackd",
+      "kind": "x_search",
+      "config": {
+        "query": "from:Greenbackd -filter:replies",
+        "searchType": "Latest"
+      },
+      "tier": "T2",
+      "participation_mode": "editorial",
+      "interval_minutes": 120,
+      "tags": [
+        "X",
+        "个人"
+      ],
+      "site_fulltext": false,
+      "syndicate_fulltext": false
+    },
+    {
+      "id": "x-markflowchatter",
+      "name": "X：@markflowchatter",
+      "kind": "x_search",
+      "config": {
+        "query": "from:markflowchatter -filter:replies",
+        "searchType": "Latest"
+      },
+      "tier": "T2",
+      "participation_mode": "editorial",
+      "interval_minutes": 120,
+      "tags": [
+        "X",
+        "个人"
+      ],
+      "site_fulltext": false,
+      "syndicate_fulltext": false
+    },
+    {
+      "id": "x-daytradingrauf",
+      "name": "X：@daytradingrauf",
+      "kind": "x_search",
+      "config": {
+        "query": "from:daytradingrauf -filter:replies",
+        "searchType": "Latest"
+      },
+      "tier": "T2",
+      "participation_mode": "editorial",
+      "interval_minutes": 120,
+      "tags": [
+        "X",
+        "个人"
+      ],
+      "site_fulltext": false,
+      "syndicate_fulltext": false
+    },
+    {
+      "id": "x-alljimrogers",
+      "name": "X：@AllJimRogers",
+      "kind": "x_search",
+      "config": {
+        "query": "from:AllJimRogers -filter:replies",
+        "searchType": "Latest"
+      },
+      "tier": "T2",
+      "participation_mode": "editorial",
+      "interval_minutes": 120,
+      "tags": [
+        "X",
+        "个人"
+      ],
+      "site_fulltext": false,
+      "syndicate_fulltext": false
+    },
+    {
+      "id": "x-matthew_sigel",
+      "name": "X：@matthew_sigel",
+      "kind": "x_search",
+      "config": {
+        "query": "from:matthew_sigel -filter:replies",
+        "searchType": "Latest"
+      },
+      "tier": "T2",
+      "participation_mode": "editorial",
+      "interval_minutes": 120,
+      "tags": [
+        "X",
+        "个人"
+      ],
+      "site_fulltext": false,
+      "syndicate_fulltext": false
+    },
+    {
+      "id": "x-mbforex",
+      "name": "X：@MBForex",
+      "kind": "x_search",
+      "config": {
+        "query": "from:MBForex -filter:replies",
+        "searchType": "Latest"
+      },
+      "tier": "T2",
+      "participation_mode": "editorial",
+      "interval_minutes": 120,
+      "tags": [
+        "X",
+        "个人"
+      ],
+      "site_fulltext": false,
+      "syndicate_fulltext": false
+    },
+    {
+      "id": "x-hoyooyoo",
+      "name": "X：@Hoyooyoo",
+      "kind": "x_search",
+      "config": {
+        "query": "from:Hoyooyoo -filter:replies",
+        "searchType": "Latest"
+      },
+      "tier": "T2",
+      "participation_mode": "editorial",
+      "interval_minutes": 120,
+      "tags": [
+        "X",
+        "个人"
+      ],
+      "site_fulltext": false,
+      "syndicate_fulltext": false
+    },
+    {
+      "id": "x-the_proptrader",
+      "name": "X：@the_proptrader",
+      "kind": "x_search",
+      "config": {
+        "query": "from:the_proptrader -filter:replies",
+        "searchType": "Latest"
+      },
+      "tier": "T2",
+      "participation_mode": "editorial",
+      "interval_minutes": 120,
+      "tags": [
+        "X",
+        "个人"
+      ],
+      "site_fulltext": false,
+      "syndicate_fulltext": false
+    },
+    {
+      "id": "x-liq_sniper",
+      "name": "X：@Liq_Sniper",
+      "kind": "x_search",
+      "config": {
+        "query": "from:Liq_Sniper -filter:replies",
+        "searchType": "Latest"
+      },
+      "tier": "T2",
+      "participation_mode": "editorial",
+      "interval_minutes": 120,
+      "tags": [
+        "X",
+        "个人"
+      ],
+      "site_fulltext": false,
+      "syndicate_fulltext": false
+    },
+    {
+      "id": "x-lex_consults",
+      "name": "X：@lex_consults",
+      "kind": "x_search",
+      "config": {
+        "query": "from:lex_consults -filter:replies",
+        "searchType": "Latest"
+      },
+      "tier": "T2",
+      "participation_mode": "editorial",
+      "interval_minutes": 120,
+      "tags": [
+        "X",
+        "个人"
+      ],
+      "site_fulltext": false,
+      "syndicate_fulltext": false
+    },
+    {
+      "id": "x-greckothe1",
+      "name": "X：@Greckothe1",
+      "kind": "x_search",
+      "config": {
+        "query": "from:Greckothe1 -filter:replies",
+        "searchType": "Latest"
+      },
+      "tier": "T2",
+      "participation_mode": "editorial",
+      "interval_minutes": 120,
+      "tags": [
+        "X",
+        "个人"
+      ],
+      "site_fulltext": false,
+      "syndicate_fulltext": false
+    },
+    {
+      "id": "x-lumitraders",
+      "name": "X：@LumiTraders",
+      "kind": "x_search",
+      "config": {
+        "query": "from:LumiTraders -filter:replies",
+        "searchType": "Latest"
+      },
+      "tier": "T2",
+      "participation_mode": "editorial",
+      "interval_minutes": 120,
+      "tags": [
+        "X",
+        "个人"
+      ],
+      "site_fulltext": false,
+      "syndicate_fulltext": false
+    },
+    {
+      "id": "x-winggirltrader",
+      "name": "X：@WingGirlTrader",
+      "kind": "x_search",
+      "config": {
+        "query": "from:WingGirlTrader -filter:replies",
+        "searchType": "Latest"
+      },
+      "tier": "T2",
+      "participation_mode": "editorial",
+      "interval_minutes": 120,
+      "tags": [
+        "X",
+        "个人"
+      ],
+      "site_fulltext": false,
+      "syndicate_fulltext": false
+    },
+    {
+      "id": "x-futurestrader71",
+      "name": "X：@FuturesTrader71",
+      "kind": "x_search",
+      "config": {
+        "query": "from:FuturesTrader71 -filter:replies",
+        "searchType": "Latest"
+      },
+      "tier": "T2",
+      "participation_mode": "editorial",
+      "interval_minutes": 120,
+      "tags": [
+        "X",
+        "个人"
+      ],
+      "site_fulltext": false,
+      "syndicate_fulltext": false
+    },
+    {
+      "id": "x-tgmacro",
+      "name": "X：@TgMacro",
+      "kind": "x_search",
+      "config": {
+        "query": "from:TgMacro -filter:replies",
+        "searchType": "Latest"
+      },
+      "tier": "T2",
+      "participation_mode": "editorial",
+      "interval_minutes": 120,
+      "tags": [
+        "X",
+        "个人"
+      ],
+      "site_fulltext": false,
+      "syndicate_fulltext": false
+    },
+    {
+      "id": "x-waqarasim10",
+      "name": "X：@WaqarAsim10",
+      "kind": "x_search",
+      "config": {
+        "query": "from:WaqarAsim10 -filter:replies",
+        "searchType": "Latest"
+      },
+      "tier": "T2",
+      "participation_mode": "editorial",
+      "interval_minutes": 120,
+      "tags": [
+        "X",
+        "个人"
+      ],
+      "site_fulltext": false,
+      "syndicate_fulltext": false
+    },
+    {
+      "id": "x-chriswmayer",
+      "name": "X：@chriswmayer",
+      "kind": "x_search",
+      "config": {
+        "query": "from:chriswmayer -filter:replies",
+        "searchType": "Latest"
+      },
+      "tier": "T2",
+      "participation_mode": "editorial",
+      "interval_minutes": 120,
+      "tags": [
+        "X",
+        "个人"
+      ],
+      "site_fulltext": false,
+      "syndicate_fulltext": false
+    },
+    {
+      "id": "x-tradingsynhq",
+      "name": "X：@TradingSynHQ",
+      "kind": "x_search",
+      "config": {
+        "query": "from:TradingSynHQ -filter:replies",
+        "searchType": "Latest"
+      },
+      "tier": "T2",
+      "participation_mode": "editorial",
+      "interval_minutes": 120,
+      "tags": [
+        "X",
+        "平台"
+      ],
+      "site_fulltext": false,
+      "syndicate_fulltext": false,
+      "selection_class": "vendor"
+    },
+    {
+      "id": "x-kctrades777",
+      "name": "X：@KCTrades777",
+      "kind": "x_search",
+      "config": {
+        "query": "from:KCTrades777 -filter:replies",
+        "searchType": "Latest"
+      },
+      "tier": "T2",
+      "participation_mode": "editorial",
+      "interval_minutes": 120,
+      "tags": [
+        "X",
+        "个人"
+      ],
+      "site_fulltext": false,
+      "syndicate_fulltext": false
+    },
+    {
+      "id": "x-volsignals",
+      "name": "X：@VolSignals",
+      "kind": "x_search",
+      "config": {
+        "query": "from:VolSignals -filter:replies",
+        "searchType": "Latest"
+      },
+      "tier": "T2",
+      "participation_mode": "editorial",
+      "interval_minutes": 120,
+      "tags": [
+        "X",
+        "个人"
+      ],
+      "site_fulltext": false,
+      "syndicate_fulltext": false
+    },
+    {
+      "id": "x-imlaomao",
+      "name": "X：@Imlaomao",
+      "kind": "x_search",
+      "config": {
+        "query": "from:Imlaomao -filter:replies",
+        "searchType": "Latest"
+      },
+      "tier": "T2",
+      "participation_mode": "editorial",
+      "interval_minutes": 120,
+      "tags": [
+        "X",
+        "个人"
+      ],
+      "site_fulltext": false,
+      "syndicate_fulltext": false
+    },
+    {
+      "id": "x-leroyaliste9",
+      "name": "X：@LeRoyaliste9",
+      "kind": "x_search",
+      "config": {
+        "query": "from:LeRoyaliste9 -filter:replies",
+        "searchType": "Latest"
+      },
+      "tier": "T2",
+      "participation_mode": "editorial",
+      "interval_minutes": 120,
+      "tags": [
+        "X",
+        "个人"
+      ],
+      "site_fulltext": false,
+      "syndicate_fulltext": false
+    },
+    {
+      "id": "x-patrickwieland",
+      "name": "X：@PatrickWieland",
+      "kind": "x_search",
+      "config": {
+        "query": "from:PatrickWieland -filter:replies",
+        "searchType": "Latest"
+      },
+      "tier": "T2",
+      "participation_mode": "editorial",
+      "interval_minutes": 120,
+      "tags": [
+        "X",
+        "个人"
+      ],
+      "site_fulltext": false,
+      "syndicate_fulltext": false
+    },
+    {
+      "id": "x-dkellercmt",
+      "name": "X：@DKellerCMT",
+      "kind": "x_search",
+      "config": {
+        "query": "from:DKellerCMT -filter:replies",
+        "searchType": "Latest"
+      },
+      "tier": "T2",
+      "participation_mode": "editorial",
+      "interval_minutes": 120,
+      "tags": [
+        "X",
+        "个人"
+      ],
+      "site_fulltext": false,
+      "syndicate_fulltext": false
+    },
+    {
+      "id": "x-demetriusro6",
+      "name": "X：@DemetriusRO6",
+      "kind": "x_search",
+      "config": {
+        "query": "from:DemetriusRO6 -filter:replies",
+        "searchType": "Latest"
+      },
+      "tier": "T2",
+      "participation_mode": "editorial",
+      "interval_minutes": 120,
+      "tags": [
+        "X",
+        "个人"
+      ],
+      "site_fulltext": false,
+      "syndicate_fulltext": false
+    },
+    {
+      "id": "x-dhesi_trades",
+      "name": "X：@dhesi_trades",
+      "kind": "x_search",
+      "config": {
+        "query": "from:dhesi_trades -filter:replies",
+        "searchType": "Latest"
+      },
+      "tier": "T2",
+      "participation_mode": "editorial",
+      "interval_minutes": 120,
+      "tags": [
+        "X",
+        "个人"
+      ],
+      "site_fulltext": false,
+      "syndicate_fulltext": false
+    },
+    {
+      "id": "x-mwebster1971",
+      "name": "X：@mwebster1971",
+      "kind": "x_search",
+      "config": {
+        "query": "from:mwebster1971 -filter:replies",
+        "searchType": "Latest"
+      },
+      "tier": "T2",
+      "participation_mode": "editorial",
+      "interval_minutes": 120,
+      "tags": [
+        "X",
+        "个人"
+      ],
+      "site_fulltext": false,
+      "syndicate_fulltext": false
+    },
+    {
+      "id": "x-chuge857",
+      "name": "X：@chuge857",
+      "kind": "x_search",
+      "config": {
+        "query": "from:chuge857 -filter:replies",
+        "searchType": "Latest"
+      },
+      "tier": "T2",
+      "participation_mode": "editorial",
+      "interval_minutes": 120,
+      "tags": [
+        "X",
+        "个人"
+      ],
+      "site_fulltext": false,
+      "syndicate_fulltext": false
+    },
+    {
+      "id": "x-lanto_trades",
+      "name": "X：@lanto_trades",
+      "kind": "x_search",
+      "config": {
+        "query": "from:lanto_trades -filter:replies",
+        "searchType": "Latest"
+      },
+      "tier": "T2",
+      "participation_mode": "editorial",
+      "interval_minutes": 120,
+      "tags": [
+        "X",
+        "个人"
+      ],
+      "site_fulltext": false,
+      "syndicate_fulltext": false
+    },
+    {
+      "id": "x-charleskoh",
+      "name": "X：@charleskoh",
+      "kind": "x_search",
+      "config": {
+        "query": "from:charleskoh -filter:replies",
+        "searchType": "Latest"
+      },
+      "tier": "T2",
+      "participation_mode": "editorial",
+      "interval_minutes": 120,
+      "tags": [
+        "X",
+        "个人"
+      ],
+      "site_fulltext": false,
+      "syndicate_fulltext": false
+    },
+    {
+      "id": "x-fznation01",
+      "name": "X：@Fznation01",
+      "kind": "x_search",
+      "config": {
+        "query": "from:Fznation01 -filter:replies",
+        "searchType": "Latest"
+      },
+      "tier": "T2",
+      "participation_mode": "editorial",
+      "interval_minutes": 120,
+      "tags": [
+        "X",
+        "个人"
+      ],
+      "site_fulltext": false,
+      "syndicate_fulltext": false
+    },
+    {
+      "id": "x-maojietrading",
+      "name": "X：@maojietrading",
+      "kind": "x_search",
+      "config": {
+        "query": "from:maojietrading -filter:replies",
+        "searchType": "Latest"
+      },
+      "tier": "T2",
+      "participation_mode": "editorial",
+      "interval_minutes": 120,
+      "tags": [
+        "X",
+        "个人"
+      ],
+      "site_fulltext": false,
+      "syndicate_fulltext": false
+    },
+    {
+      "id": "x-traderdiegox",
+      "name": "X：@TraderDiegoX",
+      "kind": "x_search",
+      "config": {
+        "query": "from:TraderDiegoX -filter:replies",
+        "searchType": "Latest"
+      },
+      "tier": "T2",
+      "participation_mode": "editorial",
+      "interval_minutes": 120,
+      "tags": [
+        "X",
+        "个人"
+      ],
+      "site_fulltext": false,
+      "syndicate_fulltext": false
+    },
+    {
+      "id": "x-tradernickfx",
+      "name": "X：@tradernickfx",
+      "kind": "x_search",
+      "config": {
+        "query": "from:tradernickfx -filter:replies",
+        "searchType": "Latest"
+      },
+      "tier": "T2",
+      "participation_mode": "editorial",
+      "interval_minutes": 120,
+      "tags": [
+        "X",
+        "个人"
+      ],
+      "site_fulltext": false,
+      "syndicate_fulltext": false
+    },
+    {
+      "id": "x-andrew_nfx",
+      "name": "X：@andrew_nfx",
+      "kind": "x_search",
+      "config": {
+        "query": "from:andrew_nfx -filter:replies",
+        "searchType": "Latest"
+      },
+      "tier": "T2",
+      "participation_mode": "editorial",
+      "interval_minutes": 120,
+      "tags": [
+        "X",
+        "个人"
+      ],
+      "site_fulltext": false,
+      "syndicate_fulltext": false
+    },
+    {
+      "id": "x-salmaogs",
+      "name": "X：@SalmaOgs",
+      "kind": "x_search",
+      "config": {
+        "query": "from:SalmaOgs -filter:replies",
+        "searchType": "Latest"
+      },
+      "tier": "T2",
+      "participation_mode": "editorial",
+      "interval_minutes": 120,
+      "tags": [
+        "X",
+        "个人"
+      ],
+      "site_fulltext": false,
+      "syndicate_fulltext": false
+    },
+    {
+      "id": "x-jackli727",
+      "name": "X：@jackli727",
+      "kind": "x_search",
+      "config": {
+        "query": "from:jackli727 -filter:replies",
+        "searchType": "Latest"
+      },
+      "tier": "T2",
+      "participation_mode": "editorial",
+      "interval_minutes": 120,
+      "tags": [
+        "X",
+        "个人"
+      ],
+      "site_fulltext": false,
+      "syndicate_fulltext": false
+    },
+    {
+      "id": "x-thebronxviking",
+      "name": "X：@TheBronxViking",
+      "kind": "x_search",
+      "config": {
+        "query": "from:TheBronxViking -filter:replies",
+        "searchType": "Latest"
+      },
+      "tier": "T2",
+      "participation_mode": "editorial",
+      "interval_minutes": 120,
+      "tags": [
+        "X",
+        "个人"
+      ],
+      "site_fulltext": false,
+      "syndicate_fulltext": false
+    },
+    {
+      "id": "x-pbratbyofficial",
+      "name": "X：@PBratbyOfficial",
+      "kind": "x_search",
+      "config": {
+        "query": "from:PBratbyOfficial -filter:replies",
+        "searchType": "Latest"
+      },
+      "tier": "T2",
+      "participation_mode": "editorial",
+      "interval_minutes": 120,
+      "tags": [
+        "X",
+        "个人"
+      ],
+      "site_fulltext": false,
+      "syndicate_fulltext": false
+    },
+    {
+      "id": "x-strizzij",
+      "name": "X：@StrizziJ",
+      "kind": "x_search",
+      "config": {
+        "query": "from:StrizziJ -filter:replies",
+        "searchType": "Latest"
+      },
+      "tier": "T2",
+      "participation_mode": "editorial",
+      "interval_minutes": 120,
+      "tags": [
+        "X",
+        "个人"
+      ],
+      "site_fulltext": false,
+      "syndicate_fulltext": false
+    },
+    {
+      "id": "x-oilsheppard",
+      "name": "X：@OilSheppard",
+      "kind": "x_search",
+      "config": {
+        "query": "from:OilSheppard -filter:replies",
+        "searchType": "Latest"
+      },
+      "tier": "T2",
+      "participation_mode": "editorial",
+      "interval_minutes": 120,
+      "tags": [
+        "X",
+        "个人"
+      ],
+      "site_fulltext": false,
+      "syndicate_fulltext": false
+    },
+    {
+      "id": "x-tpwithpolarity",
+      "name": "X：@TpwithPolarity",
+      "kind": "x_search",
+      "config": {
+        "query": "from:TpwithPolarity -filter:replies",
+        "searchType": "Latest"
+      },
+      "tier": "T2",
+      "participation_mode": "editorial",
+      "interval_minutes": 120,
+      "tags": [
+        "X",
+        "个人"
+      ],
+      "site_fulltext": false,
+      "syndicate_fulltext": false
+    },
+    {
+      "id": "x-peterreznicek",
+      "name": "X：@PeterReznicek",
+      "kind": "x_search",
+      "config": {
+        "query": "from:PeterReznicek -filter:replies",
+        "searchType": "Latest"
+      },
+      "tier": "T2",
+      "participation_mode": "editorial",
+      "interval_minutes": 120,
+      "tags": [
+        "X",
+        "个人"
+      ],
+      "site_fulltext": false,
+      "syndicate_fulltext": false
+    },
+    {
+      "id": "x-amaspft",
+      "name": "X：@AmasPFT",
+      "kind": "x_search",
+      "config": {
+        "query": "from:AmasPFT -filter:replies",
+        "searchType": "Latest"
+      },
+      "tier": "T2",
+      "participation_mode": "editorial",
+      "interval_minutes": 120,
+      "tags": [
+        "X",
+        "个人"
+      ],
+      "site_fulltext": false,
+      "syndicate_fulltext": false
+    },
+    {
+      "id": "x-geedow_",
+      "name": "X：@geedow_",
+      "kind": "x_search",
+      "config": {
+        "query": "from:geedow_ -filter:replies",
+        "searchType": "Latest"
+      },
+      "tier": "T2",
+      "participation_mode": "editorial",
+      "interval_minutes": 120,
+      "tags": [
+        "X",
+        "个人"
+      ],
+      "site_fulltext": false,
+      "syndicate_fulltext": false
+    },
+    {
+      "id": "x-txwestcapital",
+      "name": "X：@TXWestCapital",
+      "kind": "x_search",
+      "config": {
+        "query": "from:TXWestCapital -filter:replies",
+        "searchType": "Latest"
+      },
+      "tier": "T2",
+      "participation_mode": "editorial",
+      "interval_minutes": 120,
+      "tags": [
+        "X",
+        "个人"
+      ],
+      "site_fulltext": false,
+      "syndicate_fulltext": false
+    },
+    {
+      "id": "x-hackermanace",
+      "name": "X：@hackermanace",
+      "kind": "x_search",
+      "config": {
+        "query": "from:hackermanace -filter:replies",
+        "searchType": "Latest"
+      },
+      "tier": "T2",
+      "participation_mode": "editorial",
+      "interval_minutes": 120,
+      "tags": [
+        "X",
+        "个人"
+      ],
+      "site_fulltext": false,
+      "syndicate_fulltext": false
+    },
+    {
+      "id": "x-lantonioaf",
+      "name": "X：@LAntonioAF",
+      "kind": "x_search",
+      "config": {
+        "query": "from:LAntonioAF -filter:replies",
+        "searchType": "Latest"
+      },
+      "tier": "T2",
+      "participation_mode": "editorial",
+      "interval_minutes": 120,
+      "tags": [
+        "X",
+        "个人"
+      ],
+      "site_fulltext": false,
+      "syndicate_fulltext": false
+    },
+    {
+      "id": "x-realjuicytradez",
+      "name": "X：@RealJuicyTradez",
+      "kind": "x_search",
+      "config": {
+        "query": "from:RealJuicyTradez -filter:replies",
+        "searchType": "Latest"
+      },
+      "tier": "T2",
+      "participation_mode": "editorial",
+      "interval_minutes": 120,
+      "tags": [
+        "X",
+        "个人"
+      ],
+      "site_fulltext": false,
+      "syndicate_fulltext": false
+    },
+    {
+      "id": "x-t0mbfx",
+      "name": "X：@t0mbfx",
+      "kind": "x_search",
+      "config": {
+        "query": "from:t0mbfx -filter:replies",
+        "searchType": "Latest"
+      },
+      "tier": "T2",
+      "participation_mode": "editorial",
+      "interval_minutes": 120,
+      "tags": [
+        "X",
+        "个人"
+      ],
+      "site_fulltext": false,
+      "syndicate_fulltext": false
+    },
+    {
+      "id": "x-cableanalyst",
+      "name": "X：@CableAnalyst",
+      "kind": "x_search",
+      "config": {
+        "query": "from:CableAnalyst -filter:replies",
+        "searchType": "Latest"
+      },
+      "tier": "T2",
+      "participation_mode": "editorial",
+      "interval_minutes": 120,
+      "tags": [
+        "X",
+        "个人"
+      ],
+      "site_fulltext": false,
+      "syndicate_fulltext": false
+    },
+    {
+      "id": "x-ru7longcrypto",
+      "name": "X：@Ru7Longcrypto",
+      "kind": "x_search",
+      "config": {
+        "query": "from:Ru7Longcrypto -filter:replies",
+        "searchType": "Latest"
+      },
+      "tier": "T2",
+      "participation_mode": "editorial",
+      "interval_minutes": 120,
+      "tags": [
+        "X",
+        "个人"
+      ],
+      "site_fulltext": false,
+      "syndicate_fulltext": false
+    },
+    {
+      "id": "x-philonchain",
+      "name": "X：@philonchain",
+      "kind": "x_search",
+      "config": {
+        "query": "from:philonchain -filter:replies",
+        "searchType": "Latest"
+      },
+      "tier": "T2",
+      "participation_mode": "editorial",
+      "interval_minutes": 120,
+      "tags": [
+        "X",
+        "个人"
+      ],
+      "site_fulltext": false,
+      "syndicate_fulltext": false
+    },
+    {
+      "id": "x-gavekal",
+      "name": "X：@Gavekal",
+      "kind": "x_search",
+      "config": {
+        "query": "from:Gavekal -filter:replies",
+        "searchType": "Latest"
+      },
+      "tier": "T2",
+      "participation_mode": "editorial",
+      "interval_minutes": 120,
+      "tags": [
+        "X",
+        "个人"
+      ],
+      "site_fulltext": false,
+      "syndicate_fulltext": false
+    },
+    {
+      "id": "x-justinwerlein",
+      "name": "X：@JustinWerlein",
+      "kind": "x_search",
+      "config": {
+        "query": "from:JustinWerlein -filter:replies",
+        "searchType": "Latest"
+      },
+      "tier": "T2",
+      "participation_mode": "editorial",
+      "interval_minutes": 120,
+      "tags": [
+        "X",
+        "个人"
+      ],
+      "site_fulltext": false,
+      "syndicate_fulltext": false
+    },
+    {
+      "id": "x-marketmakersins",
+      "name": "X：@MarketMakerSins",
+      "kind": "x_search",
+      "config": {
+        "query": "from:MarketMakerSins -filter:replies",
+        "searchType": "Latest"
+      },
+      "tier": "T2",
+      "participation_mode": "editorial",
+      "interval_minutes": 120,
+      "tags": [
+        "X",
+        "个人"
+      ],
+      "site_fulltext": false,
+      "syndicate_fulltext": false
+    },
+    {
+      "id": "x-bitfurygeorge",
+      "name": "X：@bitfurygeorge",
+      "kind": "x_search",
+      "config": {
+        "query": "from:bitfurygeorge -filter:replies",
+        "searchType": "Latest"
+      },
+      "tier": "T2",
+      "participation_mode": "editorial",
+      "interval_minutes": 120,
+      "tags": [
+        "X",
+        "个人"
+      ],
+      "site_fulltext": false,
+      "syndicate_fulltext": false
+    },
+    {
+      "id": "x-_claudiarea",
+      "name": "X：@_claudiarea",
+      "kind": "x_search",
+      "config": {
+        "query": "from:_claudiarea -filter:replies",
+        "searchType": "Latest"
+      },
+      "tier": "T2",
+      "participation_mode": "editorial",
+      "interval_minutes": 120,
+      "tags": [
+        "X",
+        "个人"
+      ],
+      "site_fulltext": false,
+      "syndicate_fulltext": false
+    },
+    {
+      "id": "x-tradesbymatt",
+      "name": "X：@TradesByMatt",
+      "kind": "x_search",
+      "config": {
+        "query": "from:TradesByMatt -filter:replies",
+        "searchType": "Latest"
+      },
+      "tier": "T2",
+      "participation_mode": "editorial",
+      "interval_minutes": 120,
+      "tags": [
+        "X",
+        "个人"
+      ],
+      "site_fulltext": false,
+      "syndicate_fulltext": false
+    },
+    {
+      "id": "x-kunal00",
+      "name": "X：@kunal00",
+      "kind": "x_search",
+      "config": {
+        "query": "from:kunal00 -filter:replies",
+        "searchType": "Latest"
+      },
+      "tier": "T2",
+      "participation_mode": "editorial",
+      "interval_minutes": 120,
+      "tags": [
+        "X",
+        "个人"
+      ],
+      "site_fulltext": false,
+      "syndicate_fulltext": false
+    },
+    {
+      "id": "x-3peakstrading",
+      "name": "X：@3PeaksTrading",
+      "kind": "x_search",
+      "config": {
+        "query": "from:3PeaksTrading -filter:replies",
+        "searchType": "Latest"
+      },
+      "tier": "T2",
+      "participation_mode": "editorial",
+      "interval_minutes": 120,
+      "tags": [
+        "X",
+        "个人"
+      ],
+      "site_fulltext": false,
+      "syndicate_fulltext": false
+    },
+    {
+      "id": "x-iamdisplacement",
+      "name": "X：@iamdisplacement",
+      "kind": "x_search",
+      "config": {
+        "query": "from:iamdisplacement -filter:replies",
+        "searchType": "Latest"
+      },
+      "tier": "T2",
+      "participation_mode": "editorial",
+      "interval_minutes": 120,
+      "tags": [
+        "X",
+        "个人"
+      ],
+      "site_fulltext": false,
+      "syndicate_fulltext": false
+    },
+    {
+      "id": "x-michaelpatak",
+      "name": "X：@MichaelPatak",
+      "kind": "x_search",
+      "config": {
+        "query": "from:MichaelPatak -filter:replies",
+        "searchType": "Latest"
+      },
+      "tier": "T2",
+      "participation_mode": "editorial",
+      "interval_minutes": 120,
+      "tags": [
+        "X",
+        "个人"
+      ],
+      "site_fulltext": false,
+      "syndicate_fulltext": false
+    },
+    {
+      "id": "x-1mrgold1",
+      "name": "X：@1MrGold1",
+      "kind": "x_search",
+      "config": {
+        "query": "from:1MrGold1 -filter:replies",
+        "searchType": "Latest"
+      },
+      "tier": "T2",
+      "participation_mode": "editorial",
+      "interval_minutes": 120,
+      "tags": [
+        "X",
+        "个人"
+      ],
+      "site_fulltext": false,
+      "syndicate_fulltext": false
+    },
+    {
+      "id": "x-tritontrades",
+      "name": "X：@TritonTrades",
+      "kind": "x_search",
+      "config": {
+        "query": "from:TritonTrades -filter:replies",
+        "searchType": "Latest"
+      },
+      "tier": "T2",
+      "participation_mode": "editorial",
+      "interval_minutes": 120,
+      "tags": [
+        "X",
+        "个人"
+      ],
+      "site_fulltext": false,
+      "syndicate_fulltext": false
+    },
+    {
+      "id": "x-skyshark0",
+      "name": "X：@skyshark0",
+      "kind": "x_search",
+      "config": {
+        "query": "from:skyshark0 -filter:replies",
+        "searchType": "Latest"
+      },
+      "tier": "T2",
+      "participation_mode": "editorial",
+      "interval_minutes": 120,
+      "tags": [
+        "X",
+        "个人"
+      ],
+      "site_fulltext": false,
+      "syndicate_fulltext": false
+    },
+    {
+      "id": "x-mzraine_",
+      "name": "X：@MzRaine_",
+      "kind": "x_search",
+      "config": {
+        "query": "from:MzRaine_ -filter:replies",
+        "searchType": "Latest"
+      },
+      "tier": "T2",
+      "participation_mode": "editorial",
+      "interval_minutes": 120,
+      "tags": [
+        "X",
+        "个人"
+      ],
+      "site_fulltext": false,
+      "syndicate_fulltext": false
+    },
+    {
+      "id": "x-tradersparadise",
+      "name": "X：@TradersParadise",
+      "kind": "x_search",
+      "config": {
+        "query": "from:TradersParadise -filter:replies",
+        "searchType": "Latest"
+      },
+      "tier": "T2",
+      "participation_mode": "editorial",
+      "interval_minutes": 120,
+      "tags": [
+        "X",
+        "个人"
+      ],
+      "site_fulltext": false,
+      "syndicate_fulltext": false
+    },
+    {
+      "id": "x-maxoptionstrade",
+      "name": "X：@MaxOptionsTrade",
+      "kind": "x_search",
+      "config": {
+        "query": "from:MaxOptionsTrade -filter:replies",
+        "searchType": "Latest"
+      },
+      "tier": "T2",
+      "participation_mode": "editorial",
+      "interval_minutes": 120,
+      "tags": [
+        "X",
+        "个人"
+      ],
+      "site_fulltext": false,
+      "syndicate_fulltext": false
+    },
+    {
+      "id": "x-hxnryusd",
+      "name": "X：@Hxnryusd",
+      "kind": "x_search",
+      "config": {
+        "query": "from:Hxnryusd -filter:replies",
+        "searchType": "Latest"
+      },
+      "tier": "T2",
+      "participation_mode": "editorial",
+      "interval_minutes": 120,
+      "tags": [
+        "X",
+        "个人"
+      ],
+      "site_fulltext": false,
+      "syndicate_fulltext": false
+    },
+    {
+      "id": "x-iamjminx",
+      "name": "X：@iamJMinx",
+      "kind": "x_search",
+      "config": {
+        "query": "from:iamJMinx -filter:replies",
+        "searchType": "Latest"
+      },
+      "tier": "T2",
+      "participation_mode": "editorial",
+      "interval_minutes": 120,
+      "tags": [
+        "X",
+        "个人"
+      ],
+      "site_fulltext": false,
+      "syndicate_fulltext": false
+    },
+    {
+      "id": "x-sse",
+      "name": "X：@SSE",
+      "kind": "x_search",
+      "config": {
+        "query": "from:SSE -filter:replies",
+        "searchType": "Latest"
+      },
+      "tier": "T2",
+      "participation_mode": "editorial",
+      "interval_minutes": 120,
+      "tags": [
+        "X",
+        "个人"
+      ],
+      "site_fulltext": false,
+      "syndicate_fulltext": false
+    },
+    {
+      "id": "x-joseftrades",
+      "name": "X：@joseftrades",
+      "kind": "x_search",
+      "config": {
+        "query": "from:joseftrades -filter:replies",
+        "searchType": "Latest"
+      },
+      "tier": "T2",
+      "participation_mode": "editorial",
+      "interval_minutes": 120,
+      "tags": [
+        "X",
+        "个人"
+      ],
+      "site_fulltext": false,
+      "syndicate_fulltext": false
+    },
+    {
+      "id": "x-hibtc37",
+      "name": "X：@hibtc37",
+      "kind": "x_search",
+      "config": {
+        "query": "from:hibtc37 -filter:replies",
+        "searchType": "Latest"
+      },
+      "tier": "T2",
+      "participation_mode": "editorial",
+      "interval_minutes": 120,
+      "tags": [
+        "X",
+        "个人"
+      ],
+      "site_fulltext": false,
+      "syndicate_fulltext": false
+    },
+    {
+      "id": "x-daltontrading",
+      "name": "X：@daltontrading",
+      "kind": "x_search",
+      "config": {
+        "query": "from:daltontrading -filter:replies",
+        "searchType": "Latest"
+      },
+      "tier": "T2",
+      "participation_mode": "editorial",
+      "interval_minutes": 120,
+      "tags": [
+        "X",
+        "个人"
+      ],
+      "site_fulltext": false,
+      "syndicate_fulltext": false
+    },
+    {
+      "id": "x-thebrianstonk",
+      "name": "X：@thebrianstonk",
+      "kind": "x_search",
+      "config": {
+        "query": "from:thebrianstonk -filter:replies",
+        "searchType": "Latest"
+      },
+      "tier": "T2",
+      "participation_mode": "editorial",
+      "interval_minutes": 120,
+      "tags": [
+        "X",
+        "个人"
+      ],
+      "site_fulltext": false,
+      "syndicate_fulltext": false
+    },
+    {
+      "id": "x-traderjonesy",
+      "name": "X：@TraderJonesy",
+      "kind": "x_search",
+      "config": {
+        "query": "from:TraderJonesy -filter:replies",
+        "searchType": "Latest"
+      },
+      "tier": "T2",
+      "participation_mode": "editorial",
+      "interval_minutes": 120,
+      "tags": [
+        "X",
+        "个人"
+      ],
+      "site_fulltext": false,
+      "syndicate_fulltext": false
+    },
+    {
+      "id": "x-_ash_trades_",
+      "name": "X：@_Ash_Trades_",
+      "kind": "x_search",
+      "config": {
+        "query": "from:_Ash_Trades_ -filter:replies",
+        "searchType": "Latest"
+      },
+      "tier": "T2",
+      "participation_mode": "editorial",
+      "interval_minutes": 120,
+      "tags": [
+        "X",
+        "个人"
+      ],
+      "site_fulltext": false,
+      "syndicate_fulltext": false
+    },
+    {
+      "id": "x-tradngpatiently",
+      "name": "X：@tradngpatiently",
+      "kind": "x_search",
+      "config": {
+        "query": "from:tradngpatiently -filter:replies",
+        "searchType": "Latest"
+      },
+      "tier": "T2",
+      "participation_mode": "editorial",
+      "interval_minutes": 120,
+      "tags": [
+        "X",
+        "个人"
+      ],
+      "site_fulltext": false,
+      "syndicate_fulltext": false
+    },
+    {
+      "id": "x-ninjatrader",
+      "name": "X：@NinjaTrader",
+      "kind": "x_search",
+      "config": {
+        "query": "from:NinjaTrader -filter:replies",
+        "searchType": "Latest"
+      },
+      "tier": "T2",
+      "participation_mode": "editorial",
+      "interval_minutes": 120,
+      "tags": [
+        "X",
+        "平台"
+      ],
+      "site_fulltext": false,
+      "syndicate_fulltext": false,
+      "selection_class": "vendor"
+    },
+    {
+      "id": "x-damonpavlatos",
+      "name": "X：@DamonPavlatos",
+      "kind": "x_search",
+      "config": {
+        "query": "from:DamonPavlatos -filter:replies",
+        "searchType": "Latest"
+      },
+      "tier": "T2",
+      "participation_mode": "editorial",
+      "interval_minutes": 120,
+      "tags": [
+        "X",
+        "个人"
+      ],
+      "site_fulltext": false,
+      "syndicate_fulltext": false
+    },
+    {
+      "id": "x-jaredtendler",
+      "name": "X：@JaredTendler",
+      "kind": "x_search",
+      "config": {
+        "query": "from:JaredTendler -filter:replies",
+        "searchType": "Latest"
+      },
+      "tier": "T2",
+      "participation_mode": "editorial",
+      "interval_minutes": 120,
+      "tags": [
+        "X",
+        "个人"
+      ],
+      "site_fulltext": false,
+      "syndicate_fulltext": false
+    },
+    {
+      "id": "x-candythetrader",
+      "name": "X：@CandyTheTrader",
+      "kind": "x_search",
+      "config": {
+        "query": "from:CandyTheTrader -filter:replies",
+        "searchType": "Latest"
+      },
+      "tier": "T2",
+      "participation_mode": "editorial",
+      "interval_minutes": 120,
+      "tags": [
+        "X",
+        "个人"
+      ],
+      "site_fulltext": false,
+      "syndicate_fulltext": false
+    },
+    {
+      "id": "x-leothetiger",
+      "name": "X：@LeoTheTiger",
+      "kind": "x_search",
+      "config": {
+        "query": "from:LeoTheTiger -filter:replies",
+        "searchType": "Latest"
+      },
+      "tier": "T2",
+      "participation_mode": "editorial",
+      "interval_minutes": 120,
+      "tags": [
+        "X",
+        "个人"
+      ],
+      "site_fulltext": false,
+      "syndicate_fulltext": false
+    },
+    {
+      "id": "x-wyckoffoncrypto",
+      "name": "X：@WyckoffOnCrypto",
+      "kind": "x_search",
+      "config": {
+        "query": "from:WyckoffOnCrypto -filter:replies",
+        "searchType": "Latest"
+      },
+      "tier": "T2",
+      "participation_mode": "editorial",
+      "interval_minutes": 120,
+      "tags": [
+        "X",
+        "个人"
+      ],
+      "site_fulltext": false,
+      "syndicate_fulltext": false
+    },
+    {
+      "id": "x-bookmap_pro",
+      "name": "X：@bookmap_pro",
+      "kind": "x_search",
+      "config": {
+        "query": "from:bookmap_pro -filter:replies",
+        "searchType": "Latest"
+      },
+      "tier": "T2",
+      "participation_mode": "editorial",
+      "interval_minutes": 120,
+      "tags": [
+        "X",
+        "平台"
+      ],
+      "site_fulltext": false,
+      "syndicate_fulltext": false,
+      "selection_class": "vendor"
+    },
+    {
+      "id": "x-tradebyadi",
+      "name": "X：@TradebyAdi",
+      "kind": "x_search",
+      "config": {
+        "query": "from:TradebyAdi -filter:replies",
+        "searchType": "Latest"
+      },
+      "tier": "T2",
+      "participation_mode": "editorial",
+      "interval_minutes": 120,
+      "tags": [
+        "X",
+        "个人"
+      ],
+      "site_fulltext": false,
+      "syndicate_fulltext": false
+    },
+    {
+      "id": "x-junshao_666",
+      "name": "X：@JunShao_666",
+      "kind": "x_search",
+      "config": {
+        "query": "from:JunShao_666 -filter:replies",
+        "searchType": "Latest"
+      },
+      "tier": "T2",
+      "participation_mode": "editorial",
+      "interval_minutes": 120,
+      "tags": [
+        "X",
+        "个人"
+      ],
+      "site_fulltext": false,
+      "syndicate_fulltext": false
+    },
+    {
+      "id": "x-l2wtrades",
+      "name": "X：@L2WTrades",
+      "kind": "x_search",
+      "config": {
+        "query": "from:L2WTrades -filter:replies",
+        "searchType": "Latest"
+      },
+      "tier": "T2",
+      "participation_mode": "editorial",
+      "interval_minutes": 120,
+      "tags": [
+        "X",
+        "个人"
+      ],
+      "site_fulltext": false,
+      "syndicate_fulltext": false
+    },
+    {
+      "id": "x-marko_vrecko",
+      "name": "X：@marko_vrecko",
+      "kind": "x_search",
+      "config": {
+        "query": "from:marko_vrecko -filter:replies",
+        "searchType": "Latest"
+      },
+      "tier": "T2",
+      "participation_mode": "editorial",
+      "interval_minutes": 120,
+      "tags": [
+        "X",
+        "个人"
+      ],
+      "site_fulltext": false,
+      "syndicate_fulltext": false
+    },
+    {
+      "id": "x-pharmd_ks",
+      "name": "X：@PharmD_KS",
+      "kind": "x_search",
+      "config": {
+        "query": "from:PharmD_KS -filter:replies",
+        "searchType": "Latest"
+      },
+      "tier": "T2",
+      "participation_mode": "editorial",
+      "interval_minutes": 120,
+      "tags": [
+        "X",
+        "个人"
+      ],
+      "site_fulltext": false,
+      "syndicate_fulltext": false
+    },
+    {
+      "id": "x-tradercams",
+      "name": "X：@tradercams",
+      "kind": "x_search",
+      "config": {
+        "query": "from:tradercams -filter:replies",
+        "searchType": "Latest"
+      },
+      "tier": "T2",
+      "participation_mode": "editorial",
+      "interval_minutes": 120,
+      "tags": [
+        "X",
+        "个人"
+      ],
+      "site_fulltext": false,
+      "syndicate_fulltext": false
+    },
+    {
+      "id": "x-innerdiscipline",
+      "name": "X：@InnerDiscipline",
+      "kind": "x_search",
+      "config": {
+        "query": "from:InnerDiscipline -filter:replies",
+        "searchType": "Latest"
+      },
+      "tier": "T2",
+      "participation_mode": "editorial",
+      "interval_minutes": 120,
+      "tags": [
+        "X",
+        "个人"
+      ],
+      "site_fulltext": false,
+      "syndicate_fulltext": false
+    },
+    {
+      "id": "x-chipflory",
+      "name": "X：@ChipFlory",
+      "kind": "x_search",
+      "config": {
+        "query": "from:ChipFlory -filter:replies",
+        "searchType": "Latest"
+      },
+      "tier": "T2",
+      "participation_mode": "editorial",
+      "interval_minutes": 120,
+      "tags": [
+        "X",
+        "个人"
+      ],
+      "site_fulltext": false,
+      "syndicate_fulltext": false
+    },
+    {
+      "id": "x-hubatrades",
+      "name": "X：@Hubatrades",
+      "kind": "x_search",
+      "config": {
+        "query": "from:Hubatrades -filter:replies",
+        "searchType": "Latest"
+      },
+      "tier": "T2",
+      "participation_mode": "editorial",
+      "interval_minutes": 120,
+      "tags": [
+        "X",
+        "个人"
+      ],
+      "site_fulltext": false,
+      "syndicate_fulltext": false
+    },
+    {
+      "id": "x-avigilburt",
+      "name": "X：@AviGilburt",
+      "kind": "x_search",
+      "config": {
+        "query": "from:AviGilburt -filter:replies",
+        "searchType": "Latest"
+      },
+      "tier": "T2",
+      "participation_mode": "editorial",
+      "interval_minutes": 120,
+      "tags": [
+        "X",
+        "个人"
+      ],
+      "site_fulltext": false,
+      "syndicate_fulltext": false
+    },
+    {
+      "id": "x-okalanqt",
+      "name": "X：@OkalaNQT",
+      "kind": "x_search",
+      "config": {
+        "query": "from:OkalaNQT -filter:replies",
+        "searchType": "Latest"
+      },
+      "tier": "T2",
+      "participation_mode": "editorial",
+      "interval_minutes": 120,
+      "tags": [
+        "X",
+        "个人"
+      ],
+      "site_fulltext": false,
+      "syndicate_fulltext": false
+    },
+    {
+      "id": "x-edgeful",
+      "name": "X：@Edgeful",
+      "kind": "x_search",
+      "config": {
+        "query": "from:Edgeful -filter:replies",
+        "searchType": "Latest"
+      },
+      "tier": "T2",
+      "participation_mode": "editorial",
+      "interval_minutes": 120,
+      "tags": [
+        "X",
+        "平台"
+      ],
+      "site_fulltext": false,
+      "syndicate_fulltext": false,
+      "selection_class": "vendor"
+    },
+    {
+      "id": "x-aw_trades_",
+      "name": "X：@aw_trades_",
+      "kind": "x_search",
+      "config": {
+        "query": "from:aw_trades_ -filter:replies",
+        "searchType": "Latest"
+      },
+      "tier": "T2",
+      "participation_mode": "editorial",
+      "interval_minutes": 120,
+      "tags": [
+        "X",
+        "个人"
+      ],
+      "site_fulltext": false,
+      "syndicate_fulltext": false
+    },
+    {
+      "id": "x-lordwilliamuk",
+      "name": "X：@lordwilliamuk",
+      "kind": "x_search",
+      "config": {
+        "query": "from:lordwilliamuk -filter:replies",
+        "searchType": "Latest"
+      },
+      "tier": "T2",
+      "participation_mode": "editorial",
+      "interval_minutes": 120,
+      "tags": [
+        "X",
+        "个人"
+      ],
+      "site_fulltext": false,
+      "syndicate_fulltext": false
+    },
+    {
+      "id": "x-diaomao2023",
+      "name": "X：@diaomao2023",
+      "kind": "x_search",
+      "config": {
+        "query": "from:diaomao2023 -filter:replies",
+        "searchType": "Latest"
+      },
+      "tier": "T2",
+      "participation_mode": "editorial",
+      "interval_minutes": 120,
+      "tags": [
+        "X",
+        "个人"
+      ],
+      "site_fulltext": false,
+      "syndicate_fulltext": false
+    },
+    {
+      "id": "x-shawnchen_eth",
+      "name": "X：@shawnchen_eth",
+      "kind": "x_search",
+      "config": {
+        "query": "from:shawnchen_eth -filter:replies",
+        "searchType": "Latest"
+      },
+      "tier": "T2",
+      "participation_mode": "editorial",
+      "interval_minutes": 120,
+      "tags": [
+        "X",
+        "个人"
+      ],
+      "site_fulltext": false,
+      "syndicate_fulltext": false
+    },
+    {
+      "id": "x-chroma_trading",
+      "name": "X：@Chroma_Trading",
+      "kind": "x_search",
+      "config": {
+        "query": "from:Chroma_Trading -filter:replies",
+        "searchType": "Latest"
+      },
+      "tier": "T2",
+      "participation_mode": "editorial",
+      "interval_minutes": 120,
+      "tags": [
+        "X",
+        "个人"
+      ],
+      "site_fulltext": false,
+      "syndicate_fulltext": false
+    },
+    {
+      "id": "x-qingfengjianzx",
+      "name": "X：@QingFengJianZX",
+      "kind": "x_search",
+      "config": {
+        "query": "from:QingFengJianZX -filter:replies",
+        "searchType": "Latest"
+      },
+      "tier": "T2",
+      "participation_mode": "editorial",
+      "interval_minutes": 120,
+      "tags": [
+        "X",
+        "个人"
+      ],
+      "site_fulltext": false,
+      "syndicate_fulltext": false
+    },
+    {
+      "id": "x-rubenvillac",
+      "name": "X：@RubenVillaC",
+      "kind": "x_search",
+      "config": {
+        "query": "from:RubenVillaC -filter:replies",
+        "searchType": "Latest"
+      },
+      "tier": "T2",
+      "participation_mode": "editorial",
+      "interval_minutes": 120,
+      "tags": [
+        "X",
+        "个人"
+      ],
+      "site_fulltext": false,
+      "syndicate_fulltext": false
+    },
+    {
+      "id": "x-mrzincx",
+      "name": "X：@MrZincx",
+      "kind": "x_search",
+      "config": {
+        "query": "from:MrZincx -filter:replies",
+        "searchType": "Latest"
+      },
+      "tier": "T2",
+      "participation_mode": "editorial",
+      "interval_minutes": 120,
+      "tags": [
+        "X",
+        "个人"
+      ],
+      "site_fulltext": false,
+      "syndicate_fulltext": false
+    },
+    {
+      "id": "x-pjtrades_nq",
+      "name": "X：@PJtrades_NQ",
+      "kind": "x_search",
+      "config": {
+        "query": "from:PJtrades_NQ -filter:replies",
+        "searchType": "Latest"
+      },
+      "tier": "T2",
+      "participation_mode": "editorial",
+      "interval_minutes": 120,
+      "tags": [
+        "X",
+        "个人"
+      ],
+      "site_fulltext": false,
+      "syndicate_fulltext": false
+    },
+    {
+      "id": "x-aaronrentfrew",
+      "name": "X：@AaronRentfrew",
+      "kind": "x_search",
+      "config": {
+        "query": "from:AaronRentfrew -filter:replies",
+        "searchType": "Latest"
+      },
+      "tier": "T2",
+      "participation_mode": "editorial",
+      "interval_minutes": 120,
+      "tags": [
+        "X",
+        "个人"
+      ],
+      "site_fulltext": false,
+      "syndicate_fulltext": false
+    },
+    {
+      "id": "x-benjamin_smc",
+      "name": "X：@Benjamin_SMC",
+      "kind": "x_search",
+      "config": {
+        "query": "from:Benjamin_SMC -filter:replies",
+        "searchType": "Latest"
+      },
+      "tier": "T2",
+      "participation_mode": "editorial",
+      "interval_minutes": 120,
+      "tags": [
+        "X",
+        "个人"
+      ],
+      "site_fulltext": false,
+      "syndicate_fulltext": false
+    },
+    {
+      "id": "x-avikkfp",
+      "name": "X：@avikkfp",
+      "kind": "x_search",
+      "config": {
+        "query": "from:avikkfp -filter:replies",
+        "searchType": "Latest"
+      },
+      "tier": "T2",
+      "participation_mode": "editorial",
+      "interval_minutes": 120,
+      "tags": [
+        "X",
+        "个人"
+      ],
+      "site_fulltext": false,
+      "syndicate_fulltext": false
+    },
+    {
+      "id": "x-chenreason",
+      "name": "X：@chenreason",
+      "kind": "x_search",
+      "config": {
+        "query": "from:chenreason -filter:replies",
+        "searchType": "Latest"
+      },
+      "tier": "T2",
+      "participation_mode": "editorial",
+      "interval_minutes": 120,
+      "tags": [
+        "X",
+        "个人"
+      ],
+      "site_fulltext": false,
+      "syndicate_fulltext": false
+    },
+    {
+      "id": "x-leanco",
+      "name": "X：@leanco",
+      "kind": "x_search",
+      "config": {
+        "query": "from:leanco -filter:replies",
+        "searchType": "Latest"
+      },
+      "tier": "T2",
+      "participation_mode": "editorial",
+      "interval_minutes": 120,
+      "tags": [
+        "X",
+        "个人"
+      ],
+      "site_fulltext": false,
+      "syndicate_fulltext": false
+    },
+    {
+      "id": "x-henghaer123",
+      "name": "X：@henghaer123",
+      "kind": "x_search",
+      "config": {
+        "query": "from:henghaer123 -filter:replies",
+        "searchType": "Latest"
+      },
+      "tier": "T2",
+      "participation_mode": "editorial",
+      "interval_minutes": 120,
+      "tags": [
+        "X",
+        "个人"
+      ],
+      "site_fulltext": false,
+      "syndicate_fulltext": false
+    },
+    {
+      "id": "x-jasonlbritt",
+      "name": "X：@jasonlbritt",
+      "kind": "x_search",
+      "config": {
+        "query": "from:jasonlbritt -filter:replies",
+        "searchType": "Latest"
+      },
+      "tier": "T2",
+      "participation_mode": "editorial",
+      "interval_minutes": 120,
+      "tags": [
+        "X",
+        "个人"
+      ],
+      "site_fulltext": false,
+      "syndicate_fulltext": false
+    },
+    {
+      "id": "x-laochenusa",
+      "name": "X：@laochenusa",
+      "kind": "x_search",
+      "config": {
+        "query": "from:laochenusa -filter:replies",
+        "searchType": "Latest"
+      },
+      "tier": "T2",
+      "participation_mode": "editorial",
+      "interval_minutes": 120,
+      "tags": [
+        "X",
+        "个人"
+      ],
+      "site_fulltext": false,
+      "syndicate_fulltext": false
+    },
+    {
+      "id": "x-tradestl",
+      "name": "X：@Tradestl",
+      "kind": "x_search",
+      "config": {
+        "query": "from:Tradestl -filter:replies",
+        "searchType": "Latest"
+      },
+      "tier": "T2",
+      "participation_mode": "editorial",
+      "interval_minutes": 120,
+      "tags": [
+        "X",
+        "个人"
+      ],
+      "site_fulltext": false,
+      "syndicate_fulltext": false
+    },
+    {
+      "id": "x-carminerosato_",
+      "name": "X：@carminerosato_",
+      "kind": "x_search",
+      "config": {
+        "query": "from:carminerosato_ -filter:replies",
+        "searchType": "Latest"
+      },
+      "tier": "T2",
+      "participation_mode": "editorial",
+      "interval_minutes": 120,
+      "tags": [
+        "X",
+        "个人"
+      ],
+      "site_fulltext": false,
+      "syndicate_fulltext": false
+    },
+    {
+      "id": "x-iutraders",
+      "name": "X：@IUTraders",
+      "kind": "x_search",
+      "config": {
+        "query": "from:IUTraders -filter:replies",
+        "searchType": "Latest"
+      },
+      "tier": "T2",
+      "participation_mode": "editorial",
+      "interval_minutes": 120,
+      "tags": [
+        "X",
+        "个人"
+      ],
+      "site_fulltext": false,
+      "syndicate_fulltext": false
+    },
+    {
+      "id": "x-merrittblack",
+      "name": "X：@MerrittBlack",
+      "kind": "x_search",
+      "config": {
+        "query": "from:MerrittBlack -filter:replies",
+        "searchType": "Latest"
+      },
+      "tier": "T2",
+      "participation_mode": "editorial",
+      "interval_minutes": 120,
+      "tags": [
+        "X",
+        "个人"
+      ],
+      "site_fulltext": false,
+      "syndicate_fulltext": false
+    },
+    {
+      "id": "x-amy6tina",
+      "name": "X：@Amy6Tina",
+      "kind": "x_search",
+      "config": {
+        "query": "from:Amy6Tina -filter:replies",
+        "searchType": "Latest"
+      },
+      "tier": "T2",
+      "participation_mode": "editorial",
+      "interval_minutes": 120,
+      "tags": [
+        "X",
+        "个人"
+      ],
+      "site_fulltext": false,
+      "syndicate_fulltext": false
+    },
+    {
+      "id": "x-traderyush",
+      "name": "X：@TraderYush",
+      "kind": "x_search",
+      "config": {
+        "query": "from:TraderYush -filter:replies",
+        "searchType": "Latest"
+      },
+      "tier": "T2",
+      "participation_mode": "editorial",
+      "interval_minutes": 120,
+      "tags": [
+        "X",
+        "个人"
+      ],
+      "site_fulltext": false,
+      "syndicate_fulltext": false
+    },
+    {
+      "id": "x-jamesbruce131",
+      "name": "X：@JamesBruce131",
+      "kind": "x_search",
+      "config": {
+        "query": "from:JamesBruce131 -filter:replies",
+        "searchType": "Latest"
+      },
+      "tier": "T2",
+      "participation_mode": "editorial",
+      "interval_minutes": 120,
+      "tags": [
+        "X",
+        "个人"
+      ],
+      "site_fulltext": false,
+      "syndicate_fulltext": false
+    },
+    {
+      "id": "x-ssslumdunk",
+      "name": "X：@ssslumdunk",
+      "kind": "x_search",
+      "config": {
+        "query": "from:ssslumdunk -filter:replies",
+        "searchType": "Latest"
+      },
+      "tier": "T2",
+      "participation_mode": "editorial",
+      "interval_minutes": 120,
+      "tags": [
+        "X",
+        "个人"
+      ],
+      "site_fulltext": false,
+      "syndicate_fulltext": false
+    },
+    {
+      "id": "x-simplertrading",
+      "name": "X：@Simplertrading",
+      "kind": "x_search",
+      "config": {
+        "query": "from:Simplertrading -filter:replies",
+        "searchType": "Latest"
+      },
+      "tier": "T2",
+      "participation_mode": "editorial",
+      "interval_minutes": 120,
+      "tags": [
+        "X",
+        "平台"
+      ],
+      "site_fulltext": false,
+      "syndicate_fulltext": false,
+      "selection_class": "vendor"
+    },
+    {
+      "id": "x-itsdrdollar",
+      "name": "X：@itsdrdollar",
+      "kind": "x_search",
+      "config": {
+        "query": "from:itsdrdollar -filter:replies",
+        "searchType": "Latest"
+      },
+      "tier": "T2",
+      "participation_mode": "editorial",
+      "interval_minutes": 120,
+      "tags": [
+        "X",
+        "个人"
+      ],
+      "site_fulltext": false,
+      "syndicate_fulltext": false
+    },
+    {
+      "id": "x-pips_goddesss",
+      "name": "X：@Pips_goddesss",
+      "kind": "x_search",
+      "config": {
+        "query": "from:Pips_goddesss -filter:replies",
+        "searchType": "Latest"
+      },
+      "tier": "T2",
+      "participation_mode": "editorial",
+      "interval_minutes": 120,
+      "tags": [
+        "X",
+        "个人"
+      ],
+      "site_fulltext": false,
+      "syndicate_fulltext": false
+    },
+    {
+      "id": "x-tawhid0123",
+      "name": "X：@Tawhid0123",
+      "kind": "x_search",
+      "config": {
+        "query": "from:Tawhid0123 -filter:replies",
+        "searchType": "Latest"
+      },
+      "tier": "T2",
+      "participation_mode": "editorial",
+      "interval_minutes": 120,
+      "tags": [
+        "X",
+        "个人"
+      ],
+      "site_fulltext": false,
+      "syndicate_fulltext": false
+    },
+    {
+      "id": "x-stonktrump",
+      "name": "X：@StonkTrump",
+      "kind": "x_search",
+      "config": {
+        "query": "from:StonkTrump -filter:replies",
+        "searchType": "Latest"
+      },
+      "tier": "T2",
+      "participation_mode": "editorial",
+      "interval_minutes": 120,
+      "tags": [
+        "X",
+        "个人"
+      ],
+      "site_fulltext": false,
+      "syndicate_fulltext": false
+    },
+    {
+      "id": "x-yaseeen76",
+      "name": "X：@yaseeen76",
+      "kind": "x_search",
+      "config": {
+        "query": "from:yaseeen76 -filter:replies",
+        "searchType": "Latest"
+      },
+      "tier": "T2",
+      "participation_mode": "editorial",
+      "interval_minutes": 120,
+      "tags": [
+        "X",
+        "个人"
+      ],
+      "site_fulltext": false,
+      "syndicate_fulltext": false
+    },
+    {
+      "id": "x-nickdoesfutures",
+      "name": "X：@NickDoesFutures",
+      "kind": "x_search",
+      "config": {
+        "query": "from:NickDoesFutures -filter:replies",
+        "searchType": "Latest"
+      },
+      "tier": "T2",
+      "participation_mode": "editorial",
+      "interval_minutes": 120,
+      "tags": [
+        "X",
+        "个人"
+      ],
+      "site_fulltext": false,
+      "syndicate_fulltext": false
+    },
+    {
+      "id": "x-albrookstrader",
+      "name": "X：@AlBrooksTrader",
+      "kind": "x_search",
+      "config": {
+        "query": "from:AlBrooksTrader -filter:replies",
+        "searchType": "Latest"
+      },
+      "tier": "T2",
+      "participation_mode": "editorial",
+      "interval_minutes": 120,
+      "tags": [
+        "X",
+        "个人"
+      ],
+      "site_fulltext": false,
+      "syndicate_fulltext": false
+    },
+    {
+      "id": "x-simpletrader77",
+      "name": "X：@simpletrader77",
+      "kind": "x_search",
+      "config": {
+        "query": "from:simpletrader77 -filter:replies",
+        "searchType": "Latest"
+      },
+      "tier": "T2",
+      "participation_mode": "editorial",
+      "interval_minutes": 120,
+      "tags": [
+        "X",
+        "个人"
+      ],
+      "site_fulltext": false,
+      "syndicate_fulltext": false
+    },
+    {
+      "id": "x-icoopertrades",
+      "name": "X：@icooperTrades",
+      "kind": "x_search",
+      "config": {
+        "query": "from:icooperTrades -filter:replies",
+        "searchType": "Latest"
+      },
+      "tier": "T2",
+      "participation_mode": "editorial",
+      "interval_minutes": 120,
+      "tags": [
+        "X",
+        "个人"
+      ],
+      "site_fulltext": false,
+      "syndicate_fulltext": false
+    },
+    {
+      "id": "x-sonusvarghese",
+      "name": "X：@sonusvarghese",
+      "kind": "x_search",
+      "config": {
+        "query": "from:sonusvarghese -filter:replies",
+        "searchType": "Latest"
+      },
+      "tier": "T2",
+      "participation_mode": "editorial",
+      "interval_minutes": 120,
+      "tags": [
+        "X",
+        "个人"
+      ],
+      "site_fulltext": false,
+      "syndicate_fulltext": false
+    },
+    {
+      "id": "x-tailthatwagsdog",
+      "name": "X：@TailThatWagsDog",
+      "kind": "x_search",
+      "config": {
+        "query": "from:TailThatWagsDog -filter:replies",
+        "searchType": "Latest"
+      },
+      "tier": "T2",
+      "participation_mode": "editorial",
+      "interval_minutes": 120,
+      "tags": [
+        "X",
+        "个人"
+      ],
+      "site_fulltext": false,
+      "syndicate_fulltext": false
+    },
+    {
+      "id": "x-ac_trades",
+      "name": "X：@AC_Trades",
+      "kind": "x_search",
+      "config": {
+        "query": "from:AC_Trades -filter:replies",
+        "searchType": "Latest"
+      },
+      "tier": "T2",
+      "participation_mode": "editorial",
+      "interval_minutes": 120,
+      "tags": [
+        "X",
+        "个人"
+      ],
+      "site_fulltext": false,
+      "syndicate_fulltext": false
+    },
+    {
+      "id": "x-laowangbj110",
+      "name": "X：@laowangbj110",
+      "kind": "x_search",
+      "config": {
+        "query": "from:laowangbj110 -filter:replies",
+        "searchType": "Latest"
+      },
+      "tier": "T2",
+      "participation_mode": "editorial",
+      "interval_minutes": 120,
+      "tags": [
+        "X",
+        "个人"
+      ],
+      "site_fulltext": false,
+      "syndicate_fulltext": false
+    },
+    {
+      "id": "x-danieltrades",
+      "name": "X：@Danieltrades",
+      "kind": "x_search",
+      "config": {
+        "query": "from:Danieltrades -filter:replies",
+        "searchType": "Latest"
+      },
+      "tier": "T2",
+      "participation_mode": "editorial",
+      "interval_minutes": 120,
+      "tags": [
+        "X",
+        "个人"
+      ],
+      "site_fulltext": false,
+      "syndicate_fulltext": false
+    },
+    {
+      "id": "x-jameschenfx",
+      "name": "X：@JamesChenFX",
+      "kind": "x_search",
+      "config": {
+        "query": "from:JamesChenFX -filter:replies",
+        "searchType": "Latest"
+      },
+      "tier": "T2",
+      "participation_mode": "editorial",
+      "interval_minutes": 120,
+      "tags": [
+        "X",
+        "个人"
+      ],
+      "site_fulltext": false,
+      "syndicate_fulltext": false
+    }
+  ]
+}

@@ -1,0 +1,172 @@
+{
+  "groups": [
+    {
+      "key": "company",
+      "name": "机构与品种",
+      "blurb": "盯住央行、交易所、资管巨头和最受关注的品种"
+    },
+    {
+      "key": "field",
+      "name": "交易方法",
+      "blurb": "按方法深挖：价格行为、威科夫、ICT/SMC、订单流……"
+    },
+    {
+      "key": "genre",
+      "name": "内容类型",
+      "blurb": "按内容形式看：交易观点、快讯、宏观数据、教学……"
+    }
+  ],
+  "topics": [
+    {
+      "slug": "fed",
+      "name": "美联储",
+      "group": "company",
+      "entityId": "federal-reserve",
+      "aliases": [
+        "Fed",
+        "FOMC"
+      ],
+      "definition": "美联储的利率决议、官员讲话、会议纪要与资产负债表动向。"
+    },
+    {
+      "slug": "cme",
+      "name": "芝商所 CME",
+      "group": "company",
+      "entityId": "cme-group",
+      "aliases": [
+        "FedWatch"
+      ],
+      "definition": "芝商所的合约、保证金与规则变化，以及 FedWatch 等市场定价数据。"
+    },
+    {
+      "slug": "blackrock",
+      "name": "贝莱德",
+      "group": "company",
+      "entityId": "blackrock",
+      "aliases": [
+        "iShares",
+        "IBIT"
+      ],
+      "definition": "贝莱德与 iShares 产品动向，包括现货比特币 ETF 的资金流。"
+    },
+    {
+      "slug": "btc",
+      "name": "比特币 BTC",
+      "group": "field",
+      "tags": [
+        "BTC"
+      ],
+      "definition": "比特币的行情结构、关键价位、链上数据与 ETF 资金流。"
+    },
+    {
+      "slug": "price-action",
+      "name": "价格行为",
+      "group": "field",
+      "tags": [
+        "价格行为"
+      ],
+      "definition": "K 线、支撑与阻力、突破与跌破：只看价格本身的交易观点。"
+    },
+    {
+      "slug": "wyckoff",
+      "name": "威科夫",
+      "group": "field",
+      "tags": [
+        "威科夫"
+      ],
+      "definition": "吸筹、派发与弹簧效应：用威科夫方法读市场结构。"
+    },
+    {
+      "slug": "ict-smc",
+      "name": "ICT/SMC",
+      "group": "field",
+      "tags": [
+        "ICT/SMC"
+      ],
+      "definition": "FVG、OB、流动性扫荡等 ICT 与 Smart Money Concepts 的实战用法。"
+    },
+    {
+      "slug": "order-flow",
+      "name": "订单流",
+      "group": "field",
+      "tags": [
+        "订单流"
+      ],
+      "definition": "成交量分布、Footprint、盘口与期权流里的真实买卖。"
+    },
+    {
+      "slug": "scalping",
+      "name": "剥头皮",
+      "group": "field",
+      "tags": [
+        "剥头皮"
+      ],
+      "definition": "超短线与日内执行：入场、止损止盈与纪律。"
+    },
+    {
+      "slug": "options",
+      "name": "期权",
+      "group": "field",
+      "tags": [
+        "期权"
+      ],
+      "definition": "期权异动、Gamma 敞口、波动率与期权策略。"
+    },
+    {
+      "slug": "risk",
+      "name": "风险管理",
+      "group": "field",
+      "tags": [
+        "风险管理",
+        "交易心理"
+      ],
+      "definition": "仓位、止损、回撤控制与交易心理。"
+    },
+    {
+      "slug": "trade-ideas",
+      "name": "交易观点",
+      "group": "genre",
+      "tags": [
+        "交易观点"
+      ],
+      "definition": "带明确品种、方向或价位的交易观点。"
+    },
+    {
+      "slug": "market-news",
+      "name": "市场快讯",
+      "group": "genre",
+      "tags": [
+        "市场快讯"
+      ],
+      "definition": "刚刚发生的市场事件与公司、交易所公告。"
+    },
+    {
+      "slug": "macro-data",
+      "name": "宏观数据",
+      "group": "genre",
+      "tags": [
+        "宏观数据",
+        "央行/政策"
+      ],
+      "definition": "CPI、非农、利率决议等宏观数据与央行政策。"
+    },
+    {
+      "slug": "flows",
+      "name": "资金流与链上",
+      "group": "genre",
+      "tags": [
+        "资金流/链上"
+      ],
+      "definition": "ETF 资金流、期权大单、链上转账与清算数据。"
+    },
+    {
+      "slug": "education",
+      "name": "教学与方法",
+      "group": "genre",
+      "tags": [
+        "教学/方法"
+      ],
+      "definition": "可以照着练的交易方法、图表讲解与复盘。"
+    }
+  ]
+}
